@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: mini-mechazilla-sim
+Version: 0.1.0
+Summary: 6-DoF MuJoCo and LCVx GNC simulation for a 300 mm x 1.50 m VTVL booster
+Requires-Python: >=3.10
+Requires-Dist: mujoco>=3.1.0
+Requires-Dist: cvxpy>=1.4.0
+Requires-Dist: clarabel>=0.7.0
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: scipy>=1.11.0
+Requires-Dist: pyyaml>=6.0.1
+Requires-Dist: matplotlib>=3.8.0

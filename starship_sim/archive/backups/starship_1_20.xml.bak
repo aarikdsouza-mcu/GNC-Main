@@ -1,0 +1,417 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="starship_1_20_single_nozzle_catch">
+  <compiler angle="radian" coordinate="local" inertiafromgeom="false" />
+  <option timestep="0.002" gravity="0 0 -9.80665" integrator="RK4" />
+  <visual>
+    <global offwidth="1920" offheight="1080" />
+    <quality shadowsize="4096" />
+    <map znear="0.002" zfar="200" />
+    <headlight ambient="0.32 0.35 0.40" diffuse="0.48 0.48 0.46" specular="0.22 0.22 0.22" />
+    <rgba fog="0.75 0.87 0.98 1" haze="0.75 0.87 0.98 1" />
+  </visual>
+  <asset>
+    <texture name="sky_tex" type="skybox" builtin="gradient" rgb1="0.38 0.66 0.96" rgb2="0.85 0.93 1.00" width="512" height="512" />
+    <texture name="grid_tex" type="2d" builtin="checker" rgb1="0.22 0.24 0.26" rgb2="0.17 0.19 0.21" width="512" height="512" mark="edge" markrgb="0.35 0.38 0.40" />
+    <material name="pad_mat" texture="grid_tex" texrepeat="40 40" specular="0.15" shininess="0.2" />
+    <material name="steel_mat" rgba="0.76 0.79 0.83 1" metallic="0.88" roughness="0.24" />
+    <material name="tps_mat" rgba="0.11 0.11 0.13 1" metallic="0.10" roughness="0.75" />
+    <material name="tower_mat" rgba="0.30 0.33 0.37 1" metallic="0.65" roughness="0.45" />
+    <material name="arm_mat" rgba="0.24 0.27 0.31 1" metallic="0.72" roughness="0.38" />
+    <material name="rail_mat" rgba="0.88 0.52 0.12 1" metallic="0.50" roughness="0.35" />
+    <material name="nozzle_mat" rgba="0.20 0.20 0.23 1" metallic="0.90" roughness="0.25" />
+    <material name="plume_outer_mat" rgba="0.95 0.48 0.12 0.28" emission="0.85" specular="0" />
+    <material name="plume_core_mat" rgba="0.65 0.82 1.00 0.55" emission="1.0" specular="0" />
+    <material name="diamond_mat" rgba="1.00 0.94 0.82 0.85" emission="1.0" specular="0" />
+    <mesh name="flap_fwd_left_tapered_mesh" vertex="-0.0116667 -0.0622222 -0.101111  0.0116667 -0.0622222 -0.101111  -0.0116667 -0.0622222 0.0444888  0.0116667 -0.0622222 0.0444888  -0.00256667 -0.0622222 0.101111  0.00256667 -0.0622222 0.101111  -0.0116667 0.0622222 -0.101111  0.0116667 0.0622222 -0.101111  -0.0116667 0.0622222 -0.0137511  0.0116667 0.0622222 -0.0137511  -0.00256667 0.0622222 0.0202222  0.00256667 0.0622222 0.0202222" />
+    <mesh name="flap_fwd_right_tapered_mesh" vertex="-0.0116667 0.0622222 -0.101111  0.0116667 0.0622222 -0.101111  -0.0116667 0.0622222 0.0444888  0.0116667 0.0622222 0.0444888  -0.00256667 0.0622222 0.101111  0.00256667 0.0622222 0.101111  -0.0116667 -0.0622222 -0.101111  0.0116667 -0.0622222 -0.101111  -0.0116667 -0.0622222 -0.0137511  0.0116667 -0.0622222 -0.0137511  -0.00256667 -0.0622222 0.0202222  0.00256667 -0.0622222 0.0202222" />
+    <mesh name="flap_aft_left_tapered_mesh" vertex="-0.014 -0.0855556 -0.186667  0.014 -0.0855556 -0.186667  -0.014 -0.0855556 0.0821335  0.014 -0.0855556 0.0821335  -0.00308 -0.0855556 0.186667  0.00308 -0.0855556 0.186667  -0.014 0.0855556 -0.186667  0.014 0.0855556 -0.186667  -0.014 0.0855556 -0.0253867  0.014 0.0855556 -0.0253867  -0.00308 0.0855556 0.0373334  0.00308 0.0855556 0.0373334" />
+    <mesh name="flap_aft_right_tapered_mesh" vertex="-0.014 0.0855556 -0.186667  0.014 0.0855556 -0.186667  -0.014 0.0855556 0.0821335  0.014 0.0855556 0.0821335  -0.00308 0.0855556 0.186667  0.00308 0.0855556 0.186667  -0.014 -0.0855556 -0.186667  0.014 -0.0855556 -0.186667  -0.014 -0.0855556 -0.0253867  0.014 -0.0855556 -0.0253867  -0.00308 -0.0855556 0.0373334  0.00308 -0.0855556 0.0373334" />
+    <mesh name="flap_fwd_left_real_tapered_mesh" vertex="-0.0126389 0 -0.155556  0.0126389 0 -0.155556  -0.0126389 0 0.0684444  0.0126389 0 0.0684444  -0.00278056 0 0.155556  0.00278056 0 0.155556  -0.0126389 0.159444 -0.155556  0.0126389 0.159444 -0.155556  -0.0126389 0.159444 -0.0491556  0.0126389 0.159444 -0.0491556  -0.00278056 0.159444 -0.00777778  0.00278056 0.159444 -0.00777778" />
+    <mesh name="flap_fwd_right_real_tapered_mesh" vertex="-0.0126389 0 -0.155556  0.0126389 0 -0.155556  -0.0126389 0 0.0684444  0.0126389 0 0.0684444  -0.00278056 0 0.155556  0.00278056 0 0.155556  -0.0126389 -0.159444 -0.155556  0.0126389 -0.159444 -0.155556  -0.0126389 -0.159444 -0.0491556  0.0126389 -0.159444 -0.0491556  -0.00278056 -0.159444 -0.00777778  0.00278056 -0.159444 -0.00777778" />
+    <mesh name="flap_aft_left_real_tapered_mesh" vertex="-0.0165278 0 -0.281944  0.0165278 0 -0.281944  -0.0165278 0 0.124056  0.0165278 0 0.124056  -0.00363611 0 0.281944  0.00363611 0 0.281944  -0.0165278 0.171111 -0.281944  0.0165278 0.171111 -0.281944  -0.0165278 0.171111 -0.0803444  0.0165278 0.171111 -0.0803444  -0.00363611 0.171111 -0.00194444  0.00363611 0.171111 -0.00194444" />
+    <mesh name="flap_aft_right_real_tapered_mesh" vertex="-0.0165278 0 -0.281944  0.0165278 0 -0.281944  -0.0165278 0 0.124056  0.0165278 0 0.124056  -0.00363611 0 0.281944  0.00363611 0 0.281944  -0.0165278 -0.171111 -0.281944  0.0165278 -0.171111 -0.281944  -0.0165278 -0.171111 -0.0803444  0.0165278 -0.171111 -0.0803444  -0.00363611 -0.171111 -0.00194444  0.00363611 -0.171111 -0.00194444" />
+    <mesh name="flap_core_flap_fwd_left" vertex="0.00550 -0.00300 0.08248 0.00550 -0.02036 0.35448 0.00550 0.14500 0.22048 0.00550 0.14500 0.08248 -0.00550 -0.00300 0.08248 -0.00550 -0.02036 0.35448 -0.00550 0.14500 0.22048 -0.00550 0.14500 0.08248" />
+    <mesh name="flap_core_flap_fwd_right" vertex="-0.00550 0.00300 0.08248 -0.00550 0.02036 0.35448 -0.00550 -0.14500 0.22048 -0.00550 -0.14500 0.08248 0.00550 0.00300 0.08248 0.00550 0.02036 0.35448 0.00550 -0.14500 0.22048 0.00550 -0.14500 0.08248" />
+    <mesh name="flap_core_flap_aft_left" vertex="0.00650 -0.00300 -0.28494 0.00650 -0.00300 0.25506 0.00650 0.18500 -0.01994 0.00650 0.18500 -0.28494 -0.00650 -0.00300 -0.28494 -0.00650 -0.00300 0.25506 -0.00650 0.18500 -0.01994 -0.00650 0.18500 -0.28494" />
+    <mesh name="flap_core_flap_aft_right" vertex="-0.00650 0.00300 -0.28494 -0.00650 0.00300 0.25506 -0.00650 -0.18500 -0.01994 -0.00650 -0.18500 -0.28494 0.00650 0.00300 -0.28494 0.00650 0.00300 0.25506 0.00650 -0.18500 -0.01994 0.00650 -0.18500 -0.28494" />
+  </asset>
+  <worldbody>
+    <light name="daylight_sun" directional="true" castshadow="true" pos="30 -40 90" dir="-0.35 0.45 -0.82" diffuse="1.18 1.14 1.06" ambient="0.34 0.37 0.42" specular="0.45 0.45 0.42" />
+    <light name="daylight_sky_fill" directional="true" castshadow="false" pos="-25 25 60" dir="0.30 -0.30 -0.90" diffuse="0.32 0.40 0.52" ambient="0.08 0.10 0.14" specular="0.05 0.05 0.05" />
+    <geom name="ground" type="plane" size="120 120 0.1" material="pad_mat" condim="3" friction="0.9 0.01 0.005" />
+    <geom name="catch_zone_ring" type="cylinder" pos="0 0 0.005" size="1.4 0.005" rgba="0.85 0.55 0.12 0.65" contype="0" conaffinity="0" />
+    <body name="mechazilla_tower" pos="-0.95 0 0">
+      <geom name="tower_base" type="box" pos="0 0 0.25" size="0.48 0.48 0.25" material="tower_mat" />
+      <geom name="col_fl" type="cylinder" fromto=" 0.25  0.25 0.50  0.25  0.25 6.20" size="0.032" material="tower_mat" />
+      <geom name="col_fr" type="cylinder" fromto=" 0.25 -0.25 0.50  0.25 -0.25 6.20" size="0.032" material="tower_mat" />
+      <geom name="col_bl" type="cylinder" fromto="-0.25  0.25 0.50 -0.25  0.25 6.20" size="0.032" material="tower_mat" />
+      <geom name="col_br" type="cylinder" fromto="-0.25 -0.25 0.50 -0.25 -0.25 6.20" size="0.032" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25 -0.25 1.45  0.25 -0.25 1.45" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25  0.25 1.45  0.25  0.25 1.45" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25 -0.25 1.45  0.25  0.25 1.45" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25 -0.25 1.45 -0.25  0.25 1.45" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25 -0.25 0.50  0.25  0.25 1.45" size="0.012" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25  0.25 0.50  0.25 -0.25 1.45" size="0.012" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25 -0.25 2.40  0.25 -0.25 2.40" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25  0.25 2.40  0.25  0.25 2.40" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25 -0.25 2.40  0.25  0.25 2.40" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25 -0.25 2.40 -0.25  0.25 2.40" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25 -0.25 1.45  0.25  0.25 2.40" size="0.012" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25  0.25 1.45  0.25 -0.25 2.40" size="0.012" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25 -0.25 3.35  0.25 -0.25 3.35" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25  0.25 3.35  0.25  0.25 3.35" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25 -0.25 3.35  0.25  0.25 3.35" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25 -0.25 3.35 -0.25  0.25 3.35" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25 -0.25 2.40  0.25  0.25 3.35" size="0.012" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25  0.25 2.40  0.25 -0.25 3.35" size="0.012" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25 -0.25 4.30  0.25 -0.25 4.30" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25  0.25 4.30  0.25  0.25 4.30" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25 -0.25 4.30  0.25  0.25 4.30" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25 -0.25 4.30 -0.25  0.25 4.30" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25 -0.25 3.35  0.25  0.25 4.30" size="0.012" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25  0.25 3.35  0.25 -0.25 4.30" size="0.012" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25 -0.25 5.25  0.25 -0.25 5.25" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25  0.25 5.25  0.25  0.25 5.25" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25 -0.25 5.25  0.25  0.25 5.25" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto="-0.25 -0.25 5.25 -0.25  0.25 5.25" size="0.014" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25 -0.25 4.30  0.25  0.25 5.25" size="0.012" material="tower_mat" />
+      <geom type="capsule" fromto=" 0.25  0.25 4.30  0.25 -0.25 5.25" size="0.012" material="tower_mat" />
+      <geom type="box" pos="0 0 6.24" size="0.30 0.30 0.04" material="tower_mat" />
+      <geom type="cylinder" fromto="0 0 6.28 0 0 6.75" size="0.008" material="steel_mat" />
+      <body name="chopstick_carriage" pos="0.28 0 4.00">
+        <geom name="carriage_frame" type="box" pos="0.00000 0.00000 -0.22550" size="0.06000 0.34000 0.24250" material="arm_mat" />
+        <body name="chopstick_left" pos="0.050000 0.210000 -0.080000">
+          <inertial pos="0.57924 0.10255 -0.08069" mass="36.0000" fullinertia="1.04743 7.82925 7.26388 -0.21949 -0.49222 0.02604" />
+          <joint name="arm_left_hinge" type="hinge" axis="0 0 1" range="-0.45000 1.00000" damping="95" armature="3.5" frictionloss="2.0" solreflimit="0.015 1.0" solimplimit="0.95 0.99 0.001" />
+          <geom name="arm_left_rail" type="box" pos="0.68000 -0.00500 0.07200" size="0.68 0.028 0.014" material="rail_mat" condim="6" friction="1.15 0.04 0.04" priority="1" solref="0.012 1.2" solimp="0.95 0.995 0.001" mass="5.3029" contype="1" conaffinity="1" />
+          <camera name="cam_arm_rail" pos="0.15000 0.08500 0.27200" xyaxes="-0.65850 -0.75258 0.00000 0.18972 -0.16600 0.96770" fovy="62" />
+          <geom name="left_truss_00" type="capsule" fromto="0.00000 0.00000 -0.38800 0.00000 0.00000 0.09700" size="0.0260" rgba="0.05 0.05 0.06 1.0" mass="3.2612" contype="1" conaffinity="1" />
+          <geom name="left_truss_01" type="capsule" fromto="0.00000 0.00000 0.05000 0.00000 0.01900 0.05000" size="0.0180" rgba="0.05 0.05 0.06 1.0" mass="0.0645" contype="1" conaffinity="1" />
+          <geom name="left_truss_02" type="capsule" fromto="0.00000 0.00000 0.05000 0.00000 0.22900 0.05000" size="0.0180" rgba="0.05 0.05 0.06 1.0" mass="0.7380" contype="1" conaffinity="1" />
+          <geom name="left_truss_03" type="capsule" fromto="0.00000 0.00000 -0.38800 0.00000 0.12400 -0.38800" size="0.0180" rgba="0.05 0.05 0.06 1.0" mass="0.3996" contype="1" conaffinity="1" />
+          <geom name="left_truss_04" type="capsule" fromto="0.00000 0.22900 0.05000 0.19000 0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="left_truss_05" type="capsule" fromto="0.00000 0.12400 -0.38800 0.19000 0.12400 -0.36300" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="left_truss_06" type="capsule" fromto="0.00000 0.01900 0.05000 0.00000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="left_truss_07" type="capsule" fromto="0.00000 0.01900 0.05000 0.19000 0.22900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="left_truss_08" type="capsule" fromto="0.00000 0.01900 0.05000 0.00000 0.12400 -0.38800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5421" contype="0" conaffinity="0" />
+          <geom name="left_truss_09" type="capsule" fromto="0.00000 0.12400 -0.38800 0.19000 0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5884" contype="0" conaffinity="0" />
+          <geom name="left_truss_10" type="capsule" fromto="0.00000 0.22900 0.05000 0.00000 0.12400 -0.38800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5421" contype="0" conaffinity="0" />
+          <geom name="left_truss_11" type="capsule" fromto="0.00000 0.12400 -0.38800 0.19000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5884" contype="0" conaffinity="0" />
+          <geom name="left_truss_12" type="capsule" fromto="0.19000 0.22900 0.05000 0.38000 0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="left_truss_13" type="capsule" fromto="0.19000 0.12400 -0.36300 0.38000 0.12400 -0.33800" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="left_truss_14" type="capsule" fromto="0.19000 0.01900 0.05000 0.19000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="left_truss_15" type="capsule" fromto="0.19000 0.22900 0.05000 0.38000 0.01900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="left_truss_16" type="capsule" fromto="0.19000 0.01900 0.05000 0.19000 0.12400 -0.36300" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5129" contype="0" conaffinity="0" />
+          <geom name="left_truss_17" type="capsule" fromto="0.19000 0.12400 -0.36300 0.38000 0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5616" contype="0" conaffinity="0" />
+          <geom name="left_truss_18" type="capsule" fromto="0.19000 0.22900 0.05000 0.19000 0.12400 -0.36300" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5129" contype="0" conaffinity="0" />
+          <geom name="left_truss_19" type="capsule" fromto="0.19000 0.12400 -0.36300 0.38000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5616" contype="0" conaffinity="0" />
+          <geom name="left_truss_20" type="capsule" fromto="0.38000 0.22900 0.05000 0.57000 0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="left_truss_21" type="capsule" fromto="0.38000 0.12400 -0.33800 0.57000 0.12400 -0.31300" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="left_truss_22" type="capsule" fromto="0.38000 0.01900 0.05000 0.38000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="left_truss_23" type="capsule" fromto="0.38000 0.01900 0.05000 0.57000 0.22900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="left_truss_24" type="capsule" fromto="0.38000 0.01900 0.05000 0.38000 0.12400 -0.33800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4838" contype="0" conaffinity="0" />
+          <geom name="left_truss_25" type="capsule" fromto="0.38000 0.12400 -0.33800 0.57000 0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5351" contype="0" conaffinity="0" />
+          <geom name="left_truss_26" type="capsule" fromto="0.38000 0.22900 0.05000 0.38000 0.12400 -0.33800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4838" contype="0" conaffinity="0" />
+          <geom name="left_truss_27" type="capsule" fromto="0.38000 0.12400 -0.33800 0.57000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5351" contype="0" conaffinity="0" />
+          <geom name="left_truss_28" type="capsule" fromto="0.57000 0.22900 0.05000 0.76000 0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="left_truss_29" type="capsule" fromto="0.57000 0.12400 -0.31300 0.76000 0.12400 -0.28800" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="left_truss_30" type="capsule" fromto="0.57000 0.01900 0.05000 0.57000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="left_truss_31" type="capsule" fromto="0.57000 0.22900 0.05000 0.76000 0.01900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="left_truss_32" type="capsule" fromto="0.57000 0.01900 0.05000 0.57000 0.12400 -0.31300" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4548" contype="0" conaffinity="0" />
+          <geom name="left_truss_33" type="capsule" fromto="0.57000 0.12400 -0.31300 0.76000 0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5091" contype="0" conaffinity="0" />
+          <geom name="left_truss_34" type="capsule" fromto="0.57000 0.22900 0.05000 0.57000 0.12400 -0.31300" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4548" contype="0" conaffinity="0" />
+          <geom name="left_truss_35" type="capsule" fromto="0.57000 0.12400 -0.31300 0.76000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5091" contype="0" conaffinity="0" />
+          <geom name="left_truss_36" type="capsule" fromto="0.76000 0.22900 0.05000 0.95000 0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="left_truss_37" type="capsule" fromto="0.76000 0.12400 -0.28800 0.95000 0.12400 -0.26300" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="left_truss_38" type="capsule" fromto="0.76000 0.01900 0.05000 0.76000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="left_truss_39" type="capsule" fromto="0.76000 0.01900 0.05000 0.95000 0.22900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="left_truss_40" type="capsule" fromto="0.76000 0.01900 0.05000 0.76000 0.12400 -0.28800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4260" contype="0" conaffinity="0" />
+          <geom name="left_truss_41" type="capsule" fromto="0.76000 0.12400 -0.28800 0.95000 0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4835" contype="0" conaffinity="0" />
+          <geom name="left_truss_42" type="capsule" fromto="0.76000 0.22900 0.05000 0.76000 0.12400 -0.28800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4260" contype="0" conaffinity="0" />
+          <geom name="left_truss_43" type="capsule" fromto="0.76000 0.12400 -0.28800 0.95000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4835" contype="0" conaffinity="0" />
+          <geom name="left_truss_44" type="capsule" fromto="0.95000 0.22900 0.05000 1.14000 0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="left_truss_45" type="capsule" fromto="0.95000 0.12400 -0.26300 1.14000 0.12400 -0.23800" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="left_truss_46" type="capsule" fromto="0.95000 0.01900 0.05000 0.95000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="left_truss_47" type="capsule" fromto="0.95000 0.22900 0.05000 1.14000 0.01900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="left_truss_48" type="capsule" fromto="0.95000 0.01900 0.05000 0.95000 0.12400 -0.26300" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.3974" contype="0" conaffinity="0" />
+          <geom name="left_truss_49" type="capsule" fromto="0.95000 0.12400 -0.26300 1.14000 0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4585" contype="0" conaffinity="0" />
+          <geom name="left_truss_50" type="capsule" fromto="0.95000 0.22900 0.05000 0.95000 0.12400 -0.26300" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.3974" contype="0" conaffinity="0" />
+          <geom name="left_truss_51" type="capsule" fromto="0.95000 0.12400 -0.26300 1.14000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4585" contype="0" conaffinity="0" />
+          <geom name="left_truss_52" type="capsule" fromto="1.14000 0.22900 0.05000 1.33000 0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="left_truss_53" type="capsule" fromto="1.14000 0.12400 -0.23800 1.33000 0.12400 -0.21300" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="left_truss_54" type="capsule" fromto="1.14000 0.01900 0.05000 1.14000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="left_truss_55" type="capsule" fromto="1.14000 0.01900 0.05000 1.33000 0.22900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="left_truss_56" type="capsule" fromto="1.14000 0.01900 0.05000 1.14000 0.12400 -0.23800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.3690" contype="0" conaffinity="0" />
+          <geom name="left_truss_57" type="capsule" fromto="1.14000 0.12400 -0.23800 1.33000 0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4341" contype="0" conaffinity="0" />
+          <geom name="left_truss_58" type="capsule" fromto="1.14000 0.22900 0.05000 1.14000 0.12400 -0.23800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.3690" contype="0" conaffinity="0" />
+          <geom name="left_truss_59" type="capsule" fromto="1.14000 0.12400 -0.23800 1.33000 0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4341" contype="0" conaffinity="0" />
+          <geom name="left_truss_60" type="capsule" fromto="1.33000 0.01900 0.05000 1.33000 0.22900 0.05000" size="0.0150" rgba="0.05 0.05 0.06 1.0" mass="0.4700" contype="1" conaffinity="1" />
+          <geom name="left_truss_61" type="capsule" fromto="1.33000 0.01900 0.05000 1.33000 0.12400 -0.21300" size="0.0150" rgba="0.05 0.05 0.06 1.0" mass="0.6338" contype="1" conaffinity="1" />
+          <geom name="left_truss_62" type="capsule" fromto="1.33000 0.22900 0.05000 1.33000 0.12400 -0.21300" size="0.0150" rgba="0.05 0.05 0.06 1.0" mass="0.6338" contype="1" conaffinity="1" />
+        </body>
+        <body name="chopstick_right" pos="0.050000 -0.210000 -0.080000">
+          <inertial pos="0.57924 -0.10255 -0.08069" mass="36.0000" fullinertia="1.04743 7.82925 7.26388 0.21949 -0.49222 -0.02604" />
+          <joint name="arm_right_hinge" type="hinge" axis="0 0 1" range="-1.00000 0.45000" damping="95" armature="3.5" frictionloss="2.0" solreflimit="0.015 1.0" solimplimit="0.95 0.99 0.001" />
+          <geom name="arm_right_rail" type="box" pos="0.68000 0.00500 0.07200" size="0.68 0.028 0.014" material="rail_mat" condim="6" friction="1.15 0.04 0.04" priority="1" solref="0.012 1.2" solimp="0.95 0.995 0.001" mass="5.3029" contype="1" conaffinity="1" />
+          <geom name="right_truss_00" type="capsule" fromto="0.00000 0.00000 -0.38800 0.00000 0.00000 0.09700" size="0.0260" rgba="0.05 0.05 0.06 1.0" mass="3.2612" contype="1" conaffinity="1" />
+          <geom name="right_truss_01" type="capsule" fromto="0.00000 0.00000 0.05000 0.00000 -0.01900 0.05000" size="0.0180" rgba="0.05 0.05 0.06 1.0" mass="0.0645" contype="1" conaffinity="1" />
+          <geom name="right_truss_02" type="capsule" fromto="0.00000 0.00000 0.05000 0.00000 -0.22900 0.05000" size="0.0180" rgba="0.05 0.05 0.06 1.0" mass="0.7380" contype="1" conaffinity="1" />
+          <geom name="right_truss_03" type="capsule" fromto="0.00000 0.00000 -0.38800 0.00000 -0.12400 -0.38800" size="0.0180" rgba="0.05 0.05 0.06 1.0" mass="0.3996" contype="1" conaffinity="1" />
+          <geom name="right_truss_04" type="capsule" fromto="0.00000 -0.22900 0.05000 0.19000 -0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="right_truss_05" type="capsule" fromto="0.00000 -0.12400 -0.38800 0.19000 -0.12400 -0.36300" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="right_truss_06" type="capsule" fromto="0.00000 -0.01900 0.05000 0.00000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="right_truss_07" type="capsule" fromto="0.00000 -0.01900 0.05000 0.19000 -0.22900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="right_truss_08" type="capsule" fromto="0.00000 -0.01900 0.05000 0.00000 -0.12400 -0.38800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5421" contype="0" conaffinity="0" />
+          <geom name="right_truss_09" type="capsule" fromto="0.00000 -0.12400 -0.38800 0.19000 -0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5884" contype="0" conaffinity="0" />
+          <geom name="right_truss_10" type="capsule" fromto="0.00000 -0.22900 0.05000 0.00000 -0.12400 -0.38800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5421" contype="0" conaffinity="0" />
+          <geom name="right_truss_11" type="capsule" fromto="0.00000 -0.12400 -0.38800 0.19000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5884" contype="0" conaffinity="0" />
+          <geom name="right_truss_12" type="capsule" fromto="0.19000 -0.22900 0.05000 0.38000 -0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="right_truss_13" type="capsule" fromto="0.19000 -0.12400 -0.36300 0.38000 -0.12400 -0.33800" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="right_truss_14" type="capsule" fromto="0.19000 -0.01900 0.05000 0.19000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="right_truss_15" type="capsule" fromto="0.19000 -0.22900 0.05000 0.38000 -0.01900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="right_truss_16" type="capsule" fromto="0.19000 -0.01900 0.05000 0.19000 -0.12400 -0.36300" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5129" contype="0" conaffinity="0" />
+          <geom name="right_truss_17" type="capsule" fromto="0.19000 -0.12400 -0.36300 0.38000 -0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5616" contype="0" conaffinity="0" />
+          <geom name="right_truss_18" type="capsule" fromto="0.19000 -0.22900 0.05000 0.19000 -0.12400 -0.36300" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5129" contype="0" conaffinity="0" />
+          <geom name="right_truss_19" type="capsule" fromto="0.19000 -0.12400 -0.36300 0.38000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5616" contype="0" conaffinity="0" />
+          <geom name="right_truss_20" type="capsule" fromto="0.38000 -0.22900 0.05000 0.57000 -0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="right_truss_21" type="capsule" fromto="0.38000 -0.12400 -0.33800 0.57000 -0.12400 -0.31300" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="right_truss_22" type="capsule" fromto="0.38000 -0.01900 0.05000 0.38000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="right_truss_23" type="capsule" fromto="0.38000 -0.01900 0.05000 0.57000 -0.22900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="right_truss_24" type="capsule" fromto="0.38000 -0.01900 0.05000 0.38000 -0.12400 -0.33800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4838" contype="0" conaffinity="0" />
+          <geom name="right_truss_25" type="capsule" fromto="0.38000 -0.12400 -0.33800 0.57000 -0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5351" contype="0" conaffinity="0" />
+          <geom name="right_truss_26" type="capsule" fromto="0.38000 -0.22900 0.05000 0.38000 -0.12400 -0.33800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4838" contype="0" conaffinity="0" />
+          <geom name="right_truss_27" type="capsule" fromto="0.38000 -0.12400 -0.33800 0.57000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5351" contype="0" conaffinity="0" />
+          <geom name="right_truss_28" type="capsule" fromto="0.57000 -0.22900 0.05000 0.76000 -0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="right_truss_29" type="capsule" fromto="0.57000 -0.12400 -0.31300 0.76000 -0.12400 -0.28800" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="right_truss_30" type="capsule" fromto="0.57000 -0.01900 0.05000 0.57000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="right_truss_31" type="capsule" fromto="0.57000 -0.22900 0.05000 0.76000 -0.01900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="right_truss_32" type="capsule" fromto="0.57000 -0.01900 0.05000 0.57000 -0.12400 -0.31300" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4548" contype="0" conaffinity="0" />
+          <geom name="right_truss_33" type="capsule" fromto="0.57000 -0.12400 -0.31300 0.76000 -0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5091" contype="0" conaffinity="0" />
+          <geom name="right_truss_34" type="capsule" fromto="0.57000 -0.22900 0.05000 0.57000 -0.12400 -0.31300" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4548" contype="0" conaffinity="0" />
+          <geom name="right_truss_35" type="capsule" fromto="0.57000 -0.12400 -0.31300 0.76000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.5091" contype="0" conaffinity="0" />
+          <geom name="right_truss_36" type="capsule" fromto="0.76000 -0.22900 0.05000 0.95000 -0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="right_truss_37" type="capsule" fromto="0.76000 -0.12400 -0.28800 0.95000 -0.12400 -0.26300" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="right_truss_38" type="capsule" fromto="0.76000 -0.01900 0.05000 0.76000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="right_truss_39" type="capsule" fromto="0.76000 -0.01900 0.05000 0.95000 -0.22900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="right_truss_40" type="capsule" fromto="0.76000 -0.01900 0.05000 0.76000 -0.12400 -0.28800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4260" contype="0" conaffinity="0" />
+          <geom name="right_truss_41" type="capsule" fromto="0.76000 -0.12400 -0.28800 0.95000 -0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4835" contype="0" conaffinity="0" />
+          <geom name="right_truss_42" type="capsule" fromto="0.76000 -0.22900 0.05000 0.76000 -0.12400 -0.28800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4260" contype="0" conaffinity="0" />
+          <geom name="right_truss_43" type="capsule" fromto="0.76000 -0.12400 -0.28800 0.95000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4835" contype="0" conaffinity="0" />
+          <geom name="right_truss_44" type="capsule" fromto="0.95000 -0.22900 0.05000 1.14000 -0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="right_truss_45" type="capsule" fromto="0.95000 -0.12400 -0.26300 1.14000 -0.12400 -0.23800" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="right_truss_46" type="capsule" fromto="0.95000 -0.01900 0.05000 0.95000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="right_truss_47" type="capsule" fromto="0.95000 -0.22900 0.05000 1.14000 -0.01900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="right_truss_48" type="capsule" fromto="0.95000 -0.01900 0.05000 0.95000 -0.12400 -0.26300" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.3974" contype="0" conaffinity="0" />
+          <geom name="right_truss_49" type="capsule" fromto="0.95000 -0.12400 -0.26300 1.14000 -0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4585" contype="0" conaffinity="0" />
+          <geom name="right_truss_50" type="capsule" fromto="0.95000 -0.22900 0.05000 0.95000 -0.12400 -0.26300" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.3974" contype="0" conaffinity="0" />
+          <geom name="right_truss_51" type="capsule" fromto="0.95000 -0.12400 -0.26300 1.14000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4585" contype="0" conaffinity="0" />
+          <geom name="right_truss_52" type="capsule" fromto="1.14000 -0.22900 0.05000 1.33000 -0.22900 0.05000" size="0.0160" rgba="0.05 0.05 0.06 1.0" mass="0.4838" contype="1" conaffinity="1" />
+          <geom name="right_truss_53" type="capsule" fromto="1.14000 -0.12400 -0.23800 1.33000 -0.12400 -0.21300" size="0.0170" rgba="0.05 0.05 0.06 1.0" mass="0.5509" contype="1" conaffinity="1" />
+          <geom name="right_truss_54" type="capsule" fromto="1.14000 -0.01900 0.05000 1.14000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.2528" contype="0" conaffinity="0" />
+          <geom name="right_truss_55" type="capsule" fromto="1.14000 -0.01900 0.05000 1.33000 -0.22900 0.05000" size="0.0100" rgba="0.08 0.08 0.09 1.0" mass="0.2817" contype="0" conaffinity="0" />
+          <geom name="right_truss_56" type="capsule" fromto="1.14000 -0.01900 0.05000 1.14000 -0.12400 -0.23800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.3690" contype="0" conaffinity="0" />
+          <geom name="right_truss_57" type="capsule" fromto="1.14000 -0.12400 -0.23800 1.33000 -0.01900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4341" contype="0" conaffinity="0" />
+          <geom name="right_truss_58" type="capsule" fromto="1.14000 -0.22900 0.05000 1.14000 -0.12400 -0.23800" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.3690" contype="0" conaffinity="0" />
+          <geom name="right_truss_59" type="capsule" fromto="1.14000 -0.12400 -0.23800 1.33000 -0.22900 0.05000" size="0.0110" rgba="0.08 0.08 0.09 1.0" mass="0.4341" contype="0" conaffinity="0" />
+          <geom name="right_truss_60" type="capsule" fromto="1.33000 -0.01900 0.05000 1.33000 -0.22900 0.05000" size="0.0150" rgba="0.05 0.05 0.06 1.0" mass="0.4700" contype="1" conaffinity="1" />
+          <geom name="right_truss_61" type="capsule" fromto="1.33000 -0.01900 0.05000 1.33000 -0.12400 -0.21300" size="0.0150" rgba="0.05 0.05 0.06 1.0" mass="0.6338" contype="1" conaffinity="1" />
+          <geom name="right_truss_62" type="capsule" fromto="1.33000 -0.22900 0.05000 1.33000 -0.12400 -0.21300" size="0.0150" rgba="0.05 0.05 0.06 1.0" mass="0.6338" contype="1" conaffinity="1" />
+        </body>
+      </body>
+      <camera name="cam_tower_carriage" pos="-1.65 -1.35 5.45" mode="targetbody" target="ship42" fovy="46" />
+      <camera name="cam_tower_top" pos="-0.85 0.35 12.20" mode="targetbody" target="ship42" fovy="36" />
+    </body>
+    <body name="ship42" pos="2.40 -2.80 34.00">
+      <freejoint name="ship_freejoint" />
+      <inertial pos="0 0 0" mass="21.00" diaginertia="8.60 8.60 0.50" />
+      <geom name="hull_steel" type="cylinder" pos="0.0 0.0 0.0078" size="0.175 0.8167" material="steel_mat" contype="1" conaffinity="1" condim="4" friction="0.75 0.02 0.02" />
+      <geom name="hull_tps" type="cylinder" pos="0.0062 0.0 0.0078" size="0.1734 0.8151" material="tps_mat" contype="0" conaffinity="0" />
+      <geom name="nose_cone_steel" type="ellipsoid" pos="0.0 0.0 0.8244" size="0.175 0.175 0.3733" material="steel_mat" contype="1" conaffinity="1" />
+      <geom name="nose_cone_tps" type="ellipsoid" pos="0.0047 0.0 0.8244" size="0.1734 0.1734 0.3718" material="tps_mat" contype="0" conaffinity="0" />
+      <site name="pin_center_site" pos="0 0 0.38697" size="0.025" rgba="1 0.3 0.1 0.8" />
+      <body name="flap_fwd_left" pos="0 0.17500 0.62752">
+        <inertial pos="0 0.0466667 0" mass="0.20" diaginertia="0.004 0.004 0.004" />
+        <joint name="flap_fl_joint" type="hinge" axis="0 0 1" range="-1.2 1.2" damping="1.5" />
+        <geom name="flap_fwd_left_core" type="mesh" mesh="flap_core_flap_fwd_left" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_left_edge_0" type="capsule" fromto="0.00000 -0.00300 0.08248 0.00000 -0.02036 0.35448" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_left_edge_1" type="capsule" fromto="0.00000 -0.02036 0.35448 0.00000 0.14500 0.22048" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_left_edge_2" type="capsule" fromto="0.00000 0.14500 0.22048 0.00000 0.14500 0.08248" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_left_edge_3" type="capsule" fromto="0.00000 0.14500 0.08248 0.00000 -0.00300 0.08248" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_left_corner_0" type="sphere" pos="0.00000 -0.00300 0.08248" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_left_corner_1" type="sphere" pos="0.00000 -0.02036 0.35448" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_left_corner_2" type="sphere" pos="0.00000 0.14500 0.22048" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_left_corner_3" type="sphere" pos="0.00000 0.14500 0.08248" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+      </body>
+      <body name="flap_fwd_right" pos="0 -0.17500 0.62752">
+        <inertial pos="0 -0.0466667 0" mass="0.20" diaginertia="0.004 0.004 0.004" />
+        <joint name="flap_fr_joint" type="hinge" axis="0 0 1" range="-1.2 1.2" damping="1.5" />
+        <geom name="flap_fwd_right_core" type="mesh" mesh="flap_core_flap_fwd_right" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_right_edge_0" type="capsule" fromto="0.00000 0.00300 0.08248 0.00000 0.02036 0.35448" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_right_edge_1" type="capsule" fromto="0.00000 0.02036 0.35448 0.00000 -0.14500 0.22048" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_right_edge_2" type="capsule" fromto="0.00000 -0.14500 0.22048 0.00000 -0.14500 0.08248" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_right_edge_3" type="capsule" fromto="0.00000 -0.14500 0.08248 0.00000 0.00300 0.08248" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_right_corner_0" type="sphere" pos="0.00000 0.00300 0.08248" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_right_corner_1" type="sphere" pos="0.00000 0.02036 0.35448" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_right_corner_2" type="sphere" pos="0.00000 -0.14500 0.22048" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_fwd_right_corner_3" type="sphere" pos="0.00000 -0.14500 0.08248" size="0.00550" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+      </body>
+      <body name="flap_aft_left" pos="0 0.17500 -0.52306">
+        <inertial pos="0 0.0622222 0" mass="0.20" diaginertia="0.006 0.006 0.006" />
+        <joint name="flap_al_joint" type="hinge" axis="0 0 1" range="-1.2 1.2" damping="1.5" />
+        <geom name="flap_aft_left_core" type="mesh" mesh="flap_core_flap_aft_left" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_left_edge_0" type="capsule" fromto="0.00000 -0.00300 -0.28494 0.00000 -0.00300 0.25506" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_left_edge_1" type="capsule" fromto="0.00000 -0.00300 0.25506 0.00000 0.18500 -0.01994" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_left_edge_2" type="capsule" fromto="0.00000 0.18500 -0.01994 0.00000 0.18500 -0.28494" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_left_edge_3" type="capsule" fromto="0.00000 0.18500 -0.28494 0.00000 -0.00300 -0.28494" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_left_corner_0" type="sphere" pos="0.00000 -0.00300 -0.28494" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_left_corner_1" type="sphere" pos="0.00000 -0.00300 0.25506" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_left_corner_2" type="sphere" pos="0.00000 0.18500 -0.01994" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_left_corner_3" type="sphere" pos="0.00000 0.18500 -0.28494" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+      </body>
+      <body name="flap_aft_right" pos="0 -0.17500 -0.52306">
+        <inertial pos="0 -0.0622222 0" mass="0.20" diaginertia="0.006 0.006 0.006" />
+        <joint name="flap_ar_joint" type="hinge" axis="0 0 1" range="-1.2 1.2" damping="1.5" />
+        <geom name="flap_aft_right_core" type="mesh" mesh="flap_core_flap_aft_right" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_right_edge_0" type="capsule" fromto="0.00000 0.00300 -0.28494 0.00000 0.00300 0.25506" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_right_edge_1" type="capsule" fromto="0.00000 0.00300 0.25506 0.00000 -0.18500 -0.01994" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_right_edge_2" type="capsule" fromto="0.00000 -0.18500 -0.01994 0.00000 -0.18500 -0.28494" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_right_edge_3" type="capsule" fromto="0.00000 -0.18500 -0.28494 0.00000 0.00300 -0.28494" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_right_corner_0" type="sphere" pos="0.00000 0.00300 -0.28494" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_right_corner_1" type="sphere" pos="0.00000 0.00300 0.25506" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_right_corner_2" type="sphere" pos="0.00000 -0.18500 -0.01994" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+        <geom name="flap_aft_right_corner_3" type="sphere" pos="0.00000 -0.18500 -0.28494" size="0.00650" rgba="0.14 0.15 0.17 1.0" contype="0" conaffinity="0" />
+      </body>
+      <body name="tvc_gimbal_mount" pos="0 0 -0.731111">
+        <inertial pos="0 0 -0.0466667" mass="1.40" diaginertia="0.025 0.025 0.012" />
+        <joint name="tvc_pitch" type="hinge" axis="0 1 0" range="-0.2618 0.2618" damping="2.2" />
+        <joint name="tvc_yaw" type="hinge" axis="1 0 0" range="-0.2618 0.2618" damping="2.2" />
+        <geom name="raptor_bell" type="cylinder" pos="0 0 -0.0466667" size="0.085 0.11" material="nozzle_mat" contype="0" conaffinity="0" />
+        <site name="thrust_site" pos="0 0 -0.132222" size="0.02" rgba="1 0.5 0 1" />
+        <body name="exhaust_plume" pos="0 0 -0.132222">
+          <inertial pos="0 0 -0.388889" mass="0.001" diaginertia="0.001 0.001 0.001" />
+          <geom name="plume_outer" type="cylinder" pos="0 0 -0.738889" size="0.16 0.95" material="plume_outer_mat" contype="0" conaffinity="0" />
+          <geom name="plume_core" type="cylinder" pos="0 0 -0.427778" size="0.08 0.55" material="plume_core_mat" contype="0" conaffinity="0" />
+          <geom name="shock_diamond_1" type="sphere" pos="0 0 -0.194444" size="0.065" material="diamond_mat" contype="0" conaffinity="0" />
+          <geom name="shock_diamond_2" type="sphere" pos="0 0 -0.427778" size="0.052" material="diamond_mat" contype="0" conaffinity="0" />
+          <geom name="shock_diamond_3" type="sphere" pos="0 0 -0.661111" size="0.040" material="diamond_mat" contype="0" conaffinity="0" />
+        </body>
+      </body>
+      <body name="rcs_pod_ne" pos="0.12374 0.12374 0.42497" euler="0 0 0.785398">
+        <geom name="rcs_housing_ne" type="box" size="0.022 0.026 0.036" rgba="0.14 0.16 0.20 1.0" contype="0" conaffinity="0" />
+        <geom name="rcs_nozzle_out_ne" type="cylinder" size="0.011 0.016" pos="0.024 0 0" euler="0 1.5708 0" rgba="0.35 0.38 0.42 1.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_core_ne" type="capsule" size="0.014 0.095" pos="0.130 0 0" euler="0 1.5708 0" rgba="0.90 0.98 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_outer_ne" type="capsule" size="0.034 0.135" pos="0.175 0 0" euler="0 1.5708 0" rgba="0.25 0.78 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_core_roll_ccw_1" type="capsule" size="0.012 0.085" pos="0.012 0.115 0" euler="1.5708 0 0" rgba="0.90 0.98 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_outer_roll_ccw_1" type="capsule" size="0.028 0.120" pos="0.012 0.155 0" euler="1.5708 0 0" rgba="0.25 0.78 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_core_roll_cw_1" type="capsule" size="0.012 0.085" pos="0.012 -0.115 0" euler="1.5708 0 0" rgba="0.90 0.98 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_outer_roll_cw_1" type="capsule" size="0.028 0.120" pos="0.012 -0.155 0" euler="1.5708 0 0" rgba="0.25 0.78 1.0 0.0" contype="0" conaffinity="0" />
+      </body>
+      <body name="rcs_pod_nw" pos="-0.12374 0.12374 0.42497" euler="0 0 2.35619">
+        <geom name="rcs_housing_nw" type="box" size="0.022 0.026 0.036" rgba="0.14 0.16 0.20 1.0" contype="0" conaffinity="0" />
+        <geom name="rcs_nozzle_out_nw" type="cylinder" size="0.011 0.016" pos="0.024 0 0" euler="0 1.5708 0" rgba="0.35 0.38 0.42 1.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_core_nw" type="capsule" size="0.014 0.095" pos="0.130 0 0" euler="0 1.5708 0" rgba="0.90 0.98 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_outer_nw" type="capsule" size="0.034 0.135" pos="0.175 0 0" euler="0 1.5708 0" rgba="0.25 0.78 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_core_roll_ccw_2" type="capsule" size="0.012 0.085" pos="0.012 0.115 0" euler="1.5708 0 0" rgba="0.90 0.98 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_outer_roll_ccw_2" type="capsule" size="0.028 0.120" pos="0.012 0.155 0" euler="1.5708 0 0" rgba="0.25 0.78 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_core_roll_cw_2" type="capsule" size="0.012 0.085" pos="0.012 -0.115 0" euler="1.5708 0 0" rgba="0.90 0.98 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_outer_roll_cw_2" type="capsule" size="0.028 0.120" pos="0.012 -0.155 0" euler="1.5708 0 0" rgba="0.25 0.78 1.0 0.0" contype="0" conaffinity="0" />
+      </body>
+      <body name="rcs_pod_se" pos="0.12374 -0.12374 0.42497" euler="0 0 -0.785398">
+        <geom name="rcs_housing_se" type="box" size="0.022 0.026 0.036" rgba="0.14 0.16 0.20 1.0" contype="0" conaffinity="0" />
+        <geom name="rcs_nozzle_out_se" type="cylinder" size="0.011 0.016" pos="0.024 0 0" euler="0 1.5708 0" rgba="0.35 0.38 0.42 1.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_core_se" type="capsule" size="0.014 0.095" pos="0.130 0 0" euler="0 1.5708 0" rgba="0.90 0.98 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_outer_se" type="capsule" size="0.034 0.135" pos="0.175 0 0" euler="0 1.5708 0" rgba="0.25 0.78 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_core_roll_ccw_3" type="capsule" size="0.012 0.085" pos="0.012 0.115 0" euler="1.5708 0 0" rgba="0.90 0.98 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_outer_roll_ccw_3" type="capsule" size="0.028 0.120" pos="0.012 0.155 0" euler="1.5708 0 0" rgba="0.25 0.78 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_core_roll_cw_3" type="capsule" size="0.012 0.085" pos="0.012 -0.115 0" euler="1.5708 0 0" rgba="0.90 0.98 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_outer_roll_cw_3" type="capsule" size="0.028 0.120" pos="0.012 -0.155 0" euler="1.5708 0 0" rgba="0.25 0.78 1.0 0.0" contype="0" conaffinity="0" />
+      </body>
+      <body name="rcs_pod_sw" pos="-0.12374 -0.12374 0.42497" euler="0 0 -2.35619">
+        <geom name="rcs_housing_sw" type="box" size="0.022 0.026 0.036" rgba="0.14 0.16 0.20 1.0" contype="0" conaffinity="0" />
+        <geom name="rcs_nozzle_out_sw" type="cylinder" size="0.011 0.016" pos="0.024 0 0" euler="0 1.5708 0" rgba="0.35 0.38 0.42 1.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_core_sw" type="capsule" size="0.014 0.095" pos="0.130 0 0" euler="0 1.5708 0" rgba="0.90 0.98 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_outer_sw" type="capsule" size="0.034 0.135" pos="0.175 0 0" euler="0 1.5708 0" rgba="0.25 0.78 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_core_roll_ccw_4" type="capsule" size="0.012 0.085" pos="0.012 0.115 0" euler="1.5708 0 0" rgba="0.90 0.98 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_outer_roll_ccw_4" type="capsule" size="0.028 0.120" pos="0.012 0.155 0" euler="1.5708 0 0" rgba="0.25 0.78 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_core_roll_cw_4" type="capsule" size="0.012 0.085" pos="0.012 -0.115 0" euler="1.5708 0 0" rgba="0.90 0.98 1.0 0.0" contype="0" conaffinity="0" />
+        <geom name="rcs_plume_outer_roll_cw_4" type="capsule" size="0.028 0.120" pos="0.012 -0.155 0" euler="1.5708 0 0" rgba="0.25 0.78 1.0 0.0" contype="0" conaffinity="0" />
+      </body>
+      <geom name="catch_pin_pad_left" type="box" size="0.024 0.008 0.028" pos="0.0 0.177 0.387" rgba="0.32 0.34 0.38 1.0" contype="0" conaffinity="0" />
+      <geom name="catch_pin_left" type="cylinder" size="0.0135 0.04100" pos="0.00000 0.21400 0.38700" euler="1.5708 0 0" rgba="0.82 0.84 0.88 1.0" friction="1.15 0.04 0.04" contype="1" conaffinity="1" condim="6" solref="0.012 1.2" solimp="0.95 0.995 0.001" priority="1" />
+      <geom name="catch_pin_tip_left" type="cylinder" size="0.0220 0.0040" pos="0.00000 0.25850 0.38700" euler="1.5708 0 0" rgba="0.90 0.55 0.15 1.0" contype="1" conaffinity="1" condim="6" friction="1.15 0.04 0.04" solref="0.012 1.2" solimp="0.95 0.995 0.001" priority="1" />
+      <geom name="catch_pin_pad_right" type="box" size="0.024 0.008 0.028" pos="0.0 -0.177 0.387" rgba="0.32 0.34 0.38 1.0" contype="0" conaffinity="0" />
+      <geom name="catch_pin_right" type="cylinder" size="0.0135 0.04100" pos="0.00000 -0.21400 0.38700" euler="1.5708 0 0" rgba="0.82 0.84 0.88 1.0" friction="1.15 0.04 0.04" contype="1" conaffinity="1" condim="6" solref="0.012 1.2" solimp="0.95 0.995 0.001" priority="1" />
+      <geom name="catch_pin_tip_right" type="cylinder" size="0.0220 0.0040" pos="0.00000 -0.25850 0.38700" euler="1.5708 0 0" rgba="0.90 0.55 0.15 1.0" contype="1" conaffinity="1" condim="6" friction="1.15 0.04 0.04" solref="0.012 1.2" solimp="0.95 0.995 0.001" priority="1" />
+      <camera name="cam_fwd_flap_1" pos="-0.06 0.25 0.79" fovy="64" xyaxes="-0.585162 0.804604 -0.100980 -0.808738 -0.588169 0.000000" />
+      <camera name="cam_fwd_flap_2" pos="-0.06 -0.25 0.79" fovy="64" xyaxes="-0.585162 -0.804604 -0.100980 0.808738 -0.588169 0.000000" />
+      <camera name="cam_aft_skirt" pos="-0.19 0.08 -0.78" fovy="72" xyaxes="-0.910950 0.303653 -0.279220 -0.316231 -0.948682 0.000000" />
+      <site name="dual_rcs_fwd_px_site" pos="0.2290 0.0000 0.7101" zaxis="1.0000 0.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_fwd_px_plume" type="capsule" fromto="0.2290 0.0000 0.7101 0.3890 0.0000 0.7101" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_fwd_nx_site" pos="-0.2290 0.0000 0.7101" zaxis="-1.0000 0.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_fwd_nx_plume" type="capsule" fromto="-0.2290 0.0000 0.7101 -0.3890 0.0000 0.7101" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_fwd_py_site" pos="0.0000 0.2290 0.7101" zaxis="0.0000 1.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_fwd_py_plume" type="capsule" fromto="0.0000 0.2290 0.7101 0.0000 0.3890 0.7101" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_fwd_ny_site" pos="0.0000 -0.2290 0.7101" zaxis="0.0000 -1.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_fwd_ny_plume" type="capsule" fromto="0.0000 -0.2290 0.7101 0.0000 -0.3890 0.7101" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_fwd_roll_pos_a_site" pos="0.0000 0.2290 0.7101" zaxis="1.0000 0.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_fwd_roll_pos_a_plume" type="capsule" fromto="0.0000 0.2290 0.7101 0.1600 0.2290 0.7101" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_fwd_roll_pos_b_site" pos="0.0000 -0.2290 0.7101" zaxis="-1.0000 0.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_fwd_roll_pos_b_plume" type="capsule" fromto="0.0000 -0.2290 0.7101 -0.1600 -0.2290 0.7101" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_fwd_roll_neg_a_site" pos="0.0000 0.2290 0.7101" zaxis="-1.0000 0.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_fwd_roll_neg_a_plume" type="capsule" fromto="0.0000 0.2290 0.7101 -0.1600 0.2290 0.7101" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_fwd_roll_neg_b_site" pos="0.0000 -0.2290 0.7101" zaxis="1.0000 0.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_fwd_roll_neg_b_plume" type="capsule" fromto="0.0000 -0.2290 0.7101 0.1600 -0.2290 0.7101" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_aft_px_site" pos="0.2290 0.0000 -0.6281" zaxis="1.0000 0.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_aft_px_plume" type="capsule" fromto="0.2290 0.0000 -0.6281 0.3890 0.0000 -0.6281" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_aft_nx_site" pos="-0.2290 0.0000 -0.6281" zaxis="-1.0000 0.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_aft_nx_plume" type="capsule" fromto="-0.2290 0.0000 -0.6281 -0.3890 0.0000 -0.6281" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_aft_py_site" pos="0.0000 0.2290 -0.6281" zaxis="0.0000 1.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_aft_py_plume" type="capsule" fromto="0.0000 0.2290 -0.6281 0.0000 0.3890 -0.6281" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_aft_ny_site" pos="0.0000 -0.2290 -0.6281" zaxis="0.0000 -1.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_aft_ny_plume" type="capsule" fromto="0.0000 -0.2290 -0.6281 0.0000 -0.3890 -0.6281" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_aft_roll_pos_a_site" pos="0.0000 0.2290 -0.6281" zaxis="1.0000 0.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_aft_roll_pos_a_plume" type="capsule" fromto="0.0000 0.2290 -0.6281 0.1600 0.2290 -0.6281" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_aft_roll_pos_b_site" pos="0.0000 -0.2290 -0.6281" zaxis="-1.0000 0.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_aft_roll_pos_b_plume" type="capsule" fromto="0.0000 -0.2290 -0.6281 -0.1600 -0.2290 -0.6281" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_aft_roll_neg_a_site" pos="0.0000 0.2290 -0.6281" zaxis="-1.0000 0.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_aft_roll_neg_a_plume" type="capsule" fromto="0.0000 0.2290 -0.6281 -0.1600 0.2290 -0.6281" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+      <site name="dual_rcs_aft_roll_neg_b_site" pos="0.0000 -0.2290 -0.6281" zaxis="1.0000 0.0000 0.0000" size="0.007" />
+      <geom name="dual_rcs_aft_roll_neg_b_plume" type="capsule" fromto="0.0000 -0.2290 -0.6281 0.1600 -0.2290 -0.6281" size="0.008" rgba="0.80 0.94 1.0 0.0" contype="0" conaffinity="0" mass="0" />
+    </body>
+    <camera name="cam_pad_telephoto" pos="9.50 -10.50 0.85" mode="targetbody" target="ship42" fovy="26" />
+    <camera name="cam_drone_chase" pos="5.20 5.80 7.40" mode="targetbody" target="ship42" fovy="38" />
+    <camera name="arm_tower_cam" pos="2.3000 -0.4000 3.9920" xyaxes="0.14655 0.98920 -0.00000 0.00000 0.00000 1.00000" fovy="65" />
+  </worldbody>
+  <actuator>
+    <position name="act_arm_left" joint="arm_left_hinge" kp="6000" ctrlrange="-0.45000 1.00000" forcerange="-4000 4000" forcelimited="true" kv="720" />
+    <position name="act_arm_right" joint="arm_right_hinge" kp="6000" ctrlrange="-1.00000 0.45000" forcerange="-4000 4000" forcelimited="true" kv="720" />
+    <position name="act_tvc_pitch" joint="tvc_pitch" kp="35" ctrlrange="-0.2618 0.2618" />
+    <position name="act_tvc_yaw" joint="tvc_yaw" kp="35" ctrlrange="-0.2618 0.2618" />
+    <position name="act_flap_fl" joint="flap_fl_joint" kp="15" ctrlrange="-1.2 1.2" />
+    <position name="act_flap_fr" joint="flap_fr_joint" kp="15" ctrlrange="-1.2 1.2" />
+    <position name="act_flap_al" joint="flap_al_joint" kp="15" ctrlrange="-1.2 1.2" />
+    <position name="act_flap_ar" joint="flap_ar_joint" kp="15" ctrlrange="-1.2 1.2" />
+    <general name="dual_rcs_fwd_px_act" site="dual_rcs_fwd_px_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_fwd_nx_act" site="dual_rcs_fwd_nx_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_fwd_py_act" site="dual_rcs_fwd_py_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_fwd_ny_act" site="dual_rcs_fwd_ny_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_fwd_roll_pos_a_act" site="dual_rcs_fwd_roll_pos_a_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_fwd_roll_pos_b_act" site="dual_rcs_fwd_roll_pos_b_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_fwd_roll_neg_a_act" site="dual_rcs_fwd_roll_neg_a_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_fwd_roll_neg_b_act" site="dual_rcs_fwd_roll_neg_b_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_aft_px_act" site="dual_rcs_aft_px_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_aft_nx_act" site="dual_rcs_aft_nx_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_aft_py_act" site="dual_rcs_aft_py_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_aft_ny_act" site="dual_rcs_aft_ny_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_aft_roll_pos_a_act" site="dual_rcs_aft_roll_pos_a_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_aft_roll_pos_b_act" site="dual_rcs_aft_roll_pos_b_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_aft_roll_neg_a_act" site="dual_rcs_aft_roll_neg_a_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+    <general name="dual_rcs_aft_roll_neg_b_act" site="dual_rcs_aft_roll_neg_b_site" gear="0 0 -18.00 0 0 0" ctrlrange="0 1" ctrllimited="true" />
+  </actuator>
+  <contact>
+    <exclude body1="chopstick_carriage" body2="chopstick_left" />
+    <exclude body1="chopstick_carriage" body2="chopstick_right" />
+    <exclude body1="chopstick_left" body2="chopstick_right" />
+  </contact>
+  <statistic extent="5.0" center="0 0 3.0" />
+</mujoco>

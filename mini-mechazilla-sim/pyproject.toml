@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-mechazilla-sim"
+version = "0.1.0"
+description = "6-DoF MuJoCo and LCVx GNC simulation for a 300 mm x 1.50 m VTVL booster"
+requires-python = ">=3.10"
+dependencies = [
+    "mujoco>=3.1.0",
+    "cvxpy>=1.4.0",
+    "clarabel>=0.7.0",
+    "numpy>=1.26.0",
+    "scipy>=1.11.0",
+    "pyyaml>=6.0.1",
+    "matplotlib>=3.8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

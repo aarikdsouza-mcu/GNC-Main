@@ -1,0 +1,233 @@
+<mujoco model="cybertruck_1_4_thruster">
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="RK4"/>
+
+  <statistic extent="1.5" center="0 0 0.25"/>
+
+  <visual>
+    <headlight ambient="0.24 0.20 0.18" diffuse="0.40 0.32 0.26" specular="0.25 0.25 0.25"/>
+    <rgba haze="0.92 0.65 0.42 1"/>
+    <map fogstart="35" fogend="160" znear="0.005" zfar="500"/>
+  </visual>
+
+  <default>
+    <joint damping="0.4"/>
+    <geom friction="1.25 0.01 0.005" condim="3"/>
+    <general ctrlrange="0 1" ctrllimited="true"/>
+  </default>
+
+  <asset>
+    <texture name="golden_sky" type="skybox" builtin="gradient" rgb1="0.16 0.24 0.42" rgb2="0.98 0.62 0.28" width="512" height="512"/>
+    <texture name="grid" type="2d" builtin="checker" rgb1=".26 .22 .19" rgb2=".34 .29 .25" width="512" height="512"/>
+    <material name="grid_mat" texture="grid" texrepeat="40 40" reflectance="0.18"/>
+    <material name="cad_steel" rgba="0.72 0.75 0.80 1" metallic="0.55" roughness="0.32"/>
+    <material name="dark_trim" rgba="0.12 0.13 0.15 1" roughness="0.60"/>
+    <material name="well_liner" rgba="0.06 0.06 0.07 1" roughness="0.90"/>
+    <material name="tire_mat" rgba="0.10 0.10 0.11 1" roughness="0.85"/>
+    <material name="rim_mat" rgba="0.34 0.36 0.39 1" metallic="0.70"/>
+    <material name="ramp_mat" rgba="0.32 0.34 0.38 1" roughness="0.75"/>
+    <material name="ramp_stripe" rgba="0.95 0.55 0.12 1" emission="0.30"/>
+    <material name="nozzle_cyan" rgba="0.45 0.90 0.98 1" metallic="0.60"/>
+    <material name="nozzle_purp" rgba="0.72 0.55 0.95 1" metallic="0.60"/>
+
+    <!-- Single Clean Low-Poly CAD Upper Shell (sharp single roof peak, clean bevels) -->
+    <mesh name="ct_cad_upper" vertex="
+      -0.710 -0.248  0.115   -0.710  0.248  0.115
+      -0.710 -0.254  0.068   -0.710  0.254  0.068
+       0.680 -0.254  0.068    0.680  0.254  0.068
+       0.710 -0.242  0.025    0.710  0.242  0.025
+       0.060 -0.214  0.245    0.060  0.214  0.245
+    "/>
+
+    <!-- Clean Front Nose Block (ahead of front wheel well) -->
+    <mesh name="ct_cad_nose" vertex="
+       0.594 -0.254  0.068    0.594  0.254  0.068
+       0.680 -0.254  0.068    0.680  0.254  0.068
+       0.710 -0.242  0.025    0.710  0.242  0.025
+       0.682 -0.244 -0.032    0.682  0.244 -0.032
+       0.594 -0.252 -0.032    0.594  0.252 -0.032
+    "/>
+
+    <!-- Clean Mid-Section Rocker & Doors (between front & rear wheel wells) -->
+    <mesh name="ct_cad_mid" vertex="
+      -0.315 -0.254  0.068   -0.315  0.254  0.068
+       0.315 -0.254  0.068    0.315  0.254  0.068
+       0.315 -0.254 -0.036    0.315  0.254 -0.036
+      -0.315 -0.254 -0.036   -0.315  0.254 -0.036
+    "/>
+
+    <!-- Clean Rear Quarter Block (behind rear wheel well) -->
+    <mesh name="ct_cad_rear" vertex="
+      -0.710 -0.254  0.068   -0.710  0.254  0.068
+      -0.594 -0.254  0.068   -0.594  0.254  0.068
+      -0.594 -0.252 -0.032   -0.594  0.252 -0.032
+      -0.710 -0.246 -0.032   -0.710  0.246 -0.032
+    "/>
+  </asset>
+
+  <worldbody>
+    <light name="golden_sun" directional="true" pos="40 18 12" dir="-0.88 -0.38 -0.27"
+           diffuse="1.0 0.70 0.38" specular="1.0 0.80 0.55"/>
+    <light name="sky_fill" directional="true" pos="-10 -10 25" dir="0.3 0.3 -0.9"
+           diffuse="0.24 0.30 0.44" specular="0.15 0.20 0.30"/>
+
+        <geom name="ground" type="plane" size="150 150 0.1" material="grid_mat"/>
+
+    <!-- Trackside Fixed Auto-Tracking Cameras (cycle with '[' and ']') -->
+    <camera name="ramp_side_cam" pos="15.2 -4.2 1.35" mode="targetbody" target="chassis" fovy="42"/>
+    <camera name="landing_zone_cam" pos="34.5 -4.8 0.85" mode="targetbody" target="chassis" fovy="40"/>
+
+    <!-- 3-Stage Smooth Curved Launch Ramp at x = 14.0 m -->
+    <body name="ramp_assembly" pos="14.0 0 0">
+      <geom name="ramp_stage1" type="box" pos="-2.35 0 0.020" euler="0 -6 0"  size="0.48 1.40 0.025" material="ramp_mat"/>
+      <geom name="ramp_stage2" type="box" pos="-1.50 0 0.135" euler="0 -12 0" size="0.48 1.40 0.035" material="ramp_mat"/>
+      <geom name="ramp_main"   type="box" pos="0 0 0.475"    euler="0 -18 0" size="1.25 1.40 0.050" material="ramp_mat"/>
+      <geom name="ramp_center_stripe" type="box" pos="0 0 0.527" euler="0 -18 0" size="1.24 0.06 0.003" material="ramp_stripe" contype="0" conaffinity="0"/>
+      <geom name="ramp_support" type="box" pos="1.05 0 0.42" size="0.12 1.38 0.42" material="dark_trim"/>
+    </body>
+
+    <body name="chassis" pos="0 0 0.24">
+      <freejoint name="root"/>
+      <inertial pos="0 0 0.02" mass="40.99" diaginertia="1.30 7.20 7.65"/>
+
+      <!-- Single Non-Interfering Collision Box -->
+      <geom name="chassis_collider" type="box" pos="0 0 0.045" size="0.69 0.160 0.075" rgba="0 0 0 0"/>
+
+      <!-- Pure Clean Low-Poly CAD Body (zero overlapping overlays or z-fighting) -->
+      <geom name="cad_upper" type="mesh" mesh="ct_cad_upper" material="cad_steel" contype="0" conaffinity="0"/>
+      <geom name="cad_nose"  type="mesh" mesh="ct_cad_nose"  material="cad_steel" contype="0" conaffinity="0"/>
+      <geom name="cad_mid"   type="mesh" mesh="ct_cad_mid"   material="cad_steel" contype="0" conaffinity="0"/>
+      <geom name="cad_rear"  type="mesh" mesh="ct_cad_rear"  material="cad_steel" contype="0" conaffinity="0"/>
+      <geom name="inner_tub" type="box" pos="0 0 0.025" size="0.65 0.162 0.062" material="well_liner" contype="0" conaffinity="0"/>
+
+      <!-- Subtle Dark Rocker Trim -->
+      <geom name="rocker_l" type="box" pos="0  0.252 -0.036" size="0.312 0.004 0.008" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="rocker_r" type="box" pos="0 -0.252 -0.036" size="0.312 0.004 0.008" material="dark_trim" contype="0" conaffinity="0"/>
+
+      <!-- Clean Wheel Arch Fenders -->
+      <geom name="arch_fl_top" type="box" pos="0.4544 0.254 0.066" size="0.060 0.014 0.009" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_fl_fc"  type="box" pos="0.5565 0.254 0.025" euler="0  43 0" size="0.060 0.014 0.009" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_fl_rc"  type="box" pos="0.3523 0.254 0.025" euler="0 -43 0" size="0.060 0.014 0.009" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_fl_fv"  type="box" pos="0.5940 0.254 -0.022" size="0.009 0.014 0.026" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_fl_rv"  type="box" pos="0.3148 0.254 -0.022" size="0.009 0.014 0.026" material="dark_trim" contype="0" conaffinity="0"/>
+
+      <geom name="arch_fr_top" type="box" pos="0.4544 -0.254 0.066" size="0.060 0.014 0.009" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_fr_fc"  type="box" pos="0.5565 -0.254 0.025" euler="0  43 0" size="0.060 0.014 0.009" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_fr_rc"  type="box" pos="0.3523 -0.254 0.025" euler="0 -43 0" size="0.060 0.014 0.009" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_fr_fv"  type="box" pos="0.5940 -0.254 -0.022" size="0.009 0.014 0.026" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_fr_rv"  type="box" pos="0.3148 -0.254 -0.022" size="0.009 0.014 0.026" material="dark_trim" contype="0" conaffinity="0"/>
+
+      <geom name="arch_rl_top" type="box" pos="-0.4544 0.254 0.066" size="0.060 0.014 0.009" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_rl_fc"  type="box" pos="-0.3523 0.254 0.025" euler="0  43 0" size="0.060 0.014 0.009" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_rl_rc"  type="box" pos="-0.5565 0.254 0.025" euler="0 -43 0" size="0.060 0.014 0.009" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_rl_fv"  type="box" pos="-0.3148 0.254 -0.022" size="0.009 0.014 0.026" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_rl_rv"  type="box" pos="-0.5940 0.254 -0.022" size="0.009 0.014 0.026" material="dark_trim" contype="0" conaffinity="0"/>
+
+      <geom name="arch_rr_top" type="box" pos="-0.4544 -0.254 0.066" size="0.060 0.014 0.009" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_rr_fc"  type="box" pos="-0.3523 -0.254 0.025" euler="0  43 0" size="0.060 0.014 0.009" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_rr_rc"  type="box" pos="-0.5565 -0.254 0.025" euler="0 -43 0" size="0.060 0.014 0.009" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_rr_fv"  type="box" pos="-0.3148 -0.254 -0.022" size="0.009 0.014 0.026" material="dark_trim" contype="0" conaffinity="0"/>
+      <geom name="arch_rr_rv"  type="box" pos="-0.5940 -0.254 -0.022" size="0.009 0.014 0.026" material="dark_trim" contype="0" conaffinity="0"/>
+
+            <site name="imu_site" pos="0 0 0.02" size="0.015" rgba="1 0 0 1"/>
+
+      <!-- Onboard & Chase Cameras -->
+      <camera name="chase_cam" pos="-2.45 0.0 0.78" xyaxes="0 -1 0 0.28 0 0.96" mode="trackcom" fovy="48"/>
+      <camera name="hood_pov" pos="0.18 0.0 0.26" xyaxes="0 -1 0 0.15 0 0.99" fovy="58"/>
+      <camera name="wheel_arch_cam" pos="0.12 -0.68 -0.02" xyaxes="0.88 0.47 0 -0.05 0.09 0.99" fovy="45"/>
+
+      <!-- 4 Main Rear Launch Thrusters (555.2 N each -> +X body force) -->
+      <site name="t_rear_1" pos="-0.715  0.15  0.035" size="0.016" rgba="1 0.45 0 1"/>
+      <site name="t_rear_4" pos="-0.715 -0.15  0.035" size="0.016" rgba="1 0.45 0 1"/>
+
+      <!-- 4 Corner Downward Thrusters (416.4 N peak each -> +Z body lift) -->
+      <geom name="noz_fl" type="cylinder" pos=" 0.64  0.19 -0.044" size="0.016 0.022" material="nozzle_cyan" contype="0" conaffinity="0"/>
+      <geom name="noz_fr" type="cylinder" pos=" 0.64 -0.19 -0.044" size="0.016 0.022" material="nozzle_purp" contype="0" conaffinity="0"/>
+      <geom name="noz_rl" type="cylinder" pos="-0.64  0.19 -0.044" size="0.016 0.022" material="nozzle_cyan" contype="0" conaffinity="0"/>
+      <geom name="noz_rr" type="cylinder" pos="-0.64 -0.19 -0.044" size="0.016 0.022" material="nozzle_purp" contype="0" conaffinity="0"/>
+
+      <site name="t_down_fl" pos=" 0.64  0.19 -0.064" size="0.014" rgba="0 0.85 1 1"/>
+      <site name="t_down_fr" pos=" 0.64 -0.19 -0.064" size="0.014" rgba="0.7 0.4 1 1"/>
+      <site name="t_down_rl" pos="-0.64  0.19 -0.064" size="0.014" rgba="0 0.85 1 1"/>
+      <site name="t_down_rr" pos="-0.64 -0.19 -0.064" size="0.014" rgba="0.7 0.4 1 1"/>
+
+      <!-- 2 Front Pitch / Reverse Braking Thrusters (277.6 N each -> -X body force) -->
+      <site name="t_front_l" pos="0.715  0.14 0.01" size="0.016" rgba="0.2 1 0.4 1"/>
+      <site name="t_front_r" pos="0.715 -0.14 0.01" size="0.016" rgba="0.2 1 0.4 1"/>
+
+      <!-- Front Left Wheel -->
+      <body name="susp_fl_body" pos="0.4544 0.224 -0.078">
+        <inertial pos="0 0 0" mass="0.15" diaginertia="0.001 0.001 0.001"/>
+        <joint name="susp_fl" type="slide" axis="0 0 1" range="-0.045 0.045" stiffness="5200" damping="320"/>
+        <body name="steer_fl_body">
+          <inertial pos="0 0 0" mass="0.15" diaginertia="0.001 0.001 0.001"/>
+          <joint name="steer_fl" type="hinge" axis="0 0 1" range="-0.60 0.60" damping="2.5"/>
+          <geom name="wheel_fl" type="cylinder" size="0.110 0.036" euler="90 0 0" mass="1.25" material="tire_mat"/>
+          <geom name="rim_fl" type="cylinder" size="0.062 0.0375" euler="90 0 0" material="rim_mat" contype="0" conaffinity="0"/>
+          <joint name="drive_fl" type="hinge" axis="0 1 0" damping="0.08"/>
+        </body>
+      </body>
+
+      <!-- Front Right Wheel -->
+      <body name="susp_fr_body" pos="0.4544 -0.224 -0.078">
+        <inertial pos="0 0 0" mass="0.15" diaginertia="0.001 0.001 0.001"/>
+        <joint name="susp_fr" type="slide" axis="0 0 1" range="-0.045 0.045" stiffness="5200" damping="320"/>
+        <body name="steer_fr_body">
+          <inertial pos="0 0 0" mass="0.15" diaginertia="0.001 0.001 0.001"/>
+          <joint name="steer_fr" type="hinge" axis="0 0 1" range="-0.60 0.60" damping="2.5"/>
+          <geom name="wheel_fr" type="cylinder" size="0.110 0.036" euler="90 0 0" mass="1.25" material="tire_mat"/>
+          <geom name="rim_fr" type="cylinder" size="0.062 0.0375" euler="90 0 0" material="rim_mat" contype="0" conaffinity="0"/>
+          <joint name="drive_fr" type="hinge" axis="0 1 0" damping="0.08"/>
+        </body>
+      </body>
+
+      <!-- Rear Left Wheel -->
+      <body name="susp_rl_body" pos="-0.4544 0.224 -0.078">
+        <inertial pos="0 0 0" mass="0.15" diaginertia="0.001 0.001 0.001"/>
+        <joint name="susp_rl" type="slide" axis="0 0 1" range="-0.045 0.045" stiffness="5500" damping="340"/>
+        <body name="steer_rl_body">
+          <inertial pos="0 0 0" mass="0.15" diaginertia="0.001 0.001 0.001"/>
+          <joint name="steer_rl" type="hinge" axis="0 0 1" range="-0.20 0.20" damping="2.5"/>
+          <geom name="wheel_rl" type="cylinder" size="0.110 0.036" euler="90 0 0" mass="1.25" material="tire_mat"/>
+          <geom name="rim_rl" type="cylinder" size="0.062 0.0375" euler="90 0 0" material="rim_mat" contype="0" conaffinity="0"/>
+          <joint name="drive_rl" type="hinge" axis="0 1 0" damping="0.08"/>
+        </body>
+      </body>
+
+      <!-- Rear Right Wheel -->
+      <body name="susp_rr_body" pos="-0.4544 -0.224 -0.078">
+        <inertial pos="0 0 0" mass="0.15" diaginertia="0.001 0.001 0.001"/>
+        <joint name="susp_rr" type="slide" axis="0 0 1" range="-0.045 0.045" stiffness="5500" damping="340"/>
+        <body name="steer_rr_body">
+          <inertial pos="0 0 0" mass="0.15" diaginertia="0.001 0.001 0.001"/>
+          <joint name="steer_rr" type="hinge" axis="0 0 1" range="-0.20 0.20" damping="2.5"/>
+          <geom name="wheel_rr" type="cylinder" size="0.110 0.036" euler="90 0 0" mass="1.25" material="tire_mat"/>
+          <geom name="rim_rr" type="cylinder" size="0.062 0.0375" euler="90 0 0" material="rim_mat" contype="0" conaffinity="0"/>
+          <joint name="drive_rr" type="hinge" axis="0 1 0" damping="0.08"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <position name="act_steer_fl" joint="steer_fl" kp="220" ctrlrange="-0.60 0.60"/>
+    <position name="act_steer_fr" joint="steer_fr" kp="220" ctrlrange="-0.60 0.60"/>
+    <position name="act_steer_rl" joint="steer_rl" kp="220" ctrlrange="-0.20 0.20"/>
+    <position name="act_steer_rr" joint="steer_rr" kp="220" ctrlrange="-0.20 0.20"/>
+
+    <motor name="act_drive_fl" joint="drive_fl" gear="1" ctrlrange="-40 40"/>
+    <motor name="act_drive_fr" joint="drive_fr" gear="1" ctrlrange="-40 40"/>
+    <motor name="act_drive_rl" joint="drive_rl" gear="1" ctrlrange="-55 55"/>
+    <motor name="act_drive_rr" joint="drive_rr" gear="1" ctrlrange="-55 55"/>
+
+    <general name="u_rear_1" site="t_rear_1" gear="555.2 0 0 0 0 0"/>
+    <general name="u_rear_4" site="t_rear_4" gear="555.2 0 0 0 0 0"/>
+
+    <general name="u_down_fl" site="t_down_fl" gear="0 0 381.9 0 0 0"/>
+    <general name="u_down_fr" site="t_down_fr" gear="0 0 381.9 0 0 0"/>
+    <general name="u_down_rl" site="t_down_rl" gear="0 0 381.9 0 0 0"/>
+    <general name="u_down_rr" site="t_down_rr" gear="0 0 381.9 0 0 0"/>
+
+    <general name="u_front_l" site="t_front_l" gear="-277.6 0 0 0 0 0"/>
+    <general name="u_front_r" site="t_front_r" gear="-277.6 0 0 0 0 0"/>
+  </actuator>
+</mujoco>

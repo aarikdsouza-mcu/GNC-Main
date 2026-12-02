@@ -1,0 +1,129 @@
+<mujoco model="leap_n2_dacs_10kg">
+  <option timestep="0.001" gravity="0 0 -9.81" density="1.225" viscosity="1.8e-5" integrator="RK4"/>
+
+  <visual>
+    <headlight ambient="0.25 0.22 0.24" diffuse="0.40 0.35 0.32" specular="0.15 0.15 0.15"/>
+    <rgba haze="0.22 0.15 0.14 1"/>
+    <map fogstart="25" fogend="160"/>
+    <quality shadowsize="4096"/>
+  </visual>
+
+  <asset>
+    <!-- Open-Air Sunset / Dusk Horizon Sky -->
+    <texture type="skybox" builtin="gradient" rgb1="0.92 0.44 0.20" rgb2="0.06 0.09 0.22" width="512" height="512"/>
+    <texture type="2d" name="ground_tex" builtin="checker" rgb1="0.17 0.15 0.14" rgb2="0.21 0.19 0.17" width="128" height="128"/>
+    <material name="floor_mat" texture="ground_tex" texrepeat="120 120" reflectance="0.08"/>
+    <material name="chassis_alu" rgba="0.78 0.80 0.84 0.72" specular="0.85" shininess="0.8"/>
+    <material name="n2_copv" rgba="0.14 0.42 0.82 1" specular="0.7"/>
+    <material name="nozzle_steel" rgba="0.24 0.24 0.28 1" specular="0.9"/>
+  </asset>
+
+  <worldbody>
+    <!-- Low-Angle Golden-Hour Sunset Key Light -->
+    <light pos="-18 -18 8.0" dir="0.65 0.65 -0.38" diffuse="1.0 0.58 0.30" specular="0.65 0.45 0.28" castshadow="true"/>
+    <!-- Cool Twilight Zenith Sky Fill -->
+    <light pos="8 8 20" dir="-0.25 -0.25 -0.93" diffuse="0.26 0.34 0.56" specular="0.18 0.22 0.32" castshadow="false"/>
+
+    <!-- Open-Air 400m x 400m Test Range Floor -->
+    <geom name="range_floor" type="plane" size="200 200 0.1" material="floor_mat" friction="0.8 0.01 0.001"/>
+
+    <!-- Range Reference Pylons (5m apart for speed perception) -->
+    <geom name="pylon_1" type="cylinder" fromto="4 -3 0 4 -3 3.0" size="0.04" rgba="0.8 0.35 0.15 0.8"/>
+    <geom name="pylon_2" type="cylinder" fromto="4  3 0 4  3 3.0" size="0.04" rgba="0.8 0.35 0.15 0.8"/>
+    <geom name="pylon_3" type="cylinder" fromto="9 -3 0 9 -3 3.0" size="0.04" rgba="0.8 0.35 0.15 0.8"/>
+    <geom name="pylon_4" type="cylinder" fromto="9  3 0 9  3 3.0" size="0.04" rgba="0.8 0.35 0.15 0.8"/>
+
+    <!-- Wide Open-Air Range Camera -->
+    <camera name="range_overview" pos="3.5 -3.8 2.6" xyaxes="0.73 0.68 0 -0.22 0.24 0.94" fovy="52"/>
+
+    <!-- Glowing Red Target Sphere -->
+    <body name="target_marker" mocap="true" pos="1.5 0 2.0">
+      <geom type="sphere" size="0.05" rgba="1.0 0.18 0.12 0.95" contype="0" conaffinity="0"/>
+    </body>
+
+    <!-- Compact Real-LEAP Vehicle -->
+    <body name="leap_body" pos="0 0 2.0">
+      <freejoint name="root"/>
+      <inertial pos="0 0 0" mass="10.0" diaginertia="0.10 0.18 0.18"/>
+
+      <!-- Switchable Cameras (press [ or ] in viewer) -->
+      <camera name="chase_cam" mode="trackcom" pos="-1.45 -1.10 0.45" xyaxes="0.60 -0.80 0 0.22 0.17 0.96" fovy="55"/>
+      <camera name="seeker_pov" pos="0.22 0 0" xyaxes="0 -1 0 0 0 1" fovy="68"/>
+      <camera name="cruciform_close" mode="trackcom" pos="0.10 -0.95 0.08" xyaxes="1 0 0 0 0.08 0.99" fovy="45"/>
+
+      <geom name="fuselage" type="cylinder" fromto="-0.19 0 0 0.15 0 0" size="0.115" material="chassis_alu"/>
+      <geom name="seeker_nose" type="cylinder" fromto="0.15 0 0 0.21 0 0" size="0.085" rgba="0.1 0.1 0.12 1"/>
+
+      <!-- 4x Axial 2L Divert COPV Tanks -->
+      <geom name="tank_div_top" type="capsule" fromto="-0.11 0 0.082 0.11 0 0.082" size="0.046" material="n2_copv"/>
+      <geom name="tank_div_bot" type="capsule" fromto="-0.11 0 -0.082 0.11 0 -0.082" size="0.046" material="n2_copv"/>
+      <geom name="tank_div_left" type="capsule" fromto="-0.11 0.082 0 0.11 0.082 0" size="0.046" material="n2_copv"/>
+      <geom name="tank_div_right" type="capsule" fromto="-0.11 -0.082 0 0.11 -0.082 0" size="0.046" material="n2_copv"/>
+      <geom name="tank_acs" type="capsule" fromto="-0.18 0 0 -0.06 0 0" size="0.038" material="n2_copv"/>
+
+      <!-- 4x Cruciform 150 N Divert Nozzles + Dual-Layer Plumes -->
+      <geom name="noz_div_down" type="cylinder" fromto="0 0 -0.115 0 0 -0.15" size="0.018" material="nozzle_steel"/>
+      <site name="div_down" pos="0 0 -0.15" size="0.02" rgba="1 0.2 0 1"/>
+      <geom name="plume_down_core" type="capsule" fromto="0 0 -0.16 0 0 -0.38" size="0.016" rgba="0.95 0.98 1.0 0" contype="0" conaffinity="0"/>
+      <geom name="plume_down_outer" type="capsule" fromto="0 0 -0.17 0 0 -0.62" size="0.040" rgba="0.25 0.78 1.0 0" contype="0" conaffinity="0"/>
+
+      <geom name="noz_div_up" type="cylinder" fromto="0 0 0.115 0 0 0.15" size="0.018" material="nozzle_steel"/>
+      <site name="div_up" pos="0 0 0.15" size="0.02" rgba="1 0.45 0 1"/>
+      <geom name="plume_up_core" type="capsule" fromto="0 0 0.16 0 0 0.38" size="0.016" rgba="0.95 0.98 1.0 0" contype="0" conaffinity="0"/>
+      <geom name="plume_up_outer" type="capsule" fromto="0 0 0.17 0 0 0.62" size="0.040" rgba="0.25 0.78 1.0 0" contype="0" conaffinity="0"/>
+
+      <geom name="noz_div_left" type="cylinder" fromto="0 0.115 0 0 0.15 0" size="0.018" material="nozzle_steel"/>
+      <site name="div_left" pos="0 0.15 0" size="0.02" rgba="1 0.45 0 1"/>
+      <geom name="plume_left_core" type="capsule" fromto="0 0.16 0 0 0.38 0" size="0.016" rgba="0.95 0.98 1.0 0" contype="0" conaffinity="0"/>
+      <geom name="plume_left_outer" type="capsule" fromto="0 0.17 0 0 0.62 0" size="0.040" rgba="0.25 0.78 1.0 0" contype="0" conaffinity="0"/>
+
+      <geom name="noz_div_right" type="cylinder" fromto="0 -0.115 0 0 -0.15 0" size="0.018" material="nozzle_steel"/>
+      <site name="div_right" pos="0 -0.15 0" size="0.02" rgba="1 0.45 0 1"/>
+      <geom name="plume_right_core" type="capsule" fromto="0 -0.16 0 0 -0.38 0" size="0.016" rgba="0.95 0.98 1.0 0" contype="0" conaffinity="0"/>
+      <geom name="plume_right_outer" type="capsule" fromto="0 -0.17 0 0 -0.62 0" size="0.040" rgba="0.25 0.78 1.0 0" contype="0" conaffinity="0"/>
+
+      <!-- 6x Compact Aft 4 N ACS Thrusters & Plumes -->
+      <site name="acs_pitch_up"   pos="-0.18 0 -0.115" size="0.011" rgba="0 0.85 1 1"/>
+      <geom name="plume_p_up" type="capsule" fromto="-0.18 0 -0.12 -0.18 0 -0.25" size="0.009" rgba="0.35 1.0 0.70 0" contype="0" conaffinity="0"/>
+
+      <site name="acs_pitch_down" pos="-0.18 0 0.115"  size="0.011" rgba="0 0.85 1 1"/>
+      <geom name="plume_p_down" type="capsule" fromto="-0.18 0 0.12 -0.18 0 0.25" size="0.009" rgba="0.35 1.0 0.70 0" contype="0" conaffinity="0"/>
+
+      <site name="acs_yaw_left"   pos="-0.18 -0.115 0" size="0.011" rgba="0 0.85 1 1"/>
+      <geom name="plume_y_left" type="capsule" fromto="-0.18 -0.12 0 -0.18 -0.25 0" size="0.009" rgba="0.35 1.0 0.70 0" contype="0" conaffinity="0"/>
+
+      <site name="acs_yaw_right"  pos="-0.18 0.115 0"  size="0.011" rgba="0 0.85 1 1"/>
+      <geom name="plume_y_right" type="capsule" fromto="-0.18 0.12 0 -0.18 0.25 0" size="0.009" rgba="0.35 1.0 0.70 0" contype="0" conaffinity="0"/>
+
+      <site name="acs_roll_cw"    pos="-0.18 0.115 0.02"  size="0.011" rgba="0 1 0.5 1"/>
+      <geom name="plume_r_cw" type="capsule" fromto="-0.18 0.115 0.02 -0.18 0.115 0.15" size="0.009" rgba="0.35 1.0 0.70 0" contype="0" conaffinity="0"/>
+
+      <site name="acs_roll_ccw"   pos="-0.18 -0.115 0.02" size="0.011" rgba="0 1 0.5 1"/>
+      <geom name="plume_r_ccw" type="capsule" fromto="-0.18 -0.115 0.02 -0.18 -0.115 0.15" size="0.009" rgba="0.35 1.0 0.70 0" contype="0" conaffinity="0"/>
+
+      <site name="imu_center" pos="0.04 0 0" size="0.015" rgba="1 1 1 1"/>
+    </body>
+  </worldbody>
+
+  <sensor>
+    <gyro name="gyro" site="imu_center"/>
+    <accelerometer name="accel" site="imu_center"/>
+    <framequat name="quat" objtype="body" objname="leap_body"/>
+    <framepos name="pos" objtype="body" objname="leap_body"/>
+    <framelinvel name="vel" objtype="body" objname="leap_body"/>
+  </sensor>
+
+  <actuator>
+    <general name="d_down"  site="div_down"  gear="0 0 1 0 0 0"  gainprm="150" ctrllimited="true" ctrlrange="0 1"/>
+    <general name="d_up"    site="div_up"    gear="0 0 -1 0 0 0" gainprm="150" ctrllimited="true" ctrlrange="0 1"/>
+    <general name="d_left"  site="div_left"  gear="0 -1 0 0 0 0" gainprm="150" ctrllimited="true" ctrlrange="0 1"/>
+    <general name="d_right" site="div_right" gear="0 1 0 0 0 0"  gainprm="150" ctrllimited="true" ctrlrange="0 1"/>
+
+    <general name="acs_p_up"   site="acs_pitch_up"   gear="0 0 1 0 0 0"  gainprm="4" ctrllimited="true" ctrlrange="0 1"/>
+    <general name="acs_p_down" site="acs_pitch_down" gear="0 0 -1 0 0 0" gainprm="4" ctrllimited="true" ctrlrange="0 1"/>
+    <general name="acs_y_left" site="acs_yaw_left"   gear="0 1 0 0 0 0"  gainprm="4" ctrllimited="true" ctrlrange="0 1"/>
+    <general name="acs_y_right" site="acs_yaw_right" gear="0 -1 0 0 0 0" gainprm="4" ctrllimited="true" ctrlrange="0 1"/>
+    <general name="acs_r_cw"   site="acs_roll_cw"    gear="0 0 -1 0 0 0" gainprm="4" ctrllimited="true" ctrlrange="0 1"/>
+    <general name="acs_r_ccw"  site="acs_roll_ccw"   gear="0 0 -1 0 0 0" gainprm="4" ctrllimited="true" ctrlrange="0 1"/>
+  </actuator>
+</mujoco>

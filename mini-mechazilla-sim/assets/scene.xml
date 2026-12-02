@@ -1,0 +1,383 @@
+<mujoco model="mini_mechazilla_6bay">
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep="0.002" gravity="0 0 -9.80665" density="1.225" viscosity="1.8e-5" integrator="RK4" iterations="60"/>
+
+  <statistic center="0 0 2.5" extent="0.5"/>
+
+  <visual>
+    <headlight diffuse="0.62 0.62 0.65" ambient="0.36 0.36 0.38" specular="0.25 0.25 0.25"/>
+    <map znear="0.001" zfar="800"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.22 0.48 0.86" rgb2="0.72 0.86 0.98" width="512" height="512"/>
+    <texture name="tex_ground" type="2d" builtin="checker" rgb1="0.22 0.29 0.20" rgb2="0.27 0.34 0.24" width="512" height="512"/>
+    <texture name="tex_concrete" type="2d" builtin="flat" rgb1="0.62 0.60 0.56" width="32" height="32"/>
+    <texture name="tex_gunmetal" type="2d" builtin="flat" rgb1="0.20 0.24 0.31" width="32" height="32"/>
+    <texture name="tex_titanium" type="2d" builtin="flat" rgb1="0.68 0.56 0.38" width="32" height="32"/>
+    <texture name="tex_steel" type="2d" builtin="flat" rgb1="0.76 0.78 0.81" width="32" height="32"/>
+    <texture name="tex_gold" type="2d" builtin="flat" rgb1="0.92 0.66 0.18" width="32" height="32"/>
+
+    <material name="ground_grid" texture="tex_ground" texrepeat="16 16" reflectance="0.0"/>
+    <material name="concrete_pad" texture="tex_concrete" specular="0.15" shininess="0.20" reflectance="0.0"/>
+    <material name="tower_gunmetal" texture="tex_gunmetal" specular="0.45" shininess="0.50" reflectance="0.0"/>
+    <material name="galv_steel" texture="tex_steel" specular="0.55" shininess="0.55" reflectance="0.0"/>
+    <material name="titanium_nozzle" texture="tex_titanium" specular="0.65" shininess="0.65" reflectance="0.0"/>
+    <material name="booster_steel" texture="tex_steel" specular="0.60" shininess="0.65" reflectance="0.0"/>
+    <material name="slate_trim" rgba="0.12 0.14 0.18 1" specular="0.45" shininess="0.55"/>
+    <material name="mat_gold" texture="tex_gold" specular="0.80" shininess="0.80" reflectance="0.15"/>
+    <material name="mat_hazard" rgba="0.94 0.72 0.10 1" specular="0.35" shininess="0.40"/>
+    <material name="mat_signal_red" rgba="0.84 0.22 0.16 1" specular="0.45" shininess="0.50"/>
+    <material name="mat_plume_core" rgba="1.0 0.96 0.86 1" emission="1.0" specular="0.0" shininess="0.0"/>
+    <material name="mat_plume_outer" rgba="1.0 0.50 0.12 1" emission="0.85" specular="0.0" shininess="0.0"/>
+  </asset>
+
+  <worldbody>
+    <light pos="4 -6 14" dir="-0.3 0.4 -1" directional="true" diffuse="0.85 0.85 0.88" specular="0.25 0.25 0.25"/>
+    <light pos="-6 6 10" dir="0.4 -0.4 -1" directional="true" diffuse="0.35 0.38 0.42"/>
+
+    <geom name="ground" type="plane" size="250 250 0.1" material="ground_grid" friction="1.1 0.02 0.01"/>
+    <geom name="launch_apron" type="box" pos="-0.35 0 0.012" size="1.55 1.15 0.012" material="concrete_pad"/>
+
+    <geom name="olm_ring" type="cylinder" pos="0 0 0.165" size="0.25 0.022" material="mat_hazard" contype="0" conaffinity="0"/>
+    <geom name="olm_leg_1" type="cylinder" fromto="0.30 0.30 0.024 0.22 0.22 0.165" size="0.024" material="tower_gunmetal" contype="0" conaffinity="0"/>
+    <geom name="olm_leg_2" type="cylinder" fromto="0.30 -0.30 0.024 0.22 -0.22 0.165" size="0.024" material="tower_gunmetal" contype="0" conaffinity="0"/>
+    <geom name="olm_leg_3" type="cylinder" fromto="-0.30 0.30 0.024 -0.22 0.22 0.165" size="0.024" material="tower_gunmetal" contype="0" conaffinity="0"/>
+    <geom name="olm_leg_4" type="cylinder" fromto="-0.30 -0.30 0.024 -0.22 -0.22 0.165" size="0.024" material="tower_gunmetal" contype="0" conaffinity="0"/>
+
+    <camera name="cam_overview" pos="6.50 -7.50 7.20" xyaxes="0.74576 0.66621 -0.00000 -0.26704 0.29892 0.91615" fovy="60"/>
+    <camera name="cam_hover_chopsticks" pos="1.45 -1.65 4.45" xyaxes="0.71790 0.69615 -0.00000 -0.11936 0.12309 0.98519" fovy="58"/>
+    <camera name="cam_hover_quarter" pos="2.80 -3.20 5.40" xyaxes="0.72387 0.68994 -0.00000 -0.28439 0.29838 0.91110" fovy="62"/>
+
+    <body name="catch_tower" pos="-1.15 0 0">
+      <camera name="cam_tower_pad_up" pos="0.45 -0.82 0.35" xyaxes="0.76056 -0.64926 0.00000 -0.57151 -0.66948 0.47452" fovy="68"/>
+      <camera name="cam_tower_top" pos="0.28 -0.35 5.25" xyaxes="0.37323 -0.92774 0.00000 0.85037 0.34210 0.39979" fovy="65"/>
+      <geom name="tower_plinth" type="box" pos="0 0 0.10" size="0.32 0.34 0.10" material="concrete_pad"/>
+      <geom name="tower_col_0_0" type="box" pos="-0.22 -0.22 0.600" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_0_1" type="box" pos="0.26 -0.22 0.600" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_0_2" type="box" pos="0.26 0.22 0.600" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_0_3" type="box" pos="-0.22 0.22 0.600" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_f_0" type="capsule" fromto="0.26 -0.22 1.000 0.26 0.22 1.000" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_b_0" type="capsule" fromto="-0.22 -0.22 1.000 -0.22 0.22 1.000" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_l_0" type="capsule" fromto="-0.22 0.22 1.000 0.26 0.22 1.000" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_r_0" type="capsule" fromto="-0.22 -0.22 1.000 0.26 -0.22 1.000" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="diag_a_0_0" type="capsule" fromto="0.26 -0.22 0.200 0.26 0.22 1.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_0_0" type="capsule" fromto="0.26 0.22 0.200 0.26 -0.22 1.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_0_1" type="capsule" fromto="-0.22 -0.22 0.200 -0.22 0.22 1.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_0_1" type="capsule" fromto="-0.22 0.22 0.200 -0.22 -0.22 1.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_0_2" type="capsule" fromto="-0.22 0.22 0.200 0.26 0.22 1.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_0_2" type="capsule" fromto="0.26 0.22 0.200 -0.22 0.22 1.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_0_3" type="capsule" fromto="-0.22 -0.22 0.200 0.26 -0.22 1.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_0_3" type="capsule" fromto="0.26 -0.22 0.200 -0.22 -0.22 1.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="tower_col_1_0" type="box" pos="-0.22 -0.22 1.400" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_1_1" type="box" pos="0.26 -0.22 1.400" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_1_2" type="box" pos="0.26 0.22 1.400" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_1_3" type="box" pos="-0.22 0.22 1.400" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_f_1" type="capsule" fromto="0.26 -0.22 1.800 0.26 0.22 1.800" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_b_1" type="capsule" fromto="-0.22 -0.22 1.800 -0.22 0.22 1.800" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_l_1" type="capsule" fromto="-0.22 0.22 1.800 0.26 0.22 1.800" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_r_1" type="capsule" fromto="-0.22 -0.22 1.800 0.26 -0.22 1.800" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="diag_a_1_0" type="capsule" fromto="0.26 -0.22 1.000 0.26 0.22 1.800" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_1_0" type="capsule" fromto="0.26 0.22 1.000 0.26 -0.22 1.800" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_1_1" type="capsule" fromto="-0.22 -0.22 1.000 -0.22 0.22 1.800" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_1_1" type="capsule" fromto="-0.22 0.22 1.000 -0.22 -0.22 1.800" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_1_2" type="capsule" fromto="-0.22 0.22 1.000 0.26 0.22 1.800" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_1_2" type="capsule" fromto="0.26 0.22 1.000 -0.22 0.22 1.800" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_1_3" type="capsule" fromto="-0.22 -0.22 1.000 0.26 -0.22 1.800" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_1_3" type="capsule" fromto="0.26 -0.22 1.000 -0.22 -0.22 1.800" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="tower_col_2_0" type="box" pos="-0.22 -0.22 2.200" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_2_1" type="box" pos="0.26 -0.22 2.200" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_2_2" type="box" pos="0.26 0.22 2.200" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_2_3" type="box" pos="-0.22 0.22 2.200" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_f_2" type="capsule" fromto="0.26 -0.22 2.600 0.26 0.22 2.600" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_b_2" type="capsule" fromto="-0.22 -0.22 2.600 -0.22 0.22 2.600" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_l_2" type="capsule" fromto="-0.22 0.22 2.600 0.26 0.22 2.600" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_r_2" type="capsule" fromto="-0.22 -0.22 2.600 0.26 -0.22 2.600" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="diag_a_2_0" type="capsule" fromto="0.26 -0.22 1.800 0.26 0.22 2.600" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_2_0" type="capsule" fromto="0.26 0.22 1.800 0.26 -0.22 2.600" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_2_1" type="capsule" fromto="-0.22 -0.22 1.800 -0.22 0.22 2.600" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_2_1" type="capsule" fromto="-0.22 0.22 1.800 -0.22 -0.22 2.600" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_2_2" type="capsule" fromto="-0.22 0.22 1.800 0.26 0.22 2.600" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_2_2" type="capsule" fromto="0.26 0.22 1.800 -0.22 0.22 2.600" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_2_3" type="capsule" fromto="-0.22 -0.22 1.800 0.26 -0.22 2.600" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_2_3" type="capsule" fromto="0.26 -0.22 1.800 -0.22 -0.22 2.600" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="tower_col_3_0" type="box" pos="-0.22 -0.22 3.000" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_3_1" type="box" pos="0.26 -0.22 3.000" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_3_2" type="box" pos="0.26 0.22 3.000" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_3_3" type="box" pos="-0.22 0.22 3.000" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_f_3" type="capsule" fromto="0.26 -0.22 3.400 0.26 0.22 3.400" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_b_3" type="capsule" fromto="-0.22 -0.22 3.400 -0.22 0.22 3.400" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_l_3" type="capsule" fromto="-0.22 0.22 3.400 0.26 0.22 3.400" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_r_3" type="capsule" fromto="-0.22 -0.22 3.400 0.26 -0.22 3.400" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="diag_a_3_0" type="capsule" fromto="0.26 -0.22 2.600 0.26 0.22 3.400" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_3_0" type="capsule" fromto="0.26 0.22 2.600 0.26 -0.22 3.400" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_3_1" type="capsule" fromto="-0.22 -0.22 2.600 -0.22 0.22 3.400" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_3_1" type="capsule" fromto="-0.22 0.22 2.600 -0.22 -0.22 3.400" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_3_2" type="capsule" fromto="-0.22 0.22 2.600 0.26 0.22 3.400" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_3_2" type="capsule" fromto="0.26 0.22 2.600 -0.22 0.22 3.400" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_3_3" type="capsule" fromto="-0.22 -0.22 2.600 0.26 -0.22 3.400" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_3_3" type="capsule" fromto="0.26 -0.22 2.600 -0.22 -0.22 3.400" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="tower_col_4_0" type="box" pos="-0.22 -0.22 3.800" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_4_1" type="box" pos="0.26 -0.22 3.800" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_4_2" type="box" pos="0.26 0.22 3.800" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_4_3" type="box" pos="-0.22 0.22 3.800" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_f_4" type="capsule" fromto="0.26 -0.22 4.200 0.26 0.22 4.200" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_b_4" type="capsule" fromto="-0.22 -0.22 4.200 -0.22 0.22 4.200" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_l_4" type="capsule" fromto="-0.22 0.22 4.200 0.26 0.22 4.200" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_r_4" type="capsule" fromto="-0.22 -0.22 4.200 0.26 -0.22 4.200" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="diag_a_4_0" type="capsule" fromto="0.26 -0.22 3.400 0.26 0.22 4.200" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_4_0" type="capsule" fromto="0.26 0.22 3.400 0.26 -0.22 4.200" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_4_1" type="capsule" fromto="-0.22 -0.22 3.400 -0.22 0.22 4.200" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_4_1" type="capsule" fromto="-0.22 0.22 3.400 -0.22 -0.22 4.200" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_4_2" type="capsule" fromto="-0.22 0.22 3.400 0.26 0.22 4.200" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_4_2" type="capsule" fromto="0.26 0.22 3.400 -0.22 0.22 4.200" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_4_3" type="capsule" fromto="-0.22 -0.22 3.400 0.26 -0.22 4.200" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_4_3" type="capsule" fromto="0.26 -0.22 3.400 -0.22 -0.22 4.200" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="tower_col_5_0" type="box" pos="-0.22 -0.22 4.600" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_5_1" type="box" pos="0.26 -0.22 4.600" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_5_2" type="box" pos="0.26 0.22 4.600" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="tower_col_5_3" type="box" pos="-0.22 0.22 4.600" size="0.025 0.025 0.400" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_f_5" type="capsule" fromto="0.26 -0.22 5.000 0.26 0.22 5.000" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_b_5" type="capsule" fromto="-0.22 -0.22 5.000 -0.22 0.22 5.000" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_l_5" type="capsule" fromto="-0.22 0.22 5.000 0.26 0.22 5.000" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="girt_r_5" type="capsule" fromto="-0.22 -0.22 5.000 0.26 -0.22 5.000" size="0.014" material="tower_gunmetal" contype="0" conaffinity="0"/>
+      <geom name="diag_a_5_0" type="capsule" fromto="0.26 -0.22 4.200 0.26 0.22 5.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_5_0" type="capsule" fromto="0.26 0.22 4.200 0.26 -0.22 5.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_5_1" type="capsule" fromto="-0.22 -0.22 4.200 -0.22 0.22 5.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_5_1" type="capsule" fromto="-0.22 0.22 4.200 -0.22 -0.22 5.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_5_2" type="capsule" fromto="-0.22 0.22 4.200 0.26 0.22 5.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_5_2" type="capsule" fromto="0.26 0.22 4.200 -0.22 0.22 5.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_a_5_3" type="capsule" fromto="-0.22 -0.22 4.200 0.26 -0.22 5.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="diag_b_5_3" type="capsule" fromto="0.26 -0.22 4.200 -0.22 -0.22 5.000" size="0.010" material="galv_steel" contype="0" conaffinity="0"/>
+      <geom name="crown_cap" type="box" pos="0.02 0 5.030" size="0.26 0.26 0.03" material="tower_gunmetal" contype="0" conaffinity="0"/>
+
+      <body name="mechazilla_carriage" pos="0 0 4.0000">
+        <geom type="box" pos="0.02 0.29 0.13" size="0.30 0.022 0.022" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom type="box" pos="0.02 -0.29 0.13" size="0.30 0.022 0.022" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom type="box" pos="0.02 0.29 -0.13" size="0.30 0.022 0.022" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom type="box" pos="0.02 -0.29 -0.13" size="0.30 0.022 0.022" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom type="box" pos="-0.28 0 0.13" size="0.022 0.31 0.022" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom type="box" pos="-0.28 0 -0.13" size="0.022 0.31 0.022" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom type="box" pos="0.30 0 0.13" size="0.024 0.31 0.024" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom type="box" pos="0.30 0 -0.13" size="0.024 0.31 0.024" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom type="cylinder" pos="0.3600 0.2400 0" size="0.032 0.14" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom type="cylinder" pos="0.3600 -0.2400 0" size="0.032 0.14" material="galv_steel" contype="0" conaffinity="0"/>
+      </body>
+
+      <body name="arm_left" pos="0.3600 0.2400 4.0000">
+        <inertial pos="0.4087 0.1648 0" mass="3.8" diaginertia="0.45 0.45 0.45"/>
+        <joint name="hinge_left" type="hinge" pos="0 0 0" axis="0 0 -1" range="0 0.48" armature="0.35" damping="135"/>
+        <geom name="arm_root_left" type="box" pos="-0.0713 -0.1772 0" euler="0 0 0.82397" size="0.24 0.028 0.065" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="arm_beam_left" type="box" pos="0.4087 0.1648 0" euler="0 0 0.44000" size="0.42 0.010 0.018" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_chord_in_top" type="capsule" fromto="0.0591 -0.0551 0.068 0.8010 0.2942 0.068" size="0.012" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_chord_in_bot" type="capsule" fromto="0.0591 -0.0551 -0.068 0.8010 0.2942 -0.068" size="0.012" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_chord_out_top" type="capsule" fromto="0.0048 0.1072 0.056 0.7706 0.3352 0.042" size="0.010" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_chord_out_bot" type="capsule" fromto="0.0048 0.1072 -0.056 0.7706 0.3352 -0.042" size="0.010" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_tip_cap" type="capsule" fromto="0.8010 0.2942 -0.068 0.8010 0.2942 0.068" size="0.013" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_clevis_top" type="cylinder" pos="0.0 0.0 0.068" size="0.028 0.016" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_clevis_bot" type="cylinder" pos="0.0 0.0 -0.068" size="0.028 0.016" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_catch_bumper" type="box" pos="0.4232 0.1340 0.075" euler="0 0 0.44000" size="0.39 0.015 0.006" material="mat_hazard" contype="0" conaffinity="0"/>
+        <geom name="left_hyd_barrel" type="capsule" fromto="-0.0777 0.1181 -0.015 0.1650 0.1661 -0.015" size="0.019" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_hyd_rod" type="capsule" fromto="0.1650 0.1661 -0.015 0.3944 0.2188 -0.015" size="0.010" material="booster_steel" contype="0" conaffinity="0"/>
+        <geom name="left_rib_in_0" type="capsule" fromto="0.0772 -0.0466 -0.068 0.0772 -0.0466 0.068" size="0.008" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_rib_out_0" type="capsule" fromto="0.0048 0.1072 -0.056 0.0048 0.1072 0.056" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_tie_top_0" type="capsule" fromto="0.0772 -0.0466 0.068 0.0048 0.1072 0.056" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_tie_bot_0" type="capsule" fromto="0.0772 -0.0466 -0.068 0.0048 0.1072 -0.056" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_rib_in_1" type="capsule" fromto="0.2581 0.0386 -0.068 0.2581 0.0386 0.068" size="0.008" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_rib_out_1" type="capsule" fromto="0.1987 0.1650 -0.053 0.1987 0.1650 0.053" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_tie_top_1" type="capsule" fromto="0.2581 0.0386 0.068 0.1987 0.1650 0.053" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_tie_bot_1" type="capsule" fromto="0.2581 0.0386 -0.068 0.1987 0.1650 -0.053" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_rib_in_2" type="capsule" fromto="0.4391 0.1238 -0.068 0.4391 0.1238 0.068" size="0.008" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_rib_out_2" type="capsule" fromto="0.3926 0.2227 -0.049 0.3926 0.2227 0.049" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_tie_top_2" type="capsule" fromto="0.4391 0.1238 0.068 0.3926 0.2227 0.049" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_tie_bot_2" type="capsule" fromto="0.4391 0.1238 -0.068 0.3926 0.2227 -0.049" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_rib_in_3" type="capsule" fromto="0.6200 0.2090 -0.068 0.6200 0.2090 0.068" size="0.008" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_rib_out_3" type="capsule" fromto="0.5864 0.2804 -0.045 0.5864 0.2804 0.045" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_tie_top_3" type="capsule" fromto="0.6200 0.2090 0.068 0.5864 0.2804 0.045" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_tie_bot_3" type="capsule" fromto="0.6200 0.2090 -0.068 0.5864 0.2804 -0.045" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_rib_in_4" type="capsule" fromto="0.7919 0.2899 -0.068 0.7919 0.2899 0.068" size="0.008" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_rib_out_4" type="capsule" fromto="0.7706 0.3352 -0.042 0.7706 0.3352 0.042" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_tie_top_4" type="capsule" fromto="0.7919 0.2899 0.068 0.7706 0.3352 0.042" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_tie_bot_4" type="capsule" fromto="0.7919 0.2899 -0.068 0.7706 0.3352 -0.042" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="left_diag_in_0" type="capsule" fromto="0.0772 -0.0466 -0.068 0.2581 0.0386 0.068" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_out_0" type="capsule" fromto="0.0048 0.1072 -0.056 0.1987 0.1650 0.053" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_plan_t_0" type="capsule" fromto="0.0772 -0.0466 0.068 0.1987 0.1650 0.053" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_plan_b_0" type="capsule" fromto="0.0772 -0.0466 -0.068 0.1987 0.1650 -0.053" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_in_1" type="capsule" fromto="0.2581 0.0386 0.068 0.4391 0.1238 -0.068" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_out_1" type="capsule" fromto="0.1987 0.1650 0.053 0.3926 0.2227 -0.049" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_plan_t_1" type="capsule" fromto="0.2581 0.0386 0.068 0.3926 0.2227 0.049" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_plan_b_1" type="capsule" fromto="0.2581 0.0386 -0.068 0.3926 0.2227 -0.049" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_in_2" type="capsule" fromto="0.4391 0.1238 -0.068 0.6200 0.2090 0.068" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_out_2" type="capsule" fromto="0.3926 0.2227 -0.049 0.5864 0.2804 0.045" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_plan_t_2" type="capsule" fromto="0.4391 0.1238 0.068 0.5864 0.2804 0.045" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_plan_b_2" type="capsule" fromto="0.4391 0.1238 -0.068 0.5864 0.2804 -0.045" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_in_3" type="capsule" fromto="0.6200 0.2090 0.068 0.7919 0.2899 -0.068" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_out_3" type="capsule" fromto="0.5864 0.2804 0.045 0.7706 0.3352 -0.042" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_plan_t_3" type="capsule" fromto="0.6200 0.2090 0.068 0.7706 0.3352 0.042" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="left_diag_plan_b_3" type="capsule" fromto="0.6200 0.2090 -0.068 0.7706 0.3352 -0.042" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="pad_left" type="box" pos="0.7399 0.2831 0.0300" euler="0 0 0.44000" size="0.34 0.020 0.042" material="titanium_nozzle" friction="1.2 0.02 0.01" solref="0.015 1.0"/>
+      </body>
+
+      <body name="arm_right" pos="0.3600 -0.2400 4.0000">
+        <inertial pos="0.4087 -0.1648 0" mass="3.8" diaginertia="0.45 0.45 0.45"/>
+        <joint name="hinge_right" type="hinge" pos="0 0 0" axis="0 0 1" range="0 0.48" armature="0.35" damping="135"/>
+        <geom name="arm_root_right" type="box" pos="-0.0713 0.1772 0" euler="0 0 -0.82397" size="0.24 0.028 0.065" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="arm_beam_right" type="box" pos="0.4087 -0.1648 0" euler="0 0 -0.44000" size="0.42 0.010 0.018" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_chord_in_top" type="capsule" fromto="0.0591 0.0551 0.068 0.8010 -0.2942 0.068" size="0.012" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_chord_in_bot" type="capsule" fromto="0.0591 0.0551 -0.068 0.8010 -0.2942 -0.068" size="0.012" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_chord_out_top" type="capsule" fromto="0.0048 -0.1072 0.056 0.7706 -0.3352 0.042" size="0.010" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_chord_out_bot" type="capsule" fromto="0.0048 -0.1072 -0.056 0.7706 -0.3352 -0.042" size="0.010" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_tip_cap" type="capsule" fromto="0.8010 -0.2942 -0.068 0.8010 -0.2942 0.068" size="0.013" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_clevis_top" type="cylinder" pos="0.0 0.0 0.068" size="0.028 0.016" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_clevis_bot" type="cylinder" pos="0.0 0.0 -0.068" size="0.028 0.016" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_catch_bumper" type="box" pos="0.4232 -0.1340 0.075" euler="0 0 -0.44000" size="0.39 0.015 0.006" material="mat_hazard" contype="0" conaffinity="0"/>
+        <geom name="right_hyd_barrel" type="capsule" fromto="-0.0777 -0.1181 -0.015 0.1650 -0.1661 -0.015" size="0.019" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_hyd_rod" type="capsule" fromto="0.1650 -0.1661 -0.015 0.3944 -0.2188 -0.015" size="0.010" material="booster_steel" contype="0" conaffinity="0"/>
+        <geom name="right_rib_in_0" type="capsule" fromto="0.0772 0.0466 -0.068 0.0772 0.0466 0.068" size="0.008" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_rib_out_0" type="capsule" fromto="0.0048 -0.1072 -0.056 0.0048 -0.1072 0.056" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_tie_top_0" type="capsule" fromto="0.0772 0.0466 0.068 0.0048 -0.1072 0.056" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_tie_bot_0" type="capsule" fromto="0.0772 0.0466 -0.068 0.0048 -0.1072 -0.056" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_rib_in_1" type="capsule" fromto="0.2581 -0.0386 -0.068 0.2581 -0.0386 0.068" size="0.008" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_rib_out_1" type="capsule" fromto="0.1987 -0.1650 -0.053 0.1987 -0.1650 0.053" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_tie_top_1" type="capsule" fromto="0.2581 -0.0386 0.068 0.1987 -0.1650 0.053" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_tie_bot_1" type="capsule" fromto="0.2581 -0.0386 -0.068 0.1987 -0.1650 -0.053" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_rib_in_2" type="capsule" fromto="0.4391 -0.1238 -0.068 0.4391 -0.1238 0.068" size="0.008" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_rib_out_2" type="capsule" fromto="0.3926 -0.2227 -0.049 0.3926 -0.2227 0.049" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_tie_top_2" type="capsule" fromto="0.4391 -0.1238 0.068 0.3926 -0.2227 0.049" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_tie_bot_2" type="capsule" fromto="0.4391 -0.1238 -0.068 0.3926 -0.2227 -0.049" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_rib_in_3" type="capsule" fromto="0.6200 -0.2090 -0.068 0.6200 -0.2090 0.068" size="0.008" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_rib_out_3" type="capsule" fromto="0.5864 -0.2804 -0.045 0.5864 -0.2804 0.045" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_tie_top_3" type="capsule" fromto="0.6200 -0.2090 0.068 0.5864 -0.2804 0.045" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_tie_bot_3" type="capsule" fromto="0.6200 -0.2090 -0.068 0.5864 -0.2804 -0.045" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_rib_in_4" type="capsule" fromto="0.7919 -0.2899 -0.068 0.7919 -0.2899 0.068" size="0.008" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_rib_out_4" type="capsule" fromto="0.7706 -0.3352 -0.042 0.7706 -0.3352 0.042" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_tie_top_4" type="capsule" fromto="0.7919 -0.2899 0.068 0.7706 -0.3352 0.042" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_tie_bot_4" type="capsule" fromto="0.7919 -0.2899 -0.068 0.7706 -0.3352 -0.042" size="0.007" material="mat_signal_red" contype="0" conaffinity="0"/>
+        <geom name="right_diag_in_0" type="capsule" fromto="0.0772 0.0466 -0.068 0.2581 -0.0386 0.068" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_out_0" type="capsule" fromto="0.0048 -0.1072 -0.056 0.1987 -0.1650 0.053" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_plan_t_0" type="capsule" fromto="0.0772 0.0466 0.068 0.1987 -0.1650 0.053" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_plan_b_0" type="capsule" fromto="0.0772 0.0466 -0.068 0.1987 -0.1650 -0.053" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_in_1" type="capsule" fromto="0.2581 -0.0386 0.068 0.4391 -0.1238 -0.068" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_out_1" type="capsule" fromto="0.1987 -0.1650 0.053 0.3926 -0.2227 -0.049" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_plan_t_1" type="capsule" fromto="0.2581 -0.0386 0.068 0.3926 -0.2227 0.049" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_plan_b_1" type="capsule" fromto="0.2581 -0.0386 -0.068 0.3926 -0.2227 -0.049" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_in_2" type="capsule" fromto="0.4391 -0.1238 -0.068 0.6200 -0.2090 0.068" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_out_2" type="capsule" fromto="0.3926 -0.2227 -0.049 0.5864 -0.2804 0.045" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_plan_t_2" type="capsule" fromto="0.4391 -0.1238 0.068 0.5864 -0.2804 0.045" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_plan_b_2" type="capsule" fromto="0.4391 -0.1238 -0.068 0.5864 -0.2804 -0.045" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_in_3" type="capsule" fromto="0.6200 -0.2090 0.068 0.7919 -0.2899 -0.068" size="0.007" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_out_3" type="capsule" fromto="0.5864 -0.2804 0.045 0.7706 -0.3352 -0.042" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_plan_t_3" type="capsule" fromto="0.6200 -0.2090 0.068 0.7706 -0.3352 0.042" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="right_diag_plan_b_3" type="capsule" fromto="0.6200 -0.2090 -0.068 0.7706 -0.3352 -0.042" size="0.006" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="pad_right" type="box" pos="0.7399 -0.2831 0.0300" euler="0 0 -0.44000" size="0.34 0.020 0.042" material="titanium_nozzle" friction="1.2 0.02 0.01" solref="0.015 1.0"/>
+      </body>
+    </body>
+
+    <body name="booster" pos="0.0 0.0 0.88">
+      <freejoint name="root"/>
+      <inertial pos="0 0 -0.26" mass="41.2" diaginertia="6.25 6.25 0.45"/>
+
+      <camera name="cam_onboard_fins" pos="0.1556 0.3818 0.92" xyaxes="-0.92570 0.37808 -0.01154 -0.36749 -0.89170 0.26423" fovy="88"/>
+      <camera name="cam_onboard_skirt" pos="0.175 0 0.46" xyaxes="0.00000 -1.00000 -0.00000 0.99825 0.00000 -0.05914" fovy="72"/>
+      <geom name="cam_fairing_skirt" type="box" pos="0.162 0 0.485" size="0.015 0.014 0.022" material="slate_trim" contype="0" conaffinity="0"/>
+
+      <geom name="booster_barrel" type="cylinder" pos="0 0 0.05" size="0.150 0.67" material="booster_steel"/>
+      <geom name="booster_gold_band" type="cylinder" pos="0 0 0.34" size="0.1515 0.055" material="mat_gold" contype="0" conaffinity="0"/>
+      <geom name="booster_nose" type="ellipsoid" pos="0 0 0.72" size="0.150 0.150 0.14" material="slate_trim" contype="0" conaffinity="0"/>
+
+      <geom name="nozzle_throat" type="cylinder" pos="0 0 -0.68" size="0.045 0.03" material="titanium_nozzle" contype="0" conaffinity="0"/>
+      <geom name="nozzle_bell" type="ellipsoid" pos="0 0 -0.68" size="0.078 0.078 0.07" material="titanium_nozzle" contype="0" conaffinity="0"/>
+      <geom name="plume_core" type="capsule" pos="0 0 -1.10" size="0.045 0.35" material="mat_plume_core" rgba="1 1 1 0" contype="0" conaffinity="0"/>
+      <geom name="plume_outer" type="capsule" pos="0 0 -1.35" size="0.080 0.60" material="mat_plume_outer" rgba="1 1 1 0" contype="0" conaffinity="0"/>
+      <light name="plume_light" pos="0 0 -0.85" diffuse="0 0 0" specular="0 0 0" attenuation="0.2 0.1 0.02"/>
+
+      <geom name="chine_px_body" type="box" pos="0.185 0 -0.34" size="0.038 0.007 0.26" material="slate_trim" contype="0" conaffinity="0"/>
+      <geom name="chine_px_cap" type="capsule" pos="0.185 0 -0.08" euler="0 -0.42 0" size="0.007 0.075" material="slate_trim" contype="0" conaffinity="0"/>
+      <geom name="chine_nx_body" type="box" pos="-0.185 0 -0.34" size="0.038 0.007 0.26" material="slate_trim" contype="0" conaffinity="0"/>
+      <geom name="chine_nx_cap" type="capsule" pos="-0.185 0 -0.08" euler="0 0.42 0" size="0.007 0.075" material="slate_trim" contype="0" conaffinity="0"/>
+      <geom name="chine_py_body" type="box" pos="0 0.185 -0.34" size="0.007 0.038 0.26" material="slate_trim" contype="0" conaffinity="0"/>
+      <geom name="chine_py_cap" type="capsule" pos="0 0.185 -0.08" euler="0.42 0 0" size="0.007 0.075" material="slate_trim" contype="0" conaffinity="0"/>
+      <geom name="chine_ny_body" type="box" pos="0 -0.185 -0.34" size="0.007 0.038 0.26" material="slate_trim" contype="0" conaffinity="0"/>
+      <geom name="chine_ny_cap" type="capsule" pos="0 -0.185 -0.08" euler="-0.42 0 0" size="0.007 0.075" material="slate_trim" contype="0" conaffinity="0"/>
+
+      <body name="fin_px" pos="0.155 0.000 0.330">
+        <inertial pos="0.072 0.000 0" mass="0.06" diaginertia="0.0004 0.0004 0.0004"/>
+        <joint name="joint_fin_px" type="hinge" pos="0 0 0" axis="1 0 0" range="-0.38 0.38" armature="0.015" damping="1.2"/>
+        <geom name="fin_hub_px" type="capsule" fromto="-0.0060 0.0000 0 0.0240 0.0000 0" size="0.011" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_in_px" type="box" pos="0.0240 0.0000 0" euler="0 0 1.57080" size="0.0460 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_out_px" type="box" pos="0.1220 0.0000 0" euler="0 0 1.57080" size="0.0540 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_l_px" type="box" pos="0.0730 -0.0500 0" euler="0 0 -0.08145" size="0.0492 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_r_px" type="box" pos="0.0730 0.0500 0" euler="0 0 0.08145" size="0.0492 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_px_0" type="box" pos="0.0720 0.0000 0" euler="0 0 0.78540" size="0.0651 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_px_1" type="box" pos="0.0545 0.0155 0" euler="0 0 0.78540" size="0.0431 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_px_2" type="box" pos="0.0885 -0.0155 0" euler="0 0 0.76927" size="0.0438 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_px_3" type="box" pos="0.0720 0.0000 0" euler="0 0 -0.78540" size="0.0651 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_px_4" type="box" pos="0.0885 0.0155 0" euler="0 0 -0.76927" size="0.0438 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_px_5" type="box" pos="0.0545 -0.0155 0" euler="0 0 -0.78540" size="0.0431 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+      </body>
+      <body name="fin_nx" pos="-0.155 0.000 0.330">
+        <inertial pos="-0.072 0.000 0" mass="0.06" diaginertia="0.0004 0.0004 0.0004"/>
+        <joint name="joint_fin_nx" type="hinge" pos="0 0 0" axis="1 0 0" range="-0.38 0.38" armature="0.015" damping="1.2"/>
+        <geom name="fin_hub_nx" type="capsule" fromto="0.0060 0.0000 0 -0.0240 0.0000 0" size="0.011" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_in_nx" type="box" pos="-0.0240 0.0000 0" euler="0 0 1.57080" size="0.0460 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_out_nx" type="box" pos="-0.1220 0.0000 0" euler="0 0 1.57080" size="0.0540 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_l_nx" type="box" pos="-0.0730 -0.0500 0" euler="0 0 -3.06014" size="0.0492 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_r_nx" type="box" pos="-0.0730 0.0500 0" euler="0 0 3.06014" size="0.0492 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_nx_0" type="box" pos="-0.0720 0.0000 0" euler="0 0 2.35619" size="0.0651 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_nx_1" type="box" pos="-0.0545 0.0155 0" euler="0 0 2.35619" size="0.0431 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_nx_2" type="box" pos="-0.0885 -0.0155 0" euler="0 0 2.37232" size="0.0438 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_nx_3" type="box" pos="-0.0720 0.0000 0" euler="0 0 -2.35619" size="0.0651 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_nx_4" type="box" pos="-0.0885 0.0155 0" euler="0 0 -2.37232" size="0.0438 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_nx_5" type="box" pos="-0.0545 -0.0155 0" euler="0 0 -2.35619" size="0.0431 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+      </body>
+      <body name="fin_py" pos="0.000 0.155 0.330">
+        <inertial pos="0.000 0.072 0" mass="0.06" diaginertia="0.0004 0.0004 0.0004"/>
+        <joint name="joint_fin_py" type="hinge" pos="0 0 0" axis="0 1 0" range="-0.38 0.38" armature="0.015" damping="1.2"/>
+        <geom name="fin_hub_py" type="capsule" fromto="0.0000 -0.0060 0 0.0000 0.0240 0" size="0.011" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_in_py" type="box" pos="0.0000 0.0240 0" euler="0 0 0.00000" size="0.0460 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_out_py" type="box" pos="0.0000 0.1220 0" euler="0 0 0.00000" size="0.0540 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_l_py" type="box" pos="-0.0500 0.0730 0" euler="0 0 1.65225" size="0.0492 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_r_py" type="box" pos="0.0500 0.0730 0" euler="0 0 1.48934" size="0.0492 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_py_0" type="box" pos="0.0000 0.0720 0" euler="0 0 0.78540" size="0.0651 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_py_1" type="box" pos="0.0155 0.0545 0" euler="0 0 0.78540" size="0.0431 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_py_2" type="box" pos="-0.0155 0.0885 0" euler="0 0 0.80153" size="0.0438 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_py_3" type="box" pos="0.0000 0.0720 0" euler="0 0 2.35619" size="0.0651 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_py_4" type="box" pos="0.0155 0.0885 0" euler="0 0 2.34007" size="0.0438 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_py_5" type="box" pos="-0.0155 0.0545 0" euler="0 0 2.35619" size="0.0431 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+      </body>
+      <body name="fin_ny" pos="0.000 -0.155 0.330">
+        <inertial pos="0.000 -0.072 0" mass="0.06" diaginertia="0.0004 0.0004 0.0004"/>
+        <joint name="joint_fin_ny" type="hinge" pos="0 0 0" axis="0 1 0" range="-0.38 0.38" armature="0.015" damping="1.2"/>
+        <geom name="fin_hub_ny" type="capsule" fromto="0.0000 0.0060 0 0.0000 -0.0240 0" size="0.011" material="tower_gunmetal" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_in_ny" type="box" pos="0.0000 -0.0240 0" euler="0 0 0.00000" size="0.0460 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_out_ny" type="box" pos="0.0000 -0.1220 0" euler="0 0 0.00000" size="0.0540 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_l_ny" type="box" pos="-0.0500 -0.0730 0" euler="0 0 -1.65225" size="0.0492 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_frame_r_ny" type="box" pos="0.0500 -0.0730 0" euler="0 0 -1.48934" size="0.0492 0.0032 0.0110" material="titanium_nozzle" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_ny_0" type="box" pos="0.0000 -0.0720 0" euler="0 0 -0.78540" size="0.0651 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_ny_1" type="box" pos="0.0155 -0.0545 0" euler="0 0 -0.78540" size="0.0431 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_ny_2" type="box" pos="-0.0155 -0.0885 0" euler="0 0 -0.80153" size="0.0438 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_ny_3" type="box" pos="0.0000 -0.0720 0" euler="0 0 -2.35619" size="0.0651 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_ny_4" type="box" pos="0.0155 -0.0885 0" euler="0 0 -2.34007" size="0.0438 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+        <geom name="fin_vane_ny_5" type="box" pos="-0.0155 -0.0545 0" euler="0 0 -2.35619" size="0.0431 0.0009 0.0095" material="galv_steel" contype="0" conaffinity="0"/>
+      </body>
+
+      <geom name="capture_collar" type="cylinder" pos="0 0 0.66" size="0.225 0.018" material="titanium_nozzle" friction="1.2 0.02 0.01" solref="0.015 1.0"/>
+      <geom name="collar_lip_top" type="cylinder" pos="0 0 0.682" size="0.230 0.005" material="slate_trim" contype="0" conaffinity="0"/>
+      <geom name="collar_lip_bot" type="cylinder" pos="0 0 0.638" size="0.230 0.005" material="slate_trim" contype="0" conaffinity="0"/>
+
+      <site name="thrust_site" pos="0 0 -0.75" size="0.015" rgba="1 0.5 0 0"/>
+      <site name="aero_cop_site" pos="0 0 -0.10" size="0.015" rgba="1 0.3 0.2 0"/>
+      <site name="gridfin_site" pos="0 0 0.33" size="0.015" rgba="0 1 0.5 0"/>
+      <site name="collar_sensor" pos="0 0 0.66" size="0.015" rgba="0.2 0.8 1 0"/>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <position name="act_arm_left" joint="hinge_left" kp="720" forcerange="-420 420" ctrlrange="0 0.50"/>
+    <position name="act_arm_right" joint="hinge_right" kp="720" forcerange="-420 420" ctrlrange="0 0.50"/>
+    <position name="act_fin_px" joint="joint_fin_px" kp="18" forcerange="-12 12" ctrlrange="-0.38 0.38"/>
+    <position name="act_fin_nx" joint="joint_fin_nx" kp="18" forcerange="-12 12" ctrlrange="-0.38 0.38"/>
+    <position name="act_fin_py" joint="joint_fin_py" kp="18" forcerange="-12 12" ctrlrange="-0.38 0.38"/>
+    <position name="act_fin_ny" joint="joint_fin_ny" kp="18" forcerange="-12 12" ctrlrange="-0.38 0.38"/>
+  </actuator>
+</mujoco>

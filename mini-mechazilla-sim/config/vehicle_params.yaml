@@ -1,0 +1,61 @@
+airframe:
+  outer_diameter_m: 0.300
+  tank_inner_diameter_m: 0.290
+  overall_height_m: 1.500
+  collar_outer_diameter_m: 0.450
+  collar_height_m: 0.070
+
+stations_m:
+  tvc_pivot: 0.00
+  chine_root_bottom: 0.05
+  skirt_top: 0.48
+  fuel_tank_top: 0.62
+  chine_root_top: 0.75
+  ox_tank_top: 0.96
+  pressurant_top: 1.18
+  grid_fin_hinge: 1.30
+  collar_center: 1.44
+  vehicle_top: 1.50
+
+aerodynamics:
+  reference_area_m2: 0.52
+  chine_span_m: 0.09
+  chine_chord_m: 0.70
+  cl_alpha_per_rad: 1.45
+  cd0_tail_first: 0.85
+  induced_drag_k: 0.42
+  grid_fin_max_deg: 20.0
+  grid_fin_cn_alpha: 2.10
+  grid_fin_area_each_m2: 0.012
+
+mass_properties:
+  wet_mass_kg: 41.2
+  dry_mass_kg: 25.2
+  usable_propellant_kg: 16.0
+  of_ratio: 3.5
+  ixx_wet_kgm2: 6.25
+  iyy_wet_kgm2: 6.25
+  ixx_dry_kgm2: 4.15
+  iyy_dry_kgm2: 4.15
+  izz_kgm2: 0.45
+  com_station_wet_m: 0.49
+  com_station_dry_m: 0.62
+
+propulsion:
+  thrust_min_n: 220.0
+  thrust_relight_nom_n: 600.0
+  thrust_max_n: 800.0
+  isp_nominal_s: 215.0
+  g0_mps2: 9.81
+
+actuators:
+  gimbal_max_deg: 12.0
+  rcs_thruster_count: 2
+  rcs_thrust_each_n: 10.0
+  rcs_moment_arm_m: 0.150
+
+catch_tower:
+  capture_altitude_m: 4.00
+  arm_compliance_m: 0.12
+  closure_time_s: 0.25
+  target_lateral_error_m: 0.015

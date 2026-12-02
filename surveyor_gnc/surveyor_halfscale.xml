@@ -1,0 +1,466 @@
+<mujoco model="surveyor_halfscale_final_n2o_1g">
+  <option timestep="0.0005" gravity="0 0 -9.81" integrator="RK4"/>
+
+  <statistic extent="1.6" center="0 0 0.45"/>
+
+  <visual>
+    <quality shadowsize="4096"/>
+    <global offwidth="1920" offheight="1080"/>
+    <map znear="0.001" zfar="500" fogstart="32" fogend="165"/>
+    <rgba haze="0.72 0.44 0.28 1"/>
+    <headlight ambient="0.22 0.19 0.17" diffuse="0.18 0.16 0.15" specular="0.1 0.1 0.1"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.86 0.52 0.31" rgb2="0.18 0.14 0.16" width="512" height="512"/>
+    <texture type="2d" name="regolith_tex" builtin="flat" rgb1="0.58 0.30 0.18" rgb2="0.58 0.30 0.18" width="256" height="256"/>
+    <texture type="2d" name="rock_tex" builtin="flat" rgb1="0.34 0.21 0.15" rgb2="0.34 0.21 0.15" width="128" height="128"/>
+    <texture type="2d" name="pad_tex" builtin="flat" rgb1="0.36 0.35 0.34" rgb2="0.36 0.35 0.34" width="128" height="128"/>
+
+    <material name="martian_dirt" texture="regolith_tex" texrepeat="26 18" texuniform="true" roughness="0.96" specular="0.04"/>
+    <material name="martian_rock" texture="rock_tex" texrepeat="4 4" texuniform="true" roughness="0.92" specular="0.08"/>
+    <material name="test_pad" texture="pad_tex" texrepeat="6 6" roughness="0.85" specular="0.12"/>
+    <material name="pad_apron" rgba="0.25 0.23 0.22 1" roughness="0.92"/>
+    <material name="pad_scorch" rgba="0.14 0.13 0.13 1" roughness="0.98"/>
+    <material name="hazard_yellow" rgba="0.88 0.62 0.12 1" roughness="0.55"/>
+    <material name="beacon_red" rgba="1.0 0.22 0.08 1" emission="0.85"/>
+
+    <!-- 200x200 Sculpted Heightfield populated procedurally at startup -->
+    <hfield name="mars_terrain" nrow="200" ncol="200" size="85 55 4.2 0.5"/>
+
+    <!-- Faceted Convex Polyhedral Rock Meshes -->
+    <mesh name="rock_a" vertex="
+       0.62  0.15 -0.25   0.25  0.58 -0.22  -0.48  0.42 -0.28  -0.55 -0.35 -0.24
+       0.32 -0.52 -0.26   0.45  0.12  0.22   0.08  0.44  0.28  -0.36  0.24  0.19
+      -0.28 -0.31  0.25   0.18 -0.34  0.20   0.04  0.06  0.42"/>
+    <mesh name="rock_b" vertex="
+       0.75 -0.12 -0.22   0.38  0.46 -0.25  -0.35  0.52 -0.20  -0.68 -0.18 -0.26
+      -0.15 -0.56 -0.22   0.48 -0.05  0.18   0.12  0.34  0.24  -0.42  0.14  0.16
+      -0.22 -0.28  0.21   0.05  0.02  0.34"/>
+    <mesh name="rock_c" vertex="
+       0.48  0.28 -0.24  -0.12  0.54 -0.22  -0.52  0.08 -0.26  -0.34 -0.46 -0.22
+       0.36 -0.38 -0.25   0.26  0.18  0.28  -0.14  0.32  0.31  -0.32 -0.12  0.24
+       0.16 -0.24  0.26  -0.04  0.04  0.48"/>
+
+    <material name="copv_carbon" rgba="0.18 0.20 0.23 1" metallic="0.55" roughness="0.32"/>
+    <material name="gold_foil" rgba="0.92 0.68 0.15 1" metallic="0.88" roughness="0.22"/>
+    <material name="white_thermal" rgba="0.93 0.93 0.91 1" metallic="0.12" roughness="0.42"/>
+    <material name="alum_strut" rgba="0.78 0.80 0.83 1" metallic="0.75" roughness="0.28"/>
+    <material name="inconel_dark" rgba="0.28 0.27 0.30 1" metallic="0.88" roughness="0.28"/>
+    <material name="nozzle_interior" rgba="0.06 0.06 0.07 1" metallic="0.30" roughness="0.75"/>
+    <material name="heater_copper" rgba="0.82 0.46 0.18 1" metallic="0.85" roughness="0.25"/>
+
+    <mesh name="conical_bell" vertex="
+       0.0360  0.0000  0.000   0.0348  0.0093  0.000   0.0312  0.0180  0.000   0.0255  0.0255  0.000
+       0.0180  0.0312  0.000   0.0093  0.0348  0.000   0.0000  0.0360  0.000  -0.0093  0.0348  0.000
+      -0.0180  0.0312  0.000  -0.0255  0.0255  0.000  -0.0312  0.0180  0.000  -0.0348  0.0093  0.000
+      -0.0360  0.0000  0.000  -0.0348 -0.0093  0.000  -0.0312 -0.0180  0.000  -0.0255 -0.0255  0.000
+      -0.0180 -0.0312  0.000  -0.0093 -0.0348  0.000   0.0000 -0.0360  0.000   0.0093 -0.0348  0.000
+       0.0180 -0.0312  0.000   0.0255 -0.0255  0.000   0.0312 -0.0180  0.000   0.0348 -0.0093  0.000
+       0.0860  0.0000 -0.088   0.0831  0.0223 -0.088   0.0745  0.0430 -0.088   0.0608  0.0608 -0.088
+       0.0430  0.0745 -0.088   0.0223  0.0831 -0.088   0.0000  0.0860 -0.088  -0.0223  0.0831 -0.088
+      -0.0430  0.0745 -0.088  -0.0608  0.0608 -0.088  -0.0745  0.0430 -0.088  -0.0831  0.0223 -0.088
+      -0.0860  0.0000 -0.088  -0.0831 -0.0223 -0.088  -0.0745 -0.0430 -0.088  -0.0608 -0.0608 -0.088
+      -0.0430 -0.0745 -0.088  -0.0223 -0.0831 -0.088   0.0000 -0.0860 -0.088   0.0223 -0.0831 -0.088
+       0.0430 -0.0745 -0.088   0.0608 -0.0608 -0.088   0.0745 -0.0430 -0.088   0.0831 -0.0223 -0.088"/>
+
+    <mesh name="vernier_bell" scale="0.44 0.44 0.50" vertex="
+       0.0360  0.0000  0.000   0.0348  0.0093  0.000   0.0312  0.0180  0.000   0.0255  0.0255  0.000
+       0.0180  0.0312  0.000   0.0093  0.0348  0.000   0.0000  0.0360  0.000  -0.0093  0.0348  0.000
+      -0.0180  0.0312  0.000  -0.0255  0.0255  0.000  -0.0312  0.0180  0.000  -0.0348  0.0093  0.000
+      -0.0360  0.0000  0.000  -0.0348 -0.0093  0.000  -0.0312 -0.0180  0.000  -0.0255 -0.0255  0.000
+      -0.0180 -0.0312  0.000  -0.0093 -0.0348  0.000   0.0000 -0.0360  0.000   0.0093 -0.0348  0.000
+       0.0180 -0.0312  0.000   0.0255 -0.0255  0.000   0.0312 -0.0180  0.000   0.0348 -0.0093  0.000
+       0.0860  0.0000 -0.088   0.0831  0.0223 -0.088   0.0745  0.0430 -0.088   0.0608  0.0608 -0.088
+       0.0430  0.0745 -0.088   0.0223  0.0831 -0.088   0.0000  0.0860 -0.088  -0.0223  0.0831 -0.088
+      -0.0430  0.0745 -0.088  -0.0608  0.0608 -0.088  -0.0745  0.0430 -0.088  -0.0831  0.0223 -0.088
+      -0.0860  0.0000 -0.088  -0.0831 -0.0223 -0.088  -0.0745 -0.0430 -0.088  -0.0608 -0.0608 -0.088
+      -0.0430 -0.0745 -0.088  -0.0223 -0.0831 -0.088   0.0000 -0.0860 -0.088   0.0223 -0.0831 -0.088
+       0.0430 -0.0745 -0.088   0.0608 -0.0608 -0.088   0.0745 -0.0430 -0.088   0.0831 -0.0223 -0.088"/>
+  </asset>
+
+  <worldbody>
+    <light name="golden_sun" directional="true" pos="-25 -20 14" dir="0.72 0.48 -0.50" diffuse="1.0 0.80 0.56" specular="0.45 0.35 0.25" castshadow="true"/>
+    <light name="sky_fill" directional="true" pos="25 0 30" dir="0 0 -1" diffuse="0.34 0.28 0.30" specular="0.04 0.04 0.04" castshadow="false"/>
+
+    <!-- Sculpted 3D Martian Terrain + Far Horizon Skirt -->
+    <geom name="mars_terrain_geom" type="hfield" hfield="mars_terrain" pos="25 0 0" material="martian_dirt" friction="0.85 0.01 0.001"/>
+    <geom name="far_horizon_plane" type="plane" pos="25 0 -0.03" size="300 300 0.5" material="martian_dirt" contype="0" conaffinity="0"/>
+
+    <!-- ==================== RANGE & TRACKING CAMERAS ==================== -->
+    <camera name="smooth_chase" pos="-4.5 -5.5 2.4" mode="track" target="lander_bus" xyaxes="0.774 -0.633 0 0.139 0.170 0.975" fovy="50"/>
+    <camera name="landing_pad_cam" pos="61.5 -3.5 1.6" mode="targetbody" target="lander_bus" fovy="46"/>
+    <camera name="takeoff_pad_cam" pos="-5.5 -5.5 1.2" mode="targetbody" target="lander_bus" fovy="48"/>
+    <camera name="ridge_flyover_cam" pos="24.5 -9.5 3.4" mode="targetbody" target="lander_bus" fovy="52"/>
+    <camera name="range_overview" pos="25 -46 24" xyaxes="1 0 0 0 0.382 0.924" fovy="52"/>
+
+    <!-- ==================== ATMOSPHERIC & PLUME DUST PARTICLES ==================== -->
+    <site name="wind_dust_0" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_1" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_2" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_3" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_4" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_5" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_6" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_7" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_8" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_9" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_10" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_11" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_12" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_13" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_14" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_15" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_16" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_17" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_18" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_19" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_20" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_21" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_22" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_23" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_24" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_25" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_26" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_27" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_28" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_29" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_30" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_31" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_32" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_33" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_34" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_35" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_36" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_37" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_38" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="wind_dust_39" type="ellipsoid" pos="0 0 -10" size="0.14 0.018 0.014" rgba="0.82 0.50 0.30 0.0"/>
+    <site name="plume_dust_0" type="ellipsoid" pos="0 0 -10" size="0.28 0.28 0.09" rgba="0.76 0.45 0.27 0.0"/>
+    <site name="plume_dust_1" type="ellipsoid" pos="0 0 -10" size="0.28 0.28 0.09" rgba="0.76 0.45 0.27 0.0"/>
+    <site name="plume_dust_2" type="ellipsoid" pos="0 0 -10" size="0.28 0.28 0.09" rgba="0.76 0.45 0.27 0.0"/>
+    <site name="plume_dust_3" type="ellipsoid" pos="0 0 -10" size="0.28 0.28 0.09" rgba="0.76 0.45 0.27 0.0"/>
+    <site name="plume_dust_4" type="ellipsoid" pos="0 0 -10" size="0.28 0.28 0.09" rgba="0.76 0.45 0.27 0.0"/>
+    <site name="plume_dust_5" type="ellipsoid" pos="0 0 -10" size="0.28 0.28 0.09" rgba="0.76 0.45 0.27 0.0"/>
+    <site name="plume_dust_6" type="ellipsoid" pos="0 0 -10" size="0.28 0.28 0.09" rgba="0.76 0.45 0.27 0.0"/>
+    <site name="plume_dust_7" type="ellipsoid" pos="0 0 -10" size="0.28 0.28 0.09" rgba="0.76 0.45 0.27 0.0"/>
+    <site name="plume_dust_8" type="ellipsoid" pos="0 0 -10" size="0.28 0.28 0.09" rgba="0.76 0.45 0.27 0.0"/>
+    <site name="plume_dust_9" type="ellipsoid" pos="0 0 -10" size="0.28 0.28 0.09" rgba="0.76 0.45 0.27 0.0"/>
+    <site name="plume_dust_10" type="ellipsoid" pos="0 0 -10" size="0.28 0.28 0.09" rgba="0.76 0.45 0.27 0.0"/>
+    <site name="plume_dust_11" type="ellipsoid" pos="0 0 -10" size="0.28 0.28 0.09" rgba="0.76 0.45 0.27 0.0"/>
+
+    <!-- ==================== HAZARD SCAN CAMERA ==================== -->
+    <camera name="hazard_scan_cam" pos="44.0 -11.0 9.5" xyaxes="0.8672 -0.4980 0 0.2323 0.4045 0.8845" fovy="52"/>
+
+    <!-- ==================== LIDAR SCANNER LASER BEAMS ==================== -->
+    <site name="lidar_beam_0" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_1" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_2" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_3" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_4" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_5" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_6" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_7" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_8" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_9" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_10" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_11" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_12" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_13" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_14" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+    <site name="lidar_beam_15" type="cylinder" pos="0 0 -10" size="0.012 0.1 0" rgba="0.10 0.95 0.88 0.0"/>
+
+    <!-- ==================== OBSTRUCTING BOULDERS ON PRIMARY PAD (50, 0) ==================== -->
+    <geom name="hazard_boulder_1" type="mesh" mesh="rock_a" pos="50.15 0.25 0.28" euler="8 14 35" material="martian_rock"/>
+    <geom name="hazard_boulder_2" type="mesh" mesh="rock_b" pos="49.35 -0.55 0.27" euler="-10 9 125" material="martian_rock"/>
+    <geom name="hazard_boulder_3" type="mesh" mesh="rock_c" pos="50.65 -0.45 0.29" euler="12 -8 220" material="martian_rock"/>
+
+    <!-- ==================== SECONDARY SAFE LANDING PAD (X = 55 m, Y = 7.5 m) ==================== -->
+    <geom name="safe_apron" type="cylinder" pos="55.0 7.5 0.02" size="3.1 0.02" material="pad_apron" contype="0" conaffinity="0"/>
+    <geom name="safe_ring" type="cylinder" pos="55.0 7.5 0.048" size="2.55 0.048" material="hazard_yellow" contype="0" conaffinity="0"/>
+    <geom name="safe_pad" type="cylinder" pos="55.0 7.5 0.05" size="2.35 0.05" material="test_pad" friction="0.9 0.01 0.001"/>
+    <geom name="safe_bullseye" type="cylinder" pos="55.0 7.5 0.051" size="0.75 0.05" material="hazard_yellow" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="57.05 9.55 0.14" size="0.06 0.14" material="alum_strut" contype="0" conaffinity="0"/>
+    <geom type="sphere" pos="57.05 9.55 0.30" size="0.075" material="beacon_red" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="52.95 9.55 0.14" size="0.06 0.14" material="alum_strut" contype="0" conaffinity="0"/>
+    <geom type="sphere" pos="52.95 9.55 0.30" size="0.075" material="beacon_red" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="52.95 5.45 0.14" size="0.06 0.14" material="alum_strut" contype="0" conaffinity="0"/>
+    <geom type="sphere" pos="52.95 5.45 0.30" size="0.075" material="beacon_red" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="57.05 5.45 0.14" size="0.06 0.14" material="alum_strut" contype="0" conaffinity="0"/>
+    <geom type="sphere" pos="57.05 5.45 0.30" size="0.075" material="beacon_red" contype="0" conaffinity="0"/>
+
+    <!-- ==================== TAKEOFF PAD (X = 0 m) ==================== -->
+    <geom name="takeoff_apron" type="cylinder" pos="0 0 0.02" size="3.1 0.02" material="pad_apron" contype="0" conaffinity="0"/>
+    <geom name="takeoff_ring" type="cylinder" pos="0 0 0.048" size="2.55 0.048" material="hazard_yellow" contype="0" conaffinity="0"/>
+    <geom name="takeoff_pad" type="cylinder" pos="0 0 0.05" size="2.35 0.05" material="test_pad" friction="0.9 0.01 0.001"/>
+    <geom name="takeoff_scorch" type="cylinder" pos="0 0 0.051" size="0.95 0.05" material="pad_scorch" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="2.05 2.05 0.14" size="0.06 0.14" material="alum_strut" contype="0" conaffinity="0"/>
+    <geom type="sphere" pos="2.05 2.05 0.30" size="0.075" material="beacon_red" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="-2.05 2.05 0.14" size="0.06 0.14" material="alum_strut" contype="0" conaffinity="0"/>
+    <geom type="sphere" pos="-2.05 2.05 0.30" size="0.075" material="beacon_red" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="-2.05 -2.05 0.14" size="0.06 0.14" material="alum_strut" contype="0" conaffinity="0"/>
+    <geom type="sphere" pos="-2.05 -2.05 0.30" size="0.075" material="beacon_red" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="2.05 -2.05 0.14" size="0.06 0.14" material="alum_strut" contype="0" conaffinity="0"/>
+    <geom type="sphere" pos="2.05 -2.05 0.30" size="0.075" material="beacon_red" contype="0" conaffinity="0"/>
+
+    <!-- ==================== LANDING PAD (X = 50 m) ==================== -->
+    <geom name="landing_apron" type="cylinder" pos="50 0 0.02" size="3.1 0.02" material="pad_apron" contype="0" conaffinity="0"/>
+    <geom name="landing_ring" type="cylinder" pos="50 0 0.048" size="2.55 0.048" material="hazard_yellow" contype="0" conaffinity="0"/>
+    <geom name="landing_pad" type="cylinder" pos="50 0 0.05" size="2.35 0.05" material="test_pad" friction="0.9 0.01 0.001"/>
+    <geom name="landing_bullseye" type="cylinder" pos="50 0 0.051" size="0.75 0.05" material="hazard_yellow" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="52.05 2.05 0.14" size="0.06 0.14" material="alum_strut" contype="0" conaffinity="0"/>
+    <geom type="sphere" pos="52.05 2.05 0.30" size="0.075" material="beacon_red" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="47.95 2.05 0.14" size="0.06 0.14" material="alum_strut" contype="0" conaffinity="0"/>
+    <geom type="sphere" pos="47.95 2.05 0.30" size="0.075" material="beacon_red" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="47.95 -2.05 0.14" size="0.06 0.14" material="alum_strut" contype="0" conaffinity="0"/>
+    <geom type="sphere" pos="47.95 -2.05 0.30" size="0.075" material="beacon_red" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="52.05 -2.05 0.14" size="0.06 0.14" material="alum_strut" contype="0" conaffinity="0"/>
+    <geom type="sphere" pos="52.05 -2.05 0.30" size="0.075" material="beacon_red" contype="0" conaffinity="0"/>
+
+    <!-- ==================== POLYHEDRAL BOULDER FIELD (Z snapped to terrain in Python) ==================== -->
+    <geom name="boulder_01" type="mesh" mesh="rock_a" pos="6.5 4.8 0" euler="4 12 25" material="martian_rock"/>
+    <geom name="boulder_02" type="mesh" mesh="rock_b" pos="8.2 -5.4 0" euler="-8 5 110" material="martian_rock"/>
+    <geom name="boulder_03" type="mesh" mesh="rock_c" pos="12.4 7.6 0" euler="6 -9 48" material="martian_rock"/>
+    <geom name="boulder_04" type="mesh" mesh="rock_a" pos="14.8 -3.2 0" euler="-5 11 195" material="martian_rock"/>
+    <geom name="boulder_05" type="mesh" mesh="rock_b" pos="17.5 11.2 0" euler="10 -4 72" material="martian_rock"/>
+    <geom name="boulder_06" type="mesh" mesh="rock_c" pos="19.8 -9.5 0" euler="-7 8 140" material="martian_rock"/>
+    <geom name="boulder_07" type="mesh" mesh="rock_a" pos="23.2 2.4 0" euler="5 -10 215" material="martian_rock"/>
+    <geom name="boulder_08" type="mesh" mesh="rock_b" pos="25.6 -4.8 0" euler="-6 6 310" material="martian_rock"/>
+    <geom name="boulder_09" type="mesh" mesh="rock_c" pos="28.4 6.5 0" euler="8 9 18" material="martian_rock"/>
+    <geom name="boulder_10" type="mesh" mesh="rock_a" pos="31.5 -11.4 0" euler="-9 -5 88" material="martian_rock"/>
+    <geom name="boulder_11" type="mesh" mesh="rock_b" pos="34.2 3.8 0" euler="4 -12 162" material="martian_rock"/>
+    <geom name="boulder_12" type="mesh" mesh="rock_c" pos="37.6 -6.2 0" euler="-5 7 240" material="martian_rock"/>
+    <geom name="boulder_13" type="mesh" mesh="rock_a" pos="40.8 8.9 0" euler="11 4 33" material="martian_rock"/>
+    <geom name="boulder_14" type="mesh" mesh="rock_b" pos="43.5 -4.6 0" euler="-6 -8 128" material="martian_rock"/>
+    <geom name="boulder_15" type="mesh" mesh="rock_c" pos="44.8 5.2 0" euler="7 -6 275" material="martian_rock"/>
+    <geom name="boulder_16" type="mesh" mesh="rock_a" pos="55.6 4.9 0" euler="-4 10 64" material="martian_rock"/>
+    <geom name="boulder_17" type="mesh" mesh="rock_b" pos="56.4 -5.5 0" euler="9 -7 185" material="martian_rock"/>
+    <geom name="boulder_18" type="mesh" mesh="rock_c" pos="61.2 9.4 0" euler="-8 5 12" material="martian_rock"/>
+    <geom name="boulder_19" type="mesh" mesh="rock_a" pos="-6.8 6.2 0" euler="5 -9 150" material="martian_rock"/>
+    <geom name="boulder_20" type="mesh" mesh="rock_b" pos="-7.5 -5.8 0" euler="-7 6 290" material="martian_rock"/>
+
+    <!-- Lander positioned on the 0.1m tall Takeoff Pad -->
+    <body name="lander_bus" pos="0 0 0.583" euler="0 0 0">
+      <freejoint name="root"/>
+      <inertial pos="0 0 0.14" mass="32.60" diaginertia="2.55 2.55 3.20"/>
+
+      <body name="propellant_load" pos="0 0 0.13">
+        <inertial pos="0 0 0" mass="35.40" diaginertia="0.25 0.25 0.30"/>
+      </body>
+
+      <!-- ==================== ONBOARD SPACECRAFT CAMERAS ==================== -->
+      <camera name="onboard_belly_radvs" pos="0.14 -0.14 -0.18" xyaxes="0 -1 0 0.9781 0 0.2079" fovy="68"/>
+      <camera name="onboard_quarter_deck" pos="-0.85 -0.85 0.55" xyaxes="0.7071 -0.7071 0 0.316 0.316 0.894" fovy="54"/>
+
+      <!-- ==================== TALL 4-CORNER SQUARE SPACEFRAME TRUSS ==================== -->
+      <geom type="capsule" fromto="0.3005 0.3005 -0.125 -0.3005 0.3005 -0.125" size="0.014" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="-0.3005 0.3005 -0.125 -0.3005 -0.3005 -0.125" size="0.014" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="-0.3005 -0.3005 -0.125 0.3005 -0.3005 -0.125" size="0.014" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0.3005 -0.3005 -0.125 0.3005 0.3005 -0.125" size="0.014" material="alum_strut" contype="0" conaffinity="0"/>
+
+      <geom type="capsule" fromto="0 0 -0.125 0.3005 0.3005 -0.125" size="0.011" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0 0 -0.125 -0.3005 0.3005 -0.125" size="0.011" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0 0 -0.125 -0.3005 -0.3005 -0.125" size="0.011" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0 0 -0.125 0.3005 -0.3005 -0.125" size="0.011" material="alum_strut" contype="0" conaffinity="0"/>
+
+      <geom type="capsule" fromto="0.2333 0.2333 0.340 -0.2333 0.2333 0.340" size="0.013" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="-0.2333 0.2333 0.340 -0.2333 -0.2333 0.340" size="0.013" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="-0.2333 -0.2333 0.340 0.2333 -0.2333 0.340" size="0.013" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0.2333 -0.2333 0.340 0.2333 0.2333 0.340" size="0.013" material="alum_strut" contype="0" conaffinity="0"/>
+
+      <geom type="capsule" fromto="0.3005 0.3005 -0.125 0.2333 0.2333 0.340" size="0.013" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="-0.3005 0.3005 -0.125 -0.2333 0.2333 0.340" size="0.013" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="-0.3005 -0.3005 -0.125 -0.2333 -0.2333 0.340" size="0.013" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0.3005 -0.3005 -0.125 0.2333 -0.2333 0.340" size="0.013" material="alum_strut" contype="0" conaffinity="0"/>
+
+      <!-- ==================== ENLARGED MAIN COPV TANK ==================== -->
+      <geom type="capsule" fromto="0 0 0.085 0 0 0.225" size="0.175" material="copv_carbon" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 0 0.075" size="0.178 0.008" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 0 0.175" size="0.178 0.008" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 0 -0.095" size="0.024 0.014" material="heater_copper" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0 0 -0.085 0 0 -0.125" size="0.010" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 0 -0.106" size="0.185 0.006" material="white_thermal" contype="0" conaffinity="0"/>
+
+      <!-- ==================== 4 CYLINDRICAL OUTER TANKS ==================== -->
+      <geom type="capsule" fromto="0.250 0 0.015 0.250 0 0.215" size="0.070" material="gold_foil" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0.250 0 0.075" size="0.072 0.007" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0.250 0 0.175" size="0.072 0.007" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0.250 0 -0.055 0.250 0 -0.125" size="0.006" material="heater_copper" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0.250 0 -0.125 0.55 0 -0.125" size="0.006" material="heater_copper" contype="0" conaffinity="0"/>
+
+      <geom type="capsule" fromto="0 0.250 0.015 0 0.250 0.215" size="0.070" material="gold_foil" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 0.250 0.075" size="0.072 0.007" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 0.250 0.175" size="0.072 0.007" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0 0.250 -0.055 0 0.250 -0.125" size="0.006" material="heater_copper" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0 0.250 -0.125 0 0.55 -0.125" size="0.006" material="heater_copper" contype="0" conaffinity="0"/>
+
+      <geom type="capsule" fromto="-0.250 0 0.015 -0.250 0 0.215" size="0.070" material="gold_foil" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="-0.250 0 0.075" size="0.072 0.007" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="-0.250 0 0.175" size="0.072 0.007" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="-0.250 0 -0.055 -0.250 0 -0.125" size="0.006" material="heater_copper" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="-0.250 0 -0.125 -0.55 0 -0.125" size="0.006" material="heater_copper" contype="0" conaffinity="0"/>
+
+      <geom type="capsule" fromto="0 -0.250 0.015 0 -0.250 0.215" size="0.070" material="gold_foil" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 -0.250 0.075" size="0.072 0.007" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 -0.250 0.175" size="0.072 0.007" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0 -0.250 -0.055 0 -0.250 -0.125" size="0.006" material="heater_copper" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0 -0.250 -0.125 0 -0.55 -0.125" size="0.006" material="heater_copper" contype="0" conaffinity="0"/>
+
+      <!-- ==================== TOP-CORNER YAW RCS ==================== -->
+      <geom type="box" pos="0.2333 0.2333 0.340" size="0.015 0.015 0.015" material="white_thermal" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0.2333 0.2133 0.340" euler="90 0 0" size="0.008 0.010" material="heater_copper" contype="0" conaffinity="0"/>
+      <site name="rcs_t1" pos="0.2333 0.2133 0.340" size="0.005" rgba="0 0.7 1 0"/>
+      <site name="plume_t1" pos="0.2333 0.2133 0.340" euler="90 0 0" type="cylinder" size="0.012 0.05 0" rgba="0.7 0.8 1.0 0.0" />
+
+      <geom type="box" pos="-0.2333 0.2333 0.340" size="0.015 0.015 0.015" material="white_thermal" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="-0.2133 0.2333 0.340" euler="0 -90 0" size="0.008 0.010" material="heater_copper" contype="0" conaffinity="0"/>
+      <site name="rcs_t2" pos="-0.2133 0.2333 0.340" size="0.005" rgba="0 0.7 1 0"/>
+      <site name="plume_t2" pos="-0.2133 0.2333 0.340" euler="0 -90 0" type="cylinder" size="0.012 0.05 0" rgba="0.7 0.8 1.0 0.0" />
+
+      <geom type="box" pos="-0.2333 -0.2333 0.340" size="0.015 0.015 0.015" material="white_thermal" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="-0.2333 -0.2133 0.340" euler="-90 0 0" size="0.008 0.010" material="heater_copper" contype="0" conaffinity="0"/>
+      <site name="rcs_t3" pos="-0.2333 -0.2133 0.340" size="0.005" rgba="0 0.7 1 0"/>
+      <site name="plume_t3" pos="-0.2333 -0.2133 0.340" euler="-90 0 0" type="cylinder" size="0.012 0.05 0" rgba="0.7 0.8 1.0 0.0" />
+
+      <geom type="box" pos="0.2333 -0.2333 0.340" size="0.015 0.015 0.015" material="white_thermal" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0.2133 -0.2333 0.340" euler="0 90 0" size="0.008 0.010" material="heater_copper" contype="0" conaffinity="0"/>
+      <site name="rcs_t4" pos="0.2133 -0.2333 0.340" size="0.005" rgba="0 0.7 1 0"/>
+      <site name="plume_t4" pos="0.2133 -0.2333 0.340" euler="0 90 0" type="cylinder" size="0.012 0.05 0" rgba="0.7 0.8 1.0 0.0" />
+
+      <!-- ==================== 1 CENTRAL (750 N) + 4 OUTER VERNIERS (120 N EACH) ==================== -->
+      <site name="vernier_center" pos="0 0 -0.246" size="0.018" rgba="1 0.2 0 0"/>
+      <geom type="cylinder" pos="0 0 -0.118" size="0.056 0.007" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 0 -0.128" size="0.044 0.009" material="heater_copper" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 0 -0.146" size="0.050 0.014" material="inconel_dark" contype="0" conaffinity="0"/>
+      <geom type="mesh" mesh="conical_bell" pos="0 0 -0.158" material="inconel_dark" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 0 -0.204" size="0.064 0.003" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 0 -0.244" size="0.087 0.003" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 0 -0.2465" size="0.081 0.001" material="nozzle_interior" contype="0" conaffinity="0"/>
+      <site name="plume_center" pos="0 0 -0.2465" type="cylinder" size="0.086 0.01 0" rgba="1.0 0.45 0.1 0.0" />
+
+      <site name="vernier_1" pos="0.55 0 -0.195" size="0.012" rgba="1 0.5 0 0"/>
+      <geom type="capsule" fromto="0.3005 0.12 -0.125 0.55 0 -0.125" size="0.011" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="0.3005 -0.12 -0.125 0.55 0 -0.125" size="0.011" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0.55 0 -0.135" size="0.022 0.018" material="white_thermal" contype="0" conaffinity="0"/>
+      <geom type="mesh" mesh="vernier_bell" pos="0.55 0 -0.152" material="inconel_dark" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0.55 0 -0.1965" size="0.035 0.001" material="nozzle_interior" contype="0" conaffinity="0"/>
+      <site name="plume_1" pos="0.55 0 -0.1965" type="cylinder" size="0.035 0.01 0" rgba="1.0 0.55 0.2 0.0" />
+
+      <!-- ==================== SPLIT LOWER YAW RCS MANIFOLDS ==================== -->
+      <site name="yaw_rcs_pos" pos="0.55 0 -0.125" size="0.010" rgba="0 0.7 1 0"/>
+      <geom type="box" pos="0.55 0 -0.125" size="0.022 0.042 0.018" material="white_thermal" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0.55 -0.056 -0.125" euler="90 0 0" size="0.013 0.018" material="heater_copper" contype="0" conaffinity="0"/>
+      <site name="plume_yaw_p" pos="0.55 -0.074 -0.125" euler="90 0 0" type="cylinder" size="0.012 0.07 0" rgba="0.7 0.8 1.0 0.0" />
+
+      <site name="yaw_rcs_neg" pos="-0.55 0 -0.125" size="0.010" rgba="0 0.7 1 0"/>
+      <geom type="box" pos="-0.55 0 -0.125" size="0.022 0.042 0.018" material="white_thermal" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="-0.55 -0.056 -0.125" euler="90 0 0" size="0.013 0.018" material="heater_copper" contype="0" conaffinity="0"/>
+      <site name="plume_yaw_n" pos="-0.55 -0.074 -0.125" euler="90 0 0" type="cylinder" size="0.012 0.07 0" rgba="0.7 0.8 1.0 0.0" />
+
+      <site name="vernier_2" pos="0 0.55 -0.195" size="0.012" rgba="1 0.5 0 0"/>
+      <geom type="capsule" fromto="0.12 0.3005 -0.125 0 0.55 -0.125" size="0.011" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="-0.12 0.3005 -0.125 0 0.55 -0.125" size="0.011" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 0.55 -0.135" size="0.022 0.018" material="white_thermal" contype="0" conaffinity="0"/>
+      <geom type="mesh" mesh="vernier_bell" pos="0 0.55 -0.152" material="inconel_dark" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 0.55 -0.1965" size="0.035 0.001" material="nozzle_interior" contype="0" conaffinity="0"/>
+      <site name="plume_2" pos="0 0.55 -0.1965" type="cylinder" size="0.035 0.01 0" rgba="1.0 0.55 0.2 0.0" />
+
+      <site name="vernier_3" pos="-0.55 0 -0.195" size="0.012" rgba="1 0.5 0 0"/>
+      <geom type="capsule" fromto="-0.3005 0.12 -0.125 -0.55 0 -0.125" size="0.011" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="-0.3005 -0.12 -0.125 -0.55 0 -0.125" size="0.011" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="-0.55 0 -0.135" size="0.022 0.018" material="white_thermal" contype="0" conaffinity="0"/>
+      <geom type="mesh" mesh="vernier_bell" pos="-0.55 0 -0.152" material="inconel_dark" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="-0.55 0 -0.1965" size="0.035 0.001" material="nozzle_interior" contype="0" conaffinity="0"/>
+      <site name="plume_3" pos="-0.55 0 -0.1965" type="cylinder" size="0.035 0.01 0" rgba="1.0 0.55 0.2 0.0" />
+
+      <site name="vernier_4" pos="0 -0.55 -0.195" size="0.012" rgba="1 0.5 0 0"/>
+      <geom type="capsule" fromto="0.12 -0.3005 -0.125 0 -0.55 -0.125" size="0.011" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="capsule" fromto="-0.12 -0.3005 -0.125 0 -0.55 -0.125" size="0.011" material="alum_strut" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 -0.55 -0.135" size="0.022 0.018" material="white_thermal" contype="0" conaffinity="0"/>
+      <geom type="mesh" mesh="vernier_bell" pos="0 -0.55 -0.152" material="inconel_dark" contype="0" conaffinity="0"/>
+      <geom type="cylinder" pos="0 -0.55 -0.1965" size="0.035 0.001" material="nozzle_interior" contype="0" conaffinity="0"/>
+      <site name="plume_4" pos="0 -0.55 -0.1965" type="cylinder" size="0.035 0.01 0" rgba="1.0 0.55 0.2 0.0" />
+
+      <site name="radvs" pos="0.18 0.18 -0.155" euler="180 0 0" size="0.012" rgba="0 1 0 0"/>
+      <site name="lidar_pod" pos="0.18 -0.18 -0.155" size="0.012" rgba="0.1 0.95 0.9 0"/>
+      <geom type="cylinder" pos="0.18 -0.18 -0.142" size="0.036 0.016" material="inconel_dark" contype="0" conaffinity="0"/>
+
+      <geom type="box" pos="0.18 0.18 -0.14" size="0.050 0.050 0.015" material="white_thermal" contype="0" conaffinity="0"/>
+
+      <!-- ==================== 4 SYMMETRICAL LANDING LEGS ==================== -->
+      <body name="leg_1" pos="0.3005 0.3005 -0.125" euler="0 0 45">
+        <body name="leg_1_arm">
+          <joint name="hinge_1" type="hinge" axis="0 1 0" range="-15 25" stiffness="1240" damping="72"/>
+          <geom type="capsule" fromto="0 0.14 0 0.335 0 -0.34" size="0.014" material="alum_strut" mass="0.18" contype="0" conaffinity="0"/>
+          <geom type="capsule" fromto="0 -0.14 0 0.335 0 -0.34" size="0.014" material="alum_strut" mass="0.18" contype="0" conaffinity="0"/>
+          <geom type="capsule" fromto="-0.095 0 0.465 0.335 0 -0.34" size="0.017" material="white_thermal" mass="0" contype="0" conaffinity="0"/>
+          <body name="foot_1" pos="0.335 0 -0.34">
+            <joint name="oleo_1" type="slide" axis="0 0 -1" range="-0.025 0.125" stiffness="6230" damping="365"/>
+            <geom type="cylinder" pos="0 0 0" size="0.105 0.018" material="gold_foil" mass="0.24" friction="0.9 0.01 0.001"/>
+          </body>
+        </body>
+      </body>
+
+      <body name="leg_2" pos="-0.3005 0.3005 -0.125" euler="0 0 135">
+        <body name="leg_2_arm">
+          <joint name="hinge_2" type="hinge" axis="0 1 0" range="-15 25" stiffness="1240" damping="72"/>
+          <geom type="capsule" fromto="0 0.14 0 0.335 0 -0.34" size="0.014" material="alum_strut" mass="0.18" contype="0" conaffinity="0"/>
+          <geom type="capsule" fromto="0 -0.14 0 0.335 0 -0.34" size="0.014" material="alum_strut" mass="0.18" contype="0" conaffinity="0"/>
+          <geom type="capsule" fromto="-0.095 0 0.465 0.335 0 -0.34" size="0.017" material="white_thermal" mass="0" contype="0" conaffinity="0"/>
+          <body name="foot_2" pos="0.335 0 -0.34">
+            <joint name="oleo_2" type="slide" axis="0 0 -1" range="-0.025 0.125" stiffness="6230" damping="365"/>
+            <geom type="cylinder" pos="0 0 0" size="0.105 0.018" material="gold_foil" mass="0.24" friction="0.9 0.01 0.001"/>
+          </body>
+        </body>
+      </body>
+
+      <body name="leg_3" pos="-0.3005 -0.3005 -0.125" euler="0 0 225">
+        <body name="leg_3_arm">
+          <joint name="hinge_3" type="hinge" axis="0 1 0" range="-15 25" stiffness="1240" damping="72"/>
+          <geom type="capsule" fromto="0 0.14 0 0.335 0 -0.34" size="0.014" material="alum_strut" mass="0.18" contype="0" conaffinity="0"/>
+          <geom type="capsule" fromto="0 -0.14 0 0.335 0 -0.34" size="0.014" material="alum_strut" mass="0.18" contype="0" conaffinity="0"/>
+          <geom type="capsule" fromto="-0.095 0 0.465 0.335 0 -0.34" size="0.017" material="white_thermal" mass="0" contype="0" conaffinity="0"/>
+          <body name="foot_3" pos="0.335 0 -0.34">
+            <joint name="oleo_3" type="slide" axis="0 0 -1" range="-0.025 0.125" stiffness="6230" damping="365"/>
+            <geom type="cylinder" pos="0 0 0" size="0.105 0.018" material="gold_foil" mass="0.24" friction="0.9 0.01 0.001"/>
+          </body>
+        </body>
+      </body>
+
+      <body name="leg_4" pos="0.3005 -0.3005 -0.125" euler="0 0 315">
+        <body name="leg_4_arm">
+          <joint name="hinge_4" type="hinge" axis="0 1 0" range="-15 25" stiffness="1240" damping="72"/>
+          <geom type="capsule" fromto="0 0.14 0 0.335 0 -0.34" size="0.014" material="alum_strut" mass="0.18" contype="0" conaffinity="0"/>
+          <geom type="capsule" fromto="0 -0.14 0 0.335 0 -0.34" size="0.014" material="alum_strut" mass="0.18" contype="0" conaffinity="0"/>
+          <geom type="capsule" fromto="-0.095 0 0.465 0.335 0 -0.34" size="0.017" material="white_thermal" mass="0" contype="0" conaffinity="0"/>
+          <body name="foot_4" pos="0.335 0 -0.34">
+            <joint name="oleo_4" type="slide" axis="0 0 -1" range="-0.025 0.125" stiffness="6230" damping="365"/>
+            <geom type="cylinder" pos="0 0 0" size="0.105 0.018" material="gold_foil" mass="0.24" friction="0.9 0.01 0.001"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <sensor>
+    <rangefinder name="radar_alt" site="radvs"/>
+    <velocimeter name="doppler_vel" site="radvs"/>
+    <gyro name="body_gyro" site="radvs"/>
+    <framequat name="attitude_quat" objtype="body" objname="lander_bus"/>
+  </sensor>
+
+  <actuator>
+    <general name="thrust_center" site="vernier_center" gear="0 0 1 0 0 0" ctrllimited="true" ctrlrange="0.0 750.0"/>
+    <general name="thrust_1" site="vernier_1" gear="0 0 1 0 0 0" ctrllimited="true" ctrlrange="0.0 120.0"/>
+    <general name="thrust_2" site="vernier_2" gear="0 0 1 0 0 0" ctrllimited="true" ctrlrange="0.0 120.0"/>
+    <general name="thrust_3" site="vernier_3" gear="0 0 1 0 0 0" ctrllimited="true" ctrlrange="0.0 120.0"/>
+    <general name="thrust_4" site="vernier_4" gear="0 0 1 0 0 0" ctrllimited="true" ctrlrange="0.0 120.0"/>
+    
+    <general name="yaw_plus" site="yaw_rcs_pos" gear="0 1 0 0 0 0" ctrllimited="true" ctrlrange="0.0 15.0"/>
+    <general name="yaw_minus" site="yaw_rcs_neg" gear="0 1 0 0 0 0" ctrllimited="true" ctrlrange="0.0 15.0"/>
+    
+    <general name="yaw_top_1" site="rcs_t1" gear="0 1 0 0 0 0" ctrllimited="true" ctrlrange="0.0 15.0"/>
+    <general name="yaw_top_2" site="rcs_t2" gear="1 0 0 0 0 0" ctrllimited="true" ctrlrange="0.0 15.0"/>
+    <general name="yaw_top_3" site="rcs_t3" gear="0 -1 0 0 0 0" ctrllimited="true" ctrlrange="0.0 15.0"/>
+    <general name="yaw_top_4" site="rcs_t4" gear="-1 0 0 0 0 0" ctrllimited="true" ctrlrange="0.0 15.0"/>
+  </actuator>
+</mujoco>

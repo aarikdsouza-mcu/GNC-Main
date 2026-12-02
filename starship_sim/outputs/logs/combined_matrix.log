@@ -1,0 +1,1854 @@
+
+================ EPISODE 01 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1050cm, -320cm, 600.00m) | vel=(-80cm/s, 25cm/s, -2.50m/s)
+Ep 01 [FLOP  ] t= 1.00s | pin_z=593.18m | err_xy=1045.0cm | tilt=85.8deg | T=  0.0N (  0%) | ekf_err=8.56cm/0.72deg
+Ep 01 [FLOP  ] t= 2.00s | pin_z=580.33m | err_xy=931.4cm | tilt=88.7deg | T=  0.0N (  0%) | ekf_err=4.78cm/0.63deg
+Ep 01 [FLOP  ] t= 3.00s | pin_z=564.94m | err_xy=806.2cm | tilt=91.7deg | T=  0.0N (  0%) | ekf_err=1.14cm/0.68deg
+Ep 01 [FLOP  ] t= 4.00s | pin_z=548.75m | err_xy=701.9cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.32cm/0.33deg
+Ep 01 [FLOP  ] t= 5.00s | pin_z=532.26m | err_xy=607.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.50deg
+Ep 01 [FLOP  ] t= 6.00s | pin_z=515.69m | err_xy=519.0cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.89cm/0.37deg
+Ep 01 [FLOP  ] t= 7.00s | pin_z=499.09m | err_xy=443.6cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.69cm/0.31deg
+Ep 01 [FLOP  ] t= 8.00s | pin_z=482.49m | err_xy=377.8cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.22cm/0.77deg
+Ep 01 [FLOP  ] t= 9.00s | pin_z=465.87m | err_xy=310.7cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.38cm/0.70deg
+Ep 01 [FLOP  ] t=10.00s | pin_z=449.26m | err_xy=254.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.43deg
+Ep 01 [FLOP  ] t=11.00s | pin_z=432.65m | err_xy=205.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.87cm/0.24deg
+Ep 01 [FLOP  ] t=12.00s | pin_z=416.04m | err_xy=160.3cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.69cm/0.16deg
+Ep 01 [FLOP  ] t=13.00s | pin_z=399.42m | err_xy=122.3cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.16deg
+Ep 01 [FLOP  ] t=14.00s | pin_z=382.81m | err_xy= 88.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.35deg
+Ep 01 [FLOP  ] t=15.00s | pin_z=366.19m | err_xy= 55.0cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.59cm/0.54deg
+Ep 01 [FLOP  ] t=16.00s | pin_z=349.58m | err_xy= 29.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.47cm/0.41deg
+Ep 01 [FLOP  ] t=17.00s | pin_z=332.96m | err_xy= 10.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.92cm/0.32deg
+Ep 01 [FLOP  ] t=18.00s | pin_z=316.35m | err_xy= 11.6cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.66cm/0.45deg
+Ep 01 [FLOP  ] t=19.00s | pin_z=299.73m | err_xy= 22.7cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.55deg
+Ep 01 [FLOP  ] t=20.00s | pin_z=283.12m | err_xy= 32.6cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.02cm/0.29deg
+Ep 01 [FLOP  ] t=21.00s | pin_z=266.50m | err_xy= 44.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.92cm/0.35deg
+Ep 01 [FLOP  ] t=22.00s | pin_z=249.88m | err_xy= 54.3cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.94cm/0.18deg
+Ep 01 [FLOP  ] t=23.00s | pin_z=233.27m | err_xy= 59.7cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.25cm/0.57deg
+Ep 01 [FLOP  ] t=24.00s | pin_z=216.65m | err_xy= 66.0cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.59cm/0.59deg
+Ep 01 [FLOP  ] t=25.00s | pin_z=200.04m | err_xy= 72.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.01cm/0.38deg
+Ep 01 [FLOP  ] t=26.00s | pin_z=183.42m | err_xy= 79.4cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.97cm/0.27deg
+Ep 01 [FLOP  ] t=27.00s | pin_z=166.81m | err_xy= 85.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.21cm/0.22deg
+Ep 01 [FLOP  ] t=28.00s | pin_z=150.19m | err_xy= 89.6cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.77cm/0.29deg
+Ep 01 [FLOP  ] t=29.00s | pin_z=133.57m | err_xy= 95.0cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.36deg
+Ep 01 [FLOP  ] t=30.00s | pin_z=116.96m | err_xy= 97.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.26deg
+Ep 01 [FLOP  ] t=31.00s | pin_z=100.34m | err_xy= 96.5cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.78cm/0.62deg
+Ep 01 [FLOP  ] t=32.00s | pin_z= 83.73m | err_xy= 96.7cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.36cm/0.21deg
+  >>> [FAULT INJECTED @ 73.93m: GPS_GLITCH] Ep 01 @ t=32.59s | ekf_std=2.32m
+Ep 01 [FLOP  ] t=33.00s | pin_z= 67.11m | err_xy=101.0cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.27deg
+  >>> [AERO/RCS PITCH-UP] Ep 01 @ t=33.19s | pin_z=63.99m | tilt=90.4deg
+  >>> [ABORT GATE @ 60.00m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 01 @ t=33.44s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 01 @ t=33.56s | pin_z=57.98m | tilt=64.2deg | err_xy=112.0cm | vz=-16.74m/s
+Ep 01 [BURN  ] t=34.00s | pin_z= 50.90m | err_xy=128.2cm | tilt=38.3deg | T=300.9N ( 72%) | ekf_err=3.53cm/0.91deg
+Ep 01 [BURN  ] t=35.00s | pin_z= 36.62m | err_xy=131.9cm | tilt=30.2deg | T=277.3N ( 66%) | ekf_err=2.15cm/0.48deg
+Ep 01 [BURN  ] t=36.00s | pin_z= 25.04m | err_xy=674.3cm | tilt=28.7deg | T=273.8N ( 65%) | ekf_err=2.46cm/0.20deg
+Ep 01 [BURN  ] t=37.00s | pin_z= 16.45m | err_xy=1433.3cm | tilt=28.4deg | T=271.6N ( 65%) | ekf_err=1.84cm/0.21deg
+Ep 01 [BURN  ] t=38.00s | pin_z= 10.96m | err_xy=2378.8cm | tilt=28.2deg | T=318.2N ( 76%) | ekf_err=0.95cm/0.71deg
+Ep 01 [BURN  ] t=39.00s | pin_z=  9.19m | err_xy=3510.6cm | tilt= 6.9deg | T=329.3N ( 78%) | ekf_err=1.19cm/1.11deg
+Ep 01 [BURN  ] t=40.00s | pin_z=  9.58m | err_xy=4371.2cm | tilt=26.3deg | T=168.0N ( 40%) | ekf_err=3.08cm/0.85deg
+Ep 01 [BURN  ] t=41.00s | pin_z=  7.22m | err_xy=4777.8cm | tilt=24.9deg | T=168.0N ( 40%) | ekf_err=2.56cm/0.71deg
+Ep 01 [BURN  ] t=42.00s | pin_z=  2.45m | err_xy=4871.1cm | tilt= 6.0deg | T=420.0N (100%) | ekf_err=3.12cm/0.64deg
+Ep 01 [BURN  ] t=43.00s | pin_z=  1.65m | err_xy=4848.7cm | tilt= 9.8deg | T=207.2N ( 49%) | ekf_err=1.69cm/0.58deg
+Ep 01 [BURN  ] t=44.00s | pin_z=  1.29m | err_xy=4950.0cm | tilt= 3.9deg | T=213.3N ( 51%) | ekf_err=1.65cm/0.16deg
+Ep 01 [BURN  ] t=45.00s | pin_z=  1.22m | err_xy=5045.6cm | tilt= 2.6deg | T=181.7N ( 43%) | ekf_err=0.69cm/0.45deg
+Ep 01 [BURN  ] t=46.00s | pin_z=  1.25m | err_xy=5093.0cm | tilt= 8.0deg | T=215.8N ( 51%) | ekf_err=0.93cm/0.52deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 01 @ t=46.92s | pad=(50.43m, 0.39m) | pad_err=57.6cm | vz=-0.02m/s | tilt=7.31deg
+  [GNC Verification] EKF Pos RMS/Max: 2.29/9.99cm | Att Max: 2.37deg | LCVx Max Slack Gap: 14.7130N | Prop Rem: 1.32kg
+Cumulative: 1/1 (100.0%)
+
+================ EPISODE 02 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1012cm, 355cm, 599.85m) | vel=(-71cm/s, -36cm/s, -2.74m/s)
+Ep 02 [FLOP  ] t= 1.00s | pin_z=592.83m | err_xy=1023.7cm | tilt=84.5deg | T=  0.0N (  0%) | ekf_err=6.82cm/0.64deg
+Ep 02 [FLOP  ] t= 2.00s | pin_z=579.85m | err_xy=907.7cm | tilt=88.6deg | T=  0.0N (  0%) | ekf_err=4.17cm/0.96deg
+Ep 02 [FLOP  ] t= 3.00s | pin_z=564.42m | err_xy=775.8cm | tilt=91.5deg | T=  0.0N (  0%) | ekf_err=1.90cm/0.10deg
+Ep 02 [FLOP  ] t= 4.00s | pin_z=548.20m | err_xy=665.6cm | tilt=91.2deg | T=  0.0N (  0%) | ekf_err=0.47cm/0.66deg
+Ep 02 [FLOP  ] t= 5.00s | pin_z=531.73m | err_xy=574.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.25cm/0.40deg
+Ep 02 [FLOP  ] t= 6.00s | pin_z=515.15m | err_xy=487.7cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.81cm/0.34deg
+Ep 02 [FLOP  ] t= 7.00s | pin_z=498.55m | err_xy=412.4cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.45cm/0.41deg
+Ep 02 [FLOP  ] t= 8.00s | pin_z=481.95m | err_xy=345.6cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=2.18cm/0.68deg
+Ep 02 [FLOP  ] t= 9.00s | pin_z=465.33m | err_xy=278.2cm | tilt=90.8deg | T=  0.0N (  0%) | ekf_err=1.44cm/0.25deg
+Ep 02 [FLOP  ] t=10.00s | pin_z=448.72m | err_xy=222.2cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=2.25cm/0.45deg
+Ep 02 [FLOP  ] t=11.00s | pin_z=432.11m | err_xy=177.1cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.85cm/0.20deg
+Ep 02 [FLOP  ] t=12.00s | pin_z=415.50m | err_xy=133.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.65cm/0.22deg
+Ep 02 [FLOP  ] t=13.00s | pin_z=398.88m | err_xy= 92.2cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.64cm/0.32deg
+Ep 02 [FLOP  ] t=14.00s | pin_z=382.27m | err_xy= 61.6cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.55cm/0.22deg
+Ep 02 [FLOP  ] t=15.00s | pin_z=365.65m | err_xy= 41.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.87cm/0.55deg
+Ep 02 [FLOP  ] t=16.00s | pin_z=349.04m | err_xy= 30.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.07cm/0.54deg
+Ep 02 [FLOP  ] t=17.00s | pin_z=332.42m | err_xy= 31.6cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.72cm/0.25deg
+Ep 02 [FLOP  ] t=18.00s | pin_z=315.81m | err_xy= 38.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.80cm/0.24deg
+Ep 02 [FLOP  ] t=19.00s | pin_z=299.19m | err_xy= 46.6cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.75cm/0.25deg
+Ep 02 [FLOP  ] t=20.00s | pin_z=282.57m | err_xy= 57.4cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=2.22cm/0.52deg
+Ep 02 [FLOP  ] t=21.00s | pin_z=265.96m | err_xy= 65.4cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.90cm/0.30deg
+Ep 02 [FLOP  ] t=22.00s | pin_z=249.34m | err_xy= 73.1cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.59cm/0.65deg
+Ep 02 [FLOP  ] t=23.00s | pin_z=232.73m | err_xy= 83.0cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.23cm/0.36deg
+Ep 02 [FLOP  ] t=24.00s | pin_z=216.11m | err_xy= 91.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.46cm/0.36deg
+Ep 02 [FLOP  ] t=25.00s | pin_z=199.50m | err_xy= 97.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.23cm/0.60deg
+Ep 02 [FLOP  ] t=26.00s | pin_z=182.88m | err_xy=102.6cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.43cm/0.40deg
+Ep 02 [FLOP  ] t=27.00s | pin_z=166.26m | err_xy=105.5cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.41deg
+Ep 02 [FLOP  ] t=28.00s | pin_z=149.65m | err_xy=109.4cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.35cm/0.27deg
+Ep 02 [FLOP  ] t=29.00s | pin_z=133.03m | err_xy=116.0cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.15cm/0.39deg
+Ep 02 [FLOP  ] t=30.00s | pin_z=116.42m | err_xy=119.1cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.14cm/0.36deg
+Ep 02 [FLOP  ] t=31.00s | pin_z= 99.80m | err_xy=119.6cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.55cm/0.37deg
+Ep 02 [FLOP  ] t=32.00s | pin_z= 83.18m | err_xy=121.3cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.70cm/0.78deg
+  >>> [FAULT INJECTED @ 66.60m: FLAP_DRIFT] Ep 02 @ t=33.00s | vxy=(+5.29, +5.39)m/s
+Ep 02 [FLOP  ] t=33.00s | pin_z= 66.57m | err_xy=122.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.52cm/0.26deg
+  >>> [AERO/RCS PITCH-UP] Ep 02 @ t=33.14s | pin_z=64.00m | tilt=122.0deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 02 @ t=33.39s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 02 @ t=33.61s | pin_z=56.74m | tilt=64.8deg | err_xy=337.6cm | vz=-16.54m/s
+Ep 02 [BURN  ] t=34.00s | pin_z= 50.28m | err_xy=509.6cm | tilt=27.4deg | T=320.4N ( 76%) | ekf_err=3.24cm/16.09deg
+Ep 02 [BURN  ] t=35.00s | pin_z= 35.54m | err_xy=827.4cm | tilt=26.3deg | T=296.7N ( 71%) | ekf_err=3.80cm/2.08deg
+Ep 02 [BURN  ] t=36.00s | pin_z= 24.08m | err_xy=1297.2cm | tilt=26.9deg | T=280.7N ( 67%) | ekf_err=1.12cm/0.52deg
+Ep 02 [BURN  ] t=37.00s | pin_z= 15.84m | err_xy=2048.4cm | tilt=28.2deg | T=278.1N ( 66%) | ekf_err=2.09cm/0.74deg
+Ep 02 [BURN  ] t=38.00s | pin_z= 10.69m | err_xy=3000.9cm | tilt=28.1deg | T=323.1N ( 77%) | ekf_err=1.80cm/0.53deg
+Ep 02 [BURN  ] t=39.00s | pin_z=  9.76m | err_xy=4062.9cm | tilt=13.6deg | T=234.9N ( 56%) | ekf_err=5.06cm/1.32deg
+Ep 02 [BURN  ] t=40.00s | pin_z=  9.10m | err_xy=4724.3cm | tilt=28.2deg | T=168.0N ( 40%) | ekf_err=3.73cm/0.94deg
+Ep 02 [BURN  ] t=41.00s | pin_z=  5.26m | err_xy=5038.8cm | tilt=15.0deg | T=168.0N ( 40%) | ekf_err=2.39cm/0.22deg
+Ep 02 [BURN  ] t=42.00s | pin_z=  1.86m | err_xy=5082.7cm | tilt=10.1deg | T=279.3N ( 66%) | ekf_err=1.60cm/0.67deg
+Ep 02 [BURN  ] t=43.00s | pin_z=  1.22m | err_xy=4947.6cm | tilt= 1.5deg | T=192.3N ( 46%) | ekf_err=1.55cm/0.80deg
+Ep 02 [BURN  ] t=44.00s | pin_z=  1.42m | err_xy=4853.1cm | tilt= 8.7deg | T=212.7N ( 51%) | ekf_err=1.89cm/0.21deg
+Ep 02 [BURN  ] t=45.00s | pin_z=  1.42m | err_xy=4891.5cm | tilt= 9.0deg | T=218.8N ( 52%) | ekf_err=0.75cm/0.53deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 02 @ t=45.67s | pad=(49.81m, -0.06m) | pad_err=19.6cm | vz=-0.21m/s | tilt=2.86deg
+  [GNC Verification] EKF Pos RMS/Max: 3.11/38.54cm | Att Max: 49.13deg | LCVx Max Slack Gap: 8.2880N | Prop Rem: 1.42kg
+Cumulative: 2/2 (100.0%)
+
+================ EPISODE 03 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1195cm, -309cm, 600.94m) | vel=(-105cm/s, 23cm/s, -2.67m/s)
+Ep 03 [FLOP  ] t= 1.00s | pin_z=593.97m | err_xy=1159.4cm | tilt=86.4deg | T=  0.0N (  0%) | ekf_err=8.32cm/0.65deg
+Ep 03 [FLOP  ] t= 2.00s | pin_z=581.05m | err_xy=1026.0cm | tilt=89.4deg | T=  0.0N (  0%) | ekf_err=4.38cm/0.53deg
+Ep 03 [FLOP  ] t= 3.00s | pin_z=565.66m | err_xy=885.7cm | tilt=91.4deg | T=  0.0N (  0%) | ekf_err=2.34cm/0.29deg
+Ep 03 [FLOP  ] t= 4.00s | pin_z=549.45m | err_xy=764.7cm | tilt=91.2deg | T=  0.0N (  0%) | ekf_err=1.53cm/0.59deg
+Ep 03 [FLOP  ] t= 5.00s | pin_z=532.97m | err_xy=662.5cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=0.64cm/0.48deg
+Ep 03 [FLOP  ] t= 6.00s | pin_z=516.40m | err_xy=569.6cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=0.82cm/0.23deg
+Ep 03 [FLOP  ] t= 7.00s | pin_z=499.81m | err_xy=486.0cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=2.12cm/0.50deg
+Ep 03 [FLOP  ] t= 8.00s | pin_z=483.20m | err_xy=408.8cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.32cm/0.25deg
+Ep 03 [FLOP  ] t= 9.00s | pin_z=466.59m | err_xy=339.6cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.81cm/0.67deg
+Ep 03 [FLOP  ] t=10.00s | pin_z=449.98m | err_xy=278.2cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.30cm/0.34deg
+Ep 03 [FLOP  ] t=11.00s | pin_z=433.37m | err_xy=225.0cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=2.19cm/0.39deg
+Ep 03 [FLOP  ] t=12.00s | pin_z=416.76m | err_xy=178.5cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.40cm/0.36deg
+Ep 03 [FLOP  ] t=13.00s | pin_z=400.14m | err_xy=132.7cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.65cm/0.70deg
+Ep 03 [FLOP  ] t=14.00s | pin_z=383.53m | err_xy= 92.0cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.37deg
+Ep 03 [FLOP  ] t=15.00s | pin_z=366.92m | err_xy= 59.9cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.63cm/0.24deg
+Ep 03 [FLOP  ] t=16.00s | pin_z=350.30m | err_xy= 32.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.26cm/0.23deg
+Ep 03 [FLOP  ] t=17.00s | pin_z=333.69m | err_xy=  9.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.58cm/0.62deg
+Ep 03 [FLOP  ] t=18.00s | pin_z=317.07m | err_xy= 14.0cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.50cm/0.34deg
+Ep 03 [FLOP  ] t=19.00s | pin_z=300.46m | err_xy= 23.8cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.51cm/0.21deg
+Ep 03 [FLOP  ] t=20.00s | pin_z=283.84m | err_xy= 33.6cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.70cm/0.31deg
+Ep 03 [FLOP  ] t=21.00s | pin_z=267.22m | err_xy= 47.7cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.03cm/0.41deg
+Ep 03 [FLOP  ] t=22.00s | pin_z=250.61m | err_xy= 59.3cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.04cm/0.30deg
+Ep 03 [FLOP  ] t=23.00s | pin_z=234.00m | err_xy= 66.2cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=2.50cm/0.13deg
+Ep 03 [FLOP  ] t=24.00s | pin_z=217.37m | err_xy= 76.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.06cm/0.44deg
+Ep 03 [FLOP  ] t=25.00s | pin_z=200.76m | err_xy= 81.8cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.61cm/0.34deg
+Ep 03 [FLOP  ] t=26.00s | pin_z=184.15m | err_xy= 84.9cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=0.95cm/0.31deg
+Ep 03 [FLOP  ] t=27.00s | pin_z=167.53m | err_xy= 91.4cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.52cm/0.40deg
+Ep 03 [FLOP  ] t=28.00s | pin_z=150.91m | err_xy= 95.2cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.71cm/0.21deg
+Ep 03 [FLOP  ] t=29.00s | pin_z=134.30m | err_xy=100.0cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.46cm/0.28deg
+Ep 03 [FLOP  ] t=30.00s | pin_z=117.68m | err_xy=103.7cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.44cm/0.67deg
+Ep 03 [FLOP  ] t=31.00s | pin_z=101.06m | err_xy=110.2cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.19cm/0.45deg
+Ep 03 [FLOP  ] t=32.00s | pin_z= 84.44m | err_xy=114.2cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.09cm/0.24deg
+  >>> [FAULT INJECTED @ 72.22m: CHAMBER_PRESSURE_DROP (82%)] Ep 03 @ t=32.74s
+Ep 03 [FLOP  ] t=33.00s | pin_z= 67.83m | err_xy=114.1cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.34cm/0.27deg
+  >>> [AERO/RCS PITCH-UP] Ep 03 @ t=33.23s | pin_z=63.97m | tilt=89.7deg
+  >>> [ABORT GATE @ 59.99m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 03 @ t=33.48s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 03 @ t=33.61s | pin_z=57.98m | tilt=64.0deg | err_xy=122.8cm | vz=-16.72m/s
+Ep 03 [BURN  ] t=34.00s | pin_z= 51.54m | err_xy=144.9cm | tilt=38.8deg | T=283.6N ( 68%) | ekf_err=2.42cm/0.94deg
+Ep 03 [BURN  ] t=35.00s | pin_z= 37.09m | err_xy= 90.8cm | tilt=30.2deg | T=277.1N ( 66%) | ekf_err=2.29cm/0.32deg
+Ep 03 [BURN  ] t=36.00s | pin_z= 25.40m | err_xy=621.2cm | tilt=28.7deg | T=275.1N ( 66%) | ekf_err=1.19cm/0.39deg
+Ep 03 [BURN  ] t=37.00s | pin_z= 16.66m | err_xy=1369.1cm | tilt=28.3deg | T=282.4N ( 67%) | ekf_err=1.91cm/0.24deg
+Ep 03 [BURN  ] t=38.00s | pin_z= 11.08m | err_xy=2308.4cm | tilt=28.3deg | T=326.4N ( 78%) | ekf_err=2.74cm/0.47deg
+Ep 03 [BURN  ] t=39.00s | pin_z=  9.17m | err_xy=3437.3cm | tilt=10.5deg | T=339.5N ( 81%) | ekf_err=0.82cm/0.52deg
+Ep 03 [BURN  ] t=40.00s | pin_z=  9.56m | err_xy=4324.3cm | tilt=25.6deg | T=168.0N ( 40%) | ekf_err=4.47cm/0.55deg
+Ep 03 [BURN  ] t=41.00s | pin_z=  7.37m | err_xy=4751.4cm | tilt=25.9deg | T=168.0N ( 40%) | ekf_err=5.21cm/0.47deg
+Ep 03 [BURN  ] t=42.00s | pin_z=  2.60m | err_xy=4859.0cm | tilt= 5.8deg | T=344.4N ( 82%) | ekf_err=1.76cm/0.62deg
+Ep 03 [BURN  ] t=43.00s | pin_z=  1.32m | err_xy=4866.6cm | tilt= 9.7deg | T=173.1N ( 41%) | ekf_err=1.94cm/0.56deg
+Ep 03 [BURN  ] t=44.00s | pin_z=  1.21m | err_xy=4980.3cm | tilt= 2.4deg | T=178.9N ( 43%) | ekf_err=1.60cm/0.10deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 03 @ t=44.66s | pad=(50.40m, 0.02m) | pad_err=39.8cm | vz=0.03m/s | tilt=1.92deg
+  [GNC Verification] EKF Pos RMS/Max: 2.45/10.19cm | Att Max: 1.71deg | LCVx Max Slack Gap: 12.9652N | Prop Rem: 1.54kg
+Cumulative: 3/3 (100.0%)
+
+================ EPISODE 04 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1013cm, 339cm, 600.13m) | vel=(-70cm/s, -34cm/s, -3.02m/s)
+Ep 04 [FLOP  ] t= 1.00s | pin_z=592.88m | err_xy=1019.9cm | tilt=84.7deg | T=  0.0N (  0%) | ekf_err=6.70cm/0.83deg
+Ep 04 [FLOP  ] t= 2.00s | pin_z=579.79m | err_xy=903.8cm | tilt=88.4deg | T=  0.0N (  0%) | ekf_err=3.59cm/1.46deg
+Ep 04 [FLOP  ] t= 3.00s | pin_z=564.31m | err_xy=769.5cm | tilt=91.7deg | T=  0.0N (  0%) | ekf_err=1.75cm/0.64deg
+Ep 04 [FLOP  ] t= 4.00s | pin_z=548.08m | err_xy=659.2cm | tilt=91.3deg | T=  0.0N (  0%) | ekf_err=1.16cm/0.73deg
+Ep 04 [FLOP  ] t= 5.00s | pin_z=531.60m | err_xy=571.6cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=0.66cm/0.47deg
+Ep 04 [FLOP  ] t= 6.00s | pin_z=515.02m | err_xy=483.3cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.85cm/0.48deg
+Ep 04 [FLOP  ] t= 7.00s | pin_z=498.41m | err_xy=401.6cm | tilt=91.1deg | T=  0.0N (  0%) | ekf_err=0.48cm/0.72deg
+Ep 04 [FLOP  ] t= 8.00s | pin_z=481.81m | err_xy=334.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.79cm/0.53deg
+Ep 04 [FLOP  ] t= 9.00s | pin_z=465.20m | err_xy=269.5cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=2.10cm/0.48deg
+Ep 04 [FLOP  ] t=10.00s | pin_z=448.58m | err_xy=213.3cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=0.70cm/0.46deg
+Ep 04 [FLOP  ] t=11.00s | pin_z=431.97m | err_xy=165.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.60cm/0.41deg
+Ep 04 [FLOP  ] t=12.00s | pin_z=415.36m | err_xy=120.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=2.16cm/0.65deg
+Ep 04 [FLOP  ] t=13.00s | pin_z=398.74m | err_xy= 82.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.55cm/0.49deg
+Ep 04 [FLOP  ] t=14.00s | pin_z=382.13m | err_xy= 49.7cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.43cm/0.94deg
+Ep 04 [FLOP  ] t=15.00s | pin_z=365.52m | err_xy= 23.1cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.38cm/0.55deg
+Ep 04 [FLOP  ] t=16.00s | pin_z=348.90m | err_xy=  6.0cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.71cm/0.66deg
+Ep 04 [FLOP  ] t=17.00s | pin_z=332.28m | err_xy= 22.2cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.48cm/0.55deg
+Ep 04 [FLOP  ] t=18.00s | pin_z=315.67m | err_xy= 33.6cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.96cm/0.44deg
+Ep 04 [FLOP  ] t=19.00s | pin_z=299.05m | err_xy= 47.8cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.66cm/0.53deg
+Ep 04 [FLOP  ] t=20.00s | pin_z=282.44m | err_xy= 58.7cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.46cm/0.24deg
+Ep 04 [FLOP  ] t=21.00s | pin_z=265.82m | err_xy= 66.9cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.13cm/0.31deg
+Ep 04 [FLOP  ] t=22.00s | pin_z=249.20m | err_xy= 77.7cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.33deg
+Ep 04 [FLOP  ] t=23.00s | pin_z=232.58m | err_xy= 88.3cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=0.88cm/0.61deg
+Ep 04 [FLOP  ] t=24.00s | pin_z=215.97m | err_xy= 92.4cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.68cm/0.39deg
+Ep 04 [FLOP  ] t=25.00s | pin_z=199.36m | err_xy= 97.2cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.00cm/0.32deg
+Ep 04 [FLOP  ] t=26.00s | pin_z=182.74m | err_xy=101.2cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.77cm/0.73deg
+Ep 04 [FLOP  ] t=27.00s | pin_z=166.12m | err_xy=104.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.78cm/0.84deg
+Ep 04 [FLOP  ] t=28.00s | pin_z=149.51m | err_xy=107.9cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.46cm/0.45deg
+Ep 04 [FLOP  ] t=29.00s | pin_z=132.89m | err_xy=111.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.49cm/0.26deg
+Ep 04 [FLOP  ] t=30.00s | pin_z=116.28m | err_xy=113.6cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.65deg
+Ep 04 [FLOP  ] t=31.00s | pin_z= 99.66m | err_xy=118.4cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.35cm/0.69deg
+Ep 04 [FLOP  ] t=32.00s | pin_z= 83.04m | err_xy=121.5cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.47cm/0.30deg
+  >>> [FAULT INJECTED @ 68.49m: RCS_THRUSTER_STUCK] Ep 04 @ t=32.88s | tau=(-1.6, +1.6)Nm
+Ep 04 [FLOP  ] t=33.00s | pin_z= 66.43m | err_xy=177.6cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=25.30cm/36.86deg
+  >>> [AERO/RCS PITCH-UP] Ep 04 @ t=33.16s | pin_z=63.97m | tilt=64.0deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 04 @ t=33.40s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 04 @ t=33.52s | pin_z=57.99m | tilt=59.2deg | err_xy=451.0cm | vz=-16.62m/s
+Ep 04 [BURN  ] t=34.00s | pin_z= 50.24m | err_xy=635.7cm | tilt=53.5deg | T=291.8N ( 69%) | ekf_err=5.11cm/9.63deg
+Ep 04 [BURN  ] t=35.00s | pin_z= 35.88m | err_xy=519.6cm | tilt=34.9deg | T=280.5N ( 67%) | ekf_err=4.13cm/1.12deg
+Ep 04 [BURN  ] t=36.00s | pin_z= 24.44m | err_xy=268.4cm | tilt=29.8deg | T=273.9N ( 65%) | ekf_err=2.50cm/0.41deg
+Ep 04 [BURN  ] t=37.00s | pin_z= 15.97m | err_xy=942.0cm | tilt=29.0deg | T=278.9N ( 66%) | ekf_err=2.26cm/0.74deg
+Ep 04 [BURN  ] t=38.00s | pin_z= 10.66m | err_xy=1911.0cm | tilt=28.8deg | T=314.8N ( 75%) | ekf_err=2.45cm/0.58deg
+Ep 04 [BURN  ] t=39.00s | pin_z=  9.09m | err_xy=3054.0cm | tilt=13.5deg | T=222.7N ( 53%) | ekf_err=2.00cm/0.95deg
+Ep 04 [BURN  ] t=40.00s | pin_z=  9.26m | err_xy=4020.1cm | tilt=16.7deg | T=218.4N ( 52%) | ekf_err=4.22cm/1.14deg
+Ep 04 [BURN  ] t=41.00s | pin_z=  8.70m | err_xy=4566.6cm | tilt=27.9deg | T=168.0N ( 40%) | ekf_err=2.93cm/0.80deg
+Ep 04 [BURN  ] t=42.00s | pin_z=  5.02m | err_xy=4766.3cm | tilt=13.4deg | T=168.0N ( 40%) | ekf_err=3.17cm/0.86deg
+Ep 04 [BURN  ] t=43.00s | pin_z=  2.21m | err_xy=4810.3cm | tilt= 8.6deg | T=242.7N ( 58%) | ekf_err=2.12cm/1.06deg
+Ep 04 [BURN  ] t=44.00s | pin_z=  1.49m | err_xy=4954.3cm | tilt= 6.3deg | T=201.9N ( 48%) | ekf_err=1.30cm/0.86deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 04 @ t=44.66s | pad=(50.40m, 0.20m) | pad_err=44.5cm | vz=-0.12m/s | tilt=3.71deg
+  [GNC Verification] EKF Pos RMS/Max: 3.35/41.95cm | Att Max: 36.95deg | LCVx Max Slack Gap: 21.2459N | Prop Rem: 1.52kg
+Cumulative: 4/4 (100.0%)
+
+================ EPISODE 05 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(928cm, -243cm, 597.51m) | vel=(-101cm/s, 21cm/s, -3.00m/s)
+Ep 05 [FLOP  ] t= 1.00s | pin_z=590.26m | err_xy=889.4cm | tilt=89.2deg | T=  0.0N (  0%) | ekf_err=6.00cm/0.57deg
+Ep 05 [FLOP  ] t= 2.00s | pin_z=577.26m | err_xy=777.0cm | tilt=91.1deg | T=  0.0N (  0%) | ekf_err=3.14cm/0.48deg
+Ep 05 [FLOP  ] t= 3.00s | pin_z=561.87m | err_xy=676.7cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=2.07cm/0.29deg
+Ep 05 [FLOP  ] t= 4.00s | pin_z=545.65m | err_xy=585.6cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.25cm/0.32deg
+Ep 05 [FLOP  ] t= 5.00s | pin_z=529.15m | err_xy=499.7cm | tilt=90.9deg | T=  0.0N (  0%) | ekf_err=0.16cm/0.70deg
+Ep 05 [FLOP  ] t= 6.00s | pin_z=512.58m | err_xy=427.5cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.48cm/0.45deg
+Ep 05 [FLOP  ] t= 7.00s | pin_z=495.98m | err_xy=362.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=2.12cm/0.35deg
+Ep 05 [FLOP  ] t= 8.00s | pin_z=479.37m | err_xy=302.0cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.58cm/0.37deg
+Ep 05 [FLOP  ] t= 9.00s | pin_z=462.76m | err_xy=247.3cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.57deg
+Ep 05 [FLOP  ] t=10.00s | pin_z=446.15m | err_xy=198.3cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.32deg
+Ep 05 [FLOP  ] t=11.00s | pin_z=429.53m | err_xy=153.6cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.01cm/0.47deg
+Ep 05 [FLOP  ] t=12.00s | pin_z=412.92m | err_xy=117.1cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.57cm/0.27deg
+Ep 05 [FLOP  ] t=13.00s | pin_z=396.31m | err_xy= 86.7cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.94cm/0.26deg
+Ep 05 [FLOP  ] t=14.00s | pin_z=379.69m | err_xy= 56.8cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.30cm/0.39deg
+Ep 05 [FLOP  ] t=15.00s | pin_z=363.07m | err_xy= 31.2cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.60cm/0.28deg
+Ep 05 [FLOP  ] t=16.00s | pin_z=346.46m | err_xy= 14.1cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.97cm/0.60deg
+Ep 05 [FLOP  ] t=17.00s | pin_z=329.85m | err_xy=  6.7cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.07cm/0.92deg
+Ep 05 [FLOP  ] t=18.00s | pin_z=313.23m | err_xy= 17.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.13cm/0.22deg
+Ep 05 [FLOP  ] t=19.00s | pin_z=296.61m | err_xy= 28.4cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.51cm/0.79deg
+Ep 05 [FLOP  ] t=20.00s | pin_z=280.00m | err_xy= 35.4cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.58cm/0.43deg
+Ep 05 [FLOP  ] t=21.00s | pin_z=263.38m | err_xy= 44.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.23cm/0.39deg
+Ep 05 [FLOP  ] t=22.00s | pin_z=246.77m | err_xy= 53.3cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.44cm/0.37deg
+Ep 05 [FLOP  ] t=23.00s | pin_z=230.15m | err_xy= 60.3cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.06cm/0.22deg
+Ep 05 [FLOP  ] t=24.00s | pin_z=213.53m | err_xy= 67.8cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.85cm/0.34deg
+Ep 05 [FLOP  ] t=25.00s | pin_z=196.92m | err_xy= 74.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.61cm/0.65deg
+Ep 05 [FLOP  ] t=26.00s | pin_z=180.30m | err_xy= 80.2cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.98cm/0.34deg
+Ep 05 [FLOP  ] t=27.00s | pin_z=163.69m | err_xy= 82.4cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.57cm/0.47deg
+Ep 05 [FLOP  ] t=28.00s | pin_z=147.07m | err_xy= 86.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.57cm/0.48deg
+Ep 05 [FLOP  ] t=29.00s | pin_z=130.46m | err_xy= 86.2cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.78cm/0.63deg
+Ep 05 [FLOP  ] t=30.00s | pin_z=113.84m | err_xy= 87.0cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.76cm/0.27deg
+Ep 05 [FLOP  ] t=31.00s | pin_z= 97.22m | err_xy= 91.8cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.19deg
+Ep 05 [FLOP  ] t=32.00s | pin_z= 80.60m | err_xy= 92.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.82cm/0.49deg
+  >>> [FAULT INJECTED @ 66.35m: FLAP_ACTUATOR_JAM (idx=0 @ +0.85rad)] Ep 05 @ t=32.86s
+Ep 05 [FLOP  ] t=33.00s | pin_z= 63.99m | err_xy=169.2cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=36.11cm/39.34deg
+  >>> [AERO/RCS PITCH-UP] Ep 05 @ t=33.01s | pin_z=63.97m | tilt=62.4deg
+  >>> [ABORT GATE @ 59.97m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 05 @ t=33.26s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 05 @ t=33.38s | pin_z=57.97m | tilt=45.4deg | err_xy=392.7cm | vz=-17.02m/s
+Ep 05 [BURN  ] t=34.00s | pin_z= 47.84m | err_xy=626.9cm | tilt=50.5deg | T=302.9N ( 72%) | ekf_err=6.41cm/8.01deg
+Ep 05 [BURN  ] t=35.00s | pin_z= 33.85m | err_xy=446.1cm | tilt=33.7deg | T=277.7N ( 66%) | ekf_err=5.02cm/0.79deg
+Ep 05 [BURN  ] t=36.00s | pin_z= 22.89m | err_xy=379.2cm | tilt=29.1deg | T=275.2N ( 66%) | ekf_err=3.12cm/0.55deg
+Ep 05 [BURN  ] t=37.00s | pin_z= 14.95m | err_xy=1130.8cm | tilt=28.5deg | T=276.9N ( 66%) | ekf_err=2.35cm/0.89deg
+Ep 05 [BURN  ] t=38.00s | pin_z= 10.28m | err_xy=2122.1cm | tilt=28.1deg | T=282.8N ( 67%) | ekf_err=2.23cm/0.16deg
+Ep 05 [BURN  ] t=39.00s | pin_z=  9.06m | err_xy=3260.6cm | tilt=16.5deg | T=203.1N ( 48%) | ekf_err=1.13cm/1.02deg
+Ep 05 [BURN  ] t=40.00s | pin_z=  9.33m | err_xy=4142.6cm | tilt=21.5deg | T=234.7N ( 56%) | ekf_err=5.02cm/0.41deg
+Ep 05 [BURN  ] t=41.00s | pin_z=  8.27m | err_xy=4585.2cm | tilt=28.2deg | T=168.0N ( 40%) | ekf_err=4.16cm/0.51deg
+Ep 05 [BURN  ] t=42.00s | pin_z=  4.12m | err_xy=4748.5cm | tilt=11.5deg | T=370.0N ( 88%) | ekf_err=2.29cm/1.55deg
+Ep 05 [BURN  ] t=43.00s | pin_z=  2.10m | err_xy=4842.8cm | tilt= 5.6deg | T=230.3N ( 55%) | ekf_err=1.52cm/0.74deg
+Ep 05 [BURN  ] t=44.00s | pin_z=  1.47m | err_xy=4978.8cm | tilt= 9.4deg | T=235.4N ( 56%) | ekf_err=1.92cm/0.33deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 05 @ t=44.65s | pad=(50.17m, 0.42m) | pad_err=45.1cm | vz=-0.26m/s | tilt=6.99deg
+  [GNC Verification] EKF Pos RMS/Max: 4.07/57.73cm | Att Max: 39.46deg | LCVx Max Slack Gap: 20.4880N | Prop Rem: 1.49kg
+Cumulative: 5/5 (100.0%)
+
+================ EPISODE 06 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(992cm, 285cm, 601.44m) | vel=(-57cm/s, -37cm/s, -2.68m/s)
+Ep 06 [FLOP  ] t= 1.00s | pin_z=594.48m | err_xy=998.1cm | tilt=84.0deg | T=  0.0N (  0%) | ekf_err=7.98cm/0.57deg
+Ep 06 [FLOP  ] t= 2.00s | pin_z=581.52m | err_xy=894.9cm | tilt=88.1deg | T=  0.0N (  0%) | ekf_err=4.15cm/0.46deg
+Ep 06 [FLOP  ] t= 3.00s | pin_z=566.09m | err_xy=772.9cm | tilt=91.9deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.37deg
+Ep 06 [FLOP  ] t= 4.00s | pin_z=549.87m | err_xy=671.6cm | tilt=91.0deg | T=  0.0N (  0%) | ekf_err=1.73cm/0.61deg
+Ep 06 [FLOP  ] t= 5.00s | pin_z=533.39m | err_xy=585.4cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.29cm/0.71deg
+Ep 06 [FLOP  ] t= 6.00s | pin_z=516.81m | err_xy=503.1cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.43cm/0.52deg
+Ep 06 [FLOP  ] t= 7.00s | pin_z=500.21m | err_xy=429.5cm | tilt=90.8deg | T=  0.0N (  0%) | ekf_err=1.16cm/0.41deg
+Ep 06 [FLOP  ] t= 8.00s | pin_z=483.61m | err_xy=364.9cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.84cm/0.65deg
+Ep 06 [FLOP  ] t= 9.00s | pin_z=467.00m | err_xy=302.1cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.66cm/0.28deg
+Ep 06 [FLOP  ] t=10.00s | pin_z=450.38m | err_xy=245.9cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.89cm/0.19deg
+Ep 06 [FLOP  ] t=11.00s | pin_z=433.77m | err_xy=201.2cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.18cm/0.37deg
+Ep 06 [FLOP  ] t=12.00s | pin_z=417.16m | err_xy=157.9cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.93cm/0.44deg
+Ep 06 [FLOP  ] t=13.00s | pin_z=400.54m | err_xy=118.8cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.51cm/0.30deg
+Ep 06 [FLOP  ] t=14.00s | pin_z=383.93m | err_xy= 84.6cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.31cm/0.18deg
+Ep 06 [FLOP  ] t=15.00s | pin_z=367.32m | err_xy= 58.1cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.48cm/0.63deg
+Ep 06 [FLOP  ] t=16.00s | pin_z=350.70m | err_xy= 38.1cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.18cm/0.31deg
+Ep 06 [FLOP  ] t=17.00s | pin_z=334.08m | err_xy= 25.2cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.46deg
+Ep 06 [FLOP  ] t=18.00s | pin_z=317.47m | err_xy= 25.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.67cm/0.55deg
+Ep 06 [FLOP  ] t=19.00s | pin_z=300.86m | err_xy= 29.8cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.68cm/0.33deg
+Ep 06 [FLOP  ] t=20.00s | pin_z=284.24m | err_xy= 40.5cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.45cm/0.55deg
+Ep 06 [FLOP  ] t=21.00s | pin_z=267.62m | err_xy= 51.6cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.25cm/0.77deg
+Ep 06 [FLOP  ] t=22.00s | pin_z=251.01m | err_xy= 61.8cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.55cm/0.31deg
+Ep 06 [FLOP  ] t=23.00s | pin_z=234.39m | err_xy= 71.4cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.53cm/0.78deg
+Ep 06 [FLOP  ] t=24.00s | pin_z=217.78m | err_xy= 75.7cm | tilt=89.5deg | T=  0.0N (  0%) | ekf_err=1.25cm/0.23deg
+Ep 06 [FLOP  ] t=25.00s | pin_z=201.16m | err_xy= 83.8cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.77cm/0.17deg
+Ep 06 [FLOP  ] t=26.00s | pin_z=184.54m | err_xy= 90.4cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.21cm/0.52deg
+Ep 06 [FLOP  ] t=27.00s | pin_z=167.92m | err_xy= 92.2cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.50cm/0.32deg
+Ep 06 [FLOP  ] t=28.00s | pin_z=151.31m | err_xy= 96.7cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.38cm/0.18deg
+Ep 06 [FLOP  ] t=29.00s | pin_z=134.69m | err_xy=101.0cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.35cm/0.44deg
+Ep 06 [FLOP  ] t=30.00s | pin_z=118.07m | err_xy=104.2cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.25cm/0.53deg
+Ep 06 [FLOP  ] t=31.00s | pin_z=101.46m | err_xy=105.5cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.43cm/0.52deg
+Ep 06 [FLOP  ] t=32.00s | pin_z= 84.84m | err_xy=108.3cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.31cm/0.88deg
+Ep 06 [FLOP  ] t=33.00s | pin_z= 68.22m | err_xy=112.6cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.56cm/0.37deg
+  >>> [FAULT INJECTED @ 67.76m: TVC_GIMBAL_LAG (55% slew)] Ep 06 @ t=33.03s
+  >>> [AERO/RCS PITCH-UP] Ep 06 @ t=33.26s | pin_z=63.98m | tilt=90.0deg
+  >>> [ABORT GATE @ 59.97m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 06 @ t=33.50s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 06 @ t=33.63s | pin_z=57.96m | tilt=64.9deg | err_xy=122.0cm | vz=-16.77m/s
+Ep 06 [BURN  ] t=34.00s | pin_z= 51.96m | err_xy=143.2cm | tilt=39.5deg | T=299.5N ( 71%) | ekf_err=2.78cm/0.25deg
+Ep 06 [BURN  ] t=35.00s | pin_z= 37.60m | err_xy= 78.5cm | tilt=30.3deg | T=278.2N ( 66%) | ekf_err=2.79cm/0.58deg
+Ep 06 [BURN  ] t=36.00s | pin_z= 25.94m | err_xy=577.3cm | tilt=28.7deg | T=270.4N ( 64%) | ekf_err=2.59cm/0.54deg
+Ep 06 [BURN  ] t=37.00s | pin_z= 17.26m | err_xy=1286.9cm | tilt=28.4deg | T=274.5N ( 65%) | ekf_err=2.34cm/0.39deg
+Ep 06 [BURN  ] t=38.00s | pin_z= 11.59m | err_xy=2174.3cm | tilt=28.2deg | T=313.6N ( 75%) | ekf_err=1.10cm/0.27deg
+Ep 06 [BURN  ] t=39.00s | pin_z=  9.36m | err_xy=3249.8cm | tilt=26.6deg | T=231.8N ( 55%) | ekf_err=1.04cm/0.28deg
+Ep 06 [BURN  ] t=40.00s | pin_z=  9.72m | err_xy=4237.3cm | tilt=21.6deg | T=168.4N ( 40%) | ekf_err=4.08cm/1.25deg
+
+================ EPISODE 01 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1050cm, -320cm, 900.00m) | vel=(-80cm/s, 25cm/s, -2.50m/s)
+Ep 01 [FLOP  ] t= 1.00s | pin_z=893.18m | err_xy=1045.0cm | tilt=85.8deg | T=  0.0N (  0%) | ekf_err=8.56cm/0.72deg
+Ep 01 [FLOP  ] t= 2.00s | pin_z=880.33m | err_xy=931.4cm | tilt=88.7deg | T=  0.0N (  0%) | ekf_err=4.78cm/0.63deg
+Ep 01 [FLOP  ] t= 3.00s | pin_z=864.94m | err_xy=806.2cm | tilt=91.7deg | T=  0.0N (  0%) | ekf_err=1.14cm/0.68deg
+Ep 01 [FLOP  ] t= 4.00s | pin_z=848.75m | err_xy=701.9cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.32cm/0.33deg
+Ep 01 [FLOP  ] t= 5.00s | pin_z=832.26m | err_xy=607.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.50deg
+Ep 01 [FLOP  ] t= 6.00s | pin_z=815.69m | err_xy=519.0cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.89cm/0.37deg
+Ep 01 [FLOP  ] t= 7.00s | pin_z=799.09m | err_xy=443.6cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.69cm/0.31deg
+Ep 01 [FLOP  ] t= 8.00s | pin_z=782.49m | err_xy=377.8cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.22cm/0.77deg
+Ep 01 [FLOP  ] t= 9.00s | pin_z=765.87m | err_xy=310.7cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.38cm/0.70deg
+Ep 01 [FLOP  ] t=10.00s | pin_z=749.26m | err_xy=254.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.43deg
+Ep 01 [FLOP  ] t=11.00s | pin_z=732.65m | err_xy=205.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.87cm/0.24deg
+Ep 01 [FLOP  ] t=12.00s | pin_z=716.04m | err_xy=160.3cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.69cm/0.16deg
+Ep 01 [FLOP  ] t=13.00s | pin_z=699.42m | err_xy=122.3cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.16deg
+Ep 01 [FLOP  ] t=14.00s | pin_z=682.81m | err_xy= 88.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.35deg
+Ep 01 [FLOP  ] t=15.00s | pin_z=666.19m | err_xy= 55.0cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.59cm/0.54deg
+Ep 01 [FLOP  ] t=16.00s | pin_z=649.58m | err_xy= 29.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.47cm/0.41deg
+Ep 01 [FLOP  ] t=17.00s | pin_z=632.96m | err_xy= 10.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.92cm/0.32deg
+Ep 01 [FLOP  ] t=18.00s | pin_z=616.35m | err_xy= 11.6cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.66cm/0.45deg
+Ep 01 [FLOP  ] t=19.00s | pin_z=599.73m | err_xy= 22.7cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.55deg
+Ep 01 [FLOP  ] t=20.00s | pin_z=583.12m | err_xy= 32.6cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.02cm/0.29deg
+Ep 01 [FLOP  ] t=21.00s | pin_z=566.50m | err_xy= 44.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.92cm/0.35deg
+Ep 01 [FLOP  ] t=22.00s | pin_z=549.88m | err_xy= 54.3cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.94cm/0.18deg
+Ep 01 [FLOP  ] t=23.00s | pin_z=533.27m | err_xy= 59.7cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.25cm/0.57deg
+Ep 01 [FLOP  ] t=24.00s | pin_z=516.65m | err_xy= 66.0cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.59cm/0.59deg
+Ep 01 [FLOP  ] t=25.00s | pin_z=500.04m | err_xy= 72.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.01cm/0.38deg
+Ep 01 [FLOP  ] t=26.00s | pin_z=483.42m | err_xy= 79.4cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.97cm/0.27deg
+Ep 01 [FLOP  ] t=27.00s | pin_z=466.81m | err_xy= 85.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.21cm/0.22deg
+Ep 01 [FLOP  ] t=28.00s | pin_z=450.19m | err_xy= 89.6cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.77cm/0.29deg
+Ep 01 [FLOP  ] t=29.00s | pin_z=433.57m | err_xy= 95.0cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.36deg
+Ep 01 [FLOP  ] t=30.00s | pin_z=416.96m | err_xy= 97.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.26deg
+Ep 01 [FLOP  ] t=31.00s | pin_z=400.34m | err_xy= 96.5cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.78cm/0.62deg
+Ep 01 [FLOP  ] t=32.00s | pin_z=383.73m | err_xy= 96.7cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.36cm/0.21deg
+Ep 01 [FLOP  ] t=33.00s | pin_z=367.11m | err_xy=101.0cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.42deg
+Ep 01 [FLOP  ] t=34.00s | pin_z=350.49m | err_xy=103.7cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.38cm/0.56deg
+Ep 01 [FLOP  ] t=35.00s | pin_z=333.88m | err_xy=102.8cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.05cm/0.41deg
+Ep 01 [FLOP  ] t=36.00s | pin_z=317.26m | err_xy=104.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.59cm/0.18deg
+Ep 01 [FLOP  ] t=37.00s | pin_z=300.65m | err_xy=105.5cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.99cm/0.44deg
+Ep 01 [FLOP  ] t=38.00s | pin_z=284.03m | err_xy=107.9cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.39cm/0.25deg
+Ep 01 [FLOP  ] t=39.00s | pin_z=267.42m | err_xy=109.2cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.78cm/0.43deg
+Ep 01 [FLOP  ] t=40.00s | pin_z=250.80m | err_xy=111.4cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.99cm/0.57deg
+Ep 01 [FLOP  ] t=41.00s | pin_z=234.18m | err_xy=113.3cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.79cm/0.44deg
+Ep 01 [FLOP  ] t=42.00s | pin_z=217.57m | err_xy=112.7cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.36cm/0.45deg
+Ep 01 [FLOP  ] t=43.00s | pin_z=200.95m | err_xy=114.2cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.71cm/0.35deg
+Ep 01 [FLOP  ] t=44.00s | pin_z=184.33m | err_xy=115.4cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=2.93cm/0.34deg
+Ep 01 [FLOP  ] t=45.00s | pin_z=167.72m | err_xy=115.1cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=1.52cm/0.39deg
+Ep 01 [FLOP  ] t=46.00s | pin_z=151.10m | err_xy=118.3cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.79cm/0.49deg
+Ep 01 [FLOP  ] t=47.00s | pin_z=134.48m | err_xy=120.4cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.58cm/0.22deg
+Ep 01 [FLOP  ] t=48.00s | pin_z=117.87m | err_xy=120.8cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.34cm/0.42deg
+Ep 01 [FLOP  ] t=49.00s | pin_z=101.25m | err_xy=119.8cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.34cm/0.45deg
+Ep 01 [FLOP  ] t=50.00s | pin_z= 84.64m | err_xy=120.9cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.18cm/0.49deg
+  >>> [FAULT INJECTED @ 73.90m: GPS_GLITCH] Ep 01 @ t=50.65s | ekf_std=2.32m
+Ep 01 [FLOP  ] t=51.00s | pin_z= 68.02m | err_xy=121.3cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=2.21cm/0.43deg
+  >>> [AERO/RCS PITCH-UP] Ep 01 @ t=51.25s | pin_z=63.98m | tilt=90.0deg
+  >>> [ABORT GATE @ 59.97m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 01 @ t=51.49s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 01 @ t=51.62s | pin_z=57.99m | tilt=64.3deg | err_xy=129.0cm | vz=-16.72m/s
+Ep 01 [BURN  ] t=52.00s | pin_z= 51.76m | err_xy=146.3cm | tilt=39.6deg | T=303.1N ( 72%) | ekf_err=2.40cm/0.75deg
+Ep 01 [BURN  ] t=53.00s | pin_z= 37.33m | err_xy= 95.0cm | tilt=30.2deg | T=271.8N ( 65%) | ekf_err=1.48cm/0.36deg
+Ep 01 [BURN  ] t=54.00s | pin_z= 25.58m | err_xy=624.1cm | tilt=28.7deg | T=277.1N ( 66%) | ekf_err=2.64cm/0.69deg
+Ep 01 [BURN  ] t=55.00s | pin_z= 16.81m | err_xy=1372.3cm | tilt=28.3deg | T=281.9N ( 67%) | ekf_err=1.25cm/0.20deg
+Ep 01 [BURN  ] t=56.00s | pin_z= 11.15m | err_xy=2308.6cm | tilt=28.3deg | T=321.0N ( 76%) | ekf_err=1.83cm/0.28deg
+Ep 01 [BURN  ] t=57.00s | pin_z=  9.18m | err_xy=3435.6cm | tilt=11.2deg | T=340.4N ( 81%) | ekf_err=2.14cm/0.47deg
+Ep 01 [BURN  ] t=58.00s | pin_z=  9.59m | err_xy=4329.5cm | tilt=25.6deg | T=168.0N ( 40%) | ekf_err=4.78cm/0.95deg
+Ep 01 [BURN  ] t=59.00s | pin_z=  7.40m | err_xy=4762.9cm | tilt=25.9deg | T=168.0N ( 40%) | ekf_err=4.25cm/0.47deg
+Ep 01 [BURN  ] t=60.00s | pin_z=  2.61m | err_xy=4875.3cm | tilt= 8.1deg | T=420.0N (100%) | ekf_err=2.55cm/0.46deg
+Ep 01 [BURN  ] t=61.00s | pin_z=  1.69m | err_xy=4837.8cm | tilt= 9.3deg | T=214.4N ( 51%) | ekf_err=1.85cm/0.67deg
+Ep 01 [BURN  ] t=62.00s | pin_z=  1.37m | err_xy=4928.9cm | tilt= 2.4deg | T=237.0N ( 56%) | ekf_err=1.18cm/0.18deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 01 @ t=62.49s | pad=(49.94m, -0.13m) | pad_err=14.2cm | vz=-0.23m/s | tilt=3.10deg
+  [GNC Verification] EKF Pos RMS/Max: 5.74/187.77cm | Att Max: 1.88deg | LCVx Max Slack Gap: 13.1310N | Prop Rem: 1.55kg
+Cumulative: 1/1 (100.0%)
+
+================ EPISODE 02 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(956cm, 309cm, 902.22m) | vel=(-67cm/s, -39cm/s, -2.00m/s)
+Ep 02 [FLOP  ] t= 1.00s | pin_z=895.82m | err_xy=961.4cm | tilt=85.2deg | T=  0.0N (  0%) | ekf_err=8.03cm/0.47deg
+Ep 02 [FLOP  ] t= 2.00s | pin_z=883.19m | err_xy=858.6cm | tilt=88.6deg | T=  0.0N (  0%) | ekf_err=3.56cm/0.66deg
+Ep 02 [FLOP  ] t= 3.00s | pin_z=867.89m | err_xy=744.5cm | tilt=91.0deg | T=  0.0N (  0%) | ekf_err=2.35cm/0.42deg
+Ep 02 [FLOP  ] t= 4.00s | pin_z=851.71m | err_xy=644.1cm | tilt=91.1deg | T=  0.0N (  0%) | ekf_err=2.01cm/0.31deg
+Ep 02 [FLOP  ] t= 5.00s | pin_z=835.24m | err_xy=558.0cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.02cm/0.30deg
+Ep 02 [FLOP  ] t= 6.00s | pin_z=818.66m | err_xy=477.3cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.29cm/0.69deg
+Ep 02 [FLOP  ] t= 7.00s | pin_z=802.07m | err_xy=405.8cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.80cm/0.21deg
+Ep 02 [FLOP  ] t= 8.00s | pin_z=785.46m | err_xy=339.7cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.51cm/0.38deg
+Ep 02 [FLOP  ] t= 9.00s | pin_z=768.85m | err_xy=279.4cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.63cm/0.48deg
+Ep 02 [FLOP  ] t=10.00s | pin_z=752.24m | err_xy=227.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.49cm/0.67deg
+Ep 02 [FLOP  ] t=11.00s | pin_z=735.62m | err_xy=180.4cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.59cm/0.38deg
+Ep 02 [FLOP  ] t=12.00s | pin_z=719.01m | err_xy=136.4cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.08cm/0.64deg
+Ep 02 [FLOP  ] t=13.00s | pin_z=702.39m | err_xy= 99.2cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.35cm/0.44deg
+Ep 02 [FLOP  ] t=14.00s | pin_z=685.78m | err_xy= 70.2cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.19cm/0.24deg
+Ep 02 [FLOP  ] t=15.00s | pin_z=669.16m | err_xy= 41.8cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.01cm/0.36deg
+Ep 02 [FLOP  ] t=16.00s | pin_z=652.55m | err_xy= 18.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.95cm/0.33deg
+Ep 02 [FLOP  ] t=17.00s | pin_z=635.93m | err_xy= 12.0cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.18cm/0.76deg
+Ep 02 [FLOP  ] t=18.00s | pin_z=619.32m | err_xy= 23.4cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.57cm/0.56deg
+Ep 02 [FLOP  ] t=19.00s | pin_z=602.70m | err_xy= 32.2cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.58cm/0.47deg
+Ep 02 [FLOP  ] t=20.00s | pin_z=586.09m | err_xy= 41.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.71cm/0.22deg
+Ep 02 [FLOP  ] t=21.00s | pin_z=569.47m | err_xy= 49.4cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.88cm/0.46deg
+Ep 02 [FLOP  ] t=22.00s | pin_z=552.85m | err_xy= 58.4cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.42deg
+Ep 02 [FLOP  ] t=23.00s | pin_z=536.24m | err_xy= 66.4cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.93cm/0.11deg
+Ep 02 [FLOP  ] t=24.00s | pin_z=519.62m | err_xy= 72.9cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.87cm/0.62deg
+Ep 02 [FLOP  ] t=25.00s | pin_z=503.01m | err_xy= 75.4cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.08cm/0.21deg
+Ep 02 [FLOP  ] t=26.00s | pin_z=486.39m | err_xy= 81.6cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.74cm/0.40deg
+Ep 02 [FLOP  ] t=27.00s | pin_z=469.77m | err_xy= 88.9cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.92cm/0.34deg
+Ep 02 [FLOP  ] t=28.00s | pin_z=453.16m | err_xy= 93.0cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.24deg
+Ep 02 [FLOP  ] t=29.00s | pin_z=436.54m | err_xy= 95.0cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.24cm/0.34deg
+Ep 02 [FLOP  ] t=30.00s | pin_z=419.93m | err_xy= 98.4cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.97cm/0.87deg
+Ep 02 [FLOP  ] t=31.00s | pin_z=403.31m | err_xy=102.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.50cm/0.31deg
+Ep 02 [FLOP  ] t=32.00s | pin_z=386.69m | err_xy=105.1cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.89cm/0.42deg
+Ep 02 [FLOP  ] t=33.00s | pin_z=370.08m | err_xy=104.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.85cm/0.59deg
+Ep 02 [FLOP  ] t=34.00s | pin_z=353.46m | err_xy=104.9cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.99cm/0.49deg
+Ep 02 [FLOP  ] t=35.00s | pin_z=336.85m | err_xy=106.7cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.32deg
+Ep 02 [FLOP  ] t=36.00s | pin_z=320.23m | err_xy=110.3cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.67cm/0.56deg
+Ep 02 [FLOP  ] t=37.00s | pin_z=303.62m | err_xy=111.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.98cm/0.23deg
+Ep 02 [FLOP  ] t=38.00s | pin_z=287.00m | err_xy=112.9cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.53cm/0.34deg
+Ep 02 [FLOP  ] t=39.00s | pin_z=270.38m | err_xy=114.5cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.60cm/0.51deg
+Ep 02 [FLOP  ] t=40.00s | pin_z=253.77m | err_xy=116.2cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=2.13cm/0.36deg
+Ep 02 [FLOP  ] t=41.00s | pin_z=237.15m | err_xy=116.9cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.26deg
+Ep 02 [FLOP  ] t=42.00s | pin_z=220.53m | err_xy=118.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.49cm/0.19deg
+Ep 02 [FLOP  ] t=43.00s | pin_z=203.92m | err_xy=119.8cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.74cm/0.17deg
+Ep 02 [FLOP  ] t=44.00s | pin_z=187.30m | err_xy=121.3cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.37cm/0.37deg
+Ep 02 [FLOP  ] t=45.00s | pin_z=170.69m | err_xy=122.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.39cm/0.27deg
+Ep 02 [FLOP  ] t=46.00s | pin_z=154.07m | err_xy=122.2cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.60cm/0.47deg
+Ep 02 [FLOP  ] t=47.00s | pin_z=137.46m | err_xy=121.1cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.68cm/0.24deg
+Ep 02 [FLOP  ] t=48.00s | pin_z=120.84m | err_xy=121.8cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.45cm/0.33deg
+Ep 02 [FLOP  ] t=49.00s | pin_z=104.22m | err_xy=122.8cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.64cm/0.19deg
+Ep 02 [FLOP  ] t=50.00s | pin_z= 87.61m | err_xy=122.8cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.56cm/0.57deg
+  >>> [FAULT INJECTED @ 71.69m: FLAP_DRIFT] Ep 02 @ t=50.96s | vxy=(-5.15, +4.80)m/s
+Ep 02 [FLOP  ] t=51.00s | pin_z= 70.99m | err_xy=147.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=30.72cm/0.60deg
+  >>> [AERO/RCS PITCH-UP] Ep 02 @ t=51.43s | pin_z=64.00m | tilt=73.2deg
+  >>> [ABORT GATE @ 59.99m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 02 @ t=51.67s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 02 @ t=51.86s | pin_z=57.03m | tilt=64.9deg | err_xy=672.2cm | vz=-16.55m/s
+Ep 02 [BURN  ] t=52.00s | pin_z= 54.62m | err_xy=743.7cm | tilt=66.1deg | T=231.7N ( 55%) | ekf_err=1.96cm/15.76deg
+Ep 02 [BURN  ] t=53.00s | pin_z= 39.17m | err_xy=867.5cm | tilt=37.9deg | T=345.6N ( 82%) | ekf_err=7.62cm/2.39deg
+Ep 02 [BURN  ] t=54.00s | pin_z= 27.11m | err_xy=433.1cm | tilt=29.6deg | T=277.7N ( 66%) | ekf_err=2.49cm/1.01deg
+Ep 02 [BURN  ] t=55.00s | pin_z= 18.01m | err_xy=448.2cm | tilt=28.4deg | T=273.3N ( 65%) | ekf_err=2.80cm/0.42deg
+Ep 02 [BURN  ] t=56.00s | pin_z= 11.88m | err_xy=1315.0cm | tilt=28.2deg | T=304.7N ( 73%) | ekf_err=1.94cm/0.85deg
+Ep 02 [BURN  ] t=57.00s | pin_z=  9.31m | err_xy=2409.3cm | tilt=23.7deg | T=255.2N ( 61%) | ekf_err=1.91cm/0.57deg
+Ep 02 [BURN  ] t=58.00s | pin_z=  8.98m | err_xy=3510.7cm | tilt=12.1deg | T=280.1N ( 67%) | ekf_err=1.22cm/0.68deg
+Ep 02 [BURN  ] t=59.00s | pin_z=  9.43m | err_xy=4331.8cm | tilt=24.8deg | T=168.0N ( 40%) | ekf_err=5.01cm/1.08deg
+Ep 02 [BURN  ] t=60.00s | pin_z=  7.37m | err_xy=4724.8cm | tilt=27.4deg | T=168.0N ( 40%) | ekf_err=3.77cm/1.05deg
+Ep 02 [BURN  ] t=61.00s | pin_z=  2.88m | err_xy=4816.8cm | tilt= 3.7deg | T=316.0N ( 75%) | ekf_err=0.83cm/1.53deg
+Ep 02 [BURN  ] t=62.00s | pin_z=  1.61m | err_xy=4899.4cm | tilt= 8.0deg | T=222.8N ( 53%) | ekf_err=1.32cm/1.05deg
+Ep 02 [BURN  ] t=63.00s | pin_z=  1.24m | err_xy=4988.9cm | tilt= 4.1deg | T=175.3N ( 42%) | ekf_err=1.27cm/0.78deg
+Ep 02 [BURN  ] t=64.00s | pin_z=  1.21m | err_xy=5019.8cm | tilt= 2.5deg | T=168.8N ( 40%) | ekf_err=1.27cm/0.74deg
+Ep 02 [BURN  ] t=65.00s | pin_z=  1.21m | err_xy=5031.6cm | tilt= 0.8deg | T=182.5N ( 43%) | ekf_err=0.57cm/1.30deg
+Ep 02 [BURN  ] t=66.00s | pin_z=  1.20m | err_xy=5041.7cm | tilt= 0.9deg | T=182.2N ( 43%) | ekf_err=0.49cm/0.71deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 02 @ t=66.26s | pad=(50.43m, -0.47m) | pad_err=64.0cm | vz=-0.00m/s | tilt=1.83deg
+  [GNC Verification] EKF Pos RMS/Max: 3.75/65.84cm | Att Max: 45.93deg | LCVx Max Slack Gap: 21.5213N | Prop Rem: 1.25kg
+Cumulative: 2/2 (100.0%)
+
+================ EPISODE 03 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(926cm, -277cm, 898.02m) | vel=(-87cm/s, 21cm/s, -2.60m/s)
+Ep 03 [FLOP  ] t= 1.00s | pin_z=891.11m | err_xy=909.2cm | tilt=87.2deg | T=  0.0N (  0%) | ekf_err=7.81cm/0.52deg
+Ep 03 [FLOP  ] t= 2.00s | pin_z=878.24m | err_xy=798.2cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=4.15cm/0.47deg
+Ep 03 [FLOP  ] t= 3.00s | pin_z=862.87m | err_xy=682.7cm | tilt=91.2deg | T=  0.0N (  0%) | ekf_err=0.66cm/0.40deg
+Ep 03 [FLOP  ] t= 4.00s | pin_z=846.66m | err_xy=584.9cm | tilt=91.0deg | T=  0.0N (  0%) | ekf_err=2.18cm/0.45deg
+Ep 03 [FLOP  ] t= 5.00s | pin_z=830.19m | err_xy=503.6cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.19cm/0.60deg
+Ep 03 [FLOP  ] t= 6.00s | pin_z=813.61m | err_xy=425.3cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.17cm/1.22deg
+Ep 03 [FLOP  ] t= 7.00s | pin_z=797.01m | err_xy=352.3cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.51cm/0.57deg
+Ep 03 [FLOP  ] t= 8.00s | pin_z=780.40m | err_xy=287.4cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.47deg
+Ep 03 [FLOP  ] t= 9.00s | pin_z=763.79m | err_xy=234.0cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.62cm/0.38deg
+Ep 03 [FLOP  ] t=10.00s | pin_z=747.18m | err_xy=186.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.25cm/0.45deg
+Ep 03 [FLOP  ] t=11.00s | pin_z=730.57m | err_xy=141.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.52cm/0.42deg
+Ep 03 [FLOP  ] t=12.00s | pin_z=713.95m | err_xy=103.9cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.93cm/0.43deg
+Ep 03 [FLOP  ] t=13.00s | pin_z=697.34m | err_xy= 71.7cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.88cm/0.36deg
+Ep 03 [FLOP  ] t=14.00s | pin_z=680.72m | err_xy= 51.3cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=2.21cm/0.43deg
+Ep 03 [FLOP  ] t=15.00s | pin_z=664.11m | err_xy= 41.6cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.42cm/0.77deg
+Ep 03 [FLOP  ] t=16.00s | pin_z=647.49m | err_xy= 37.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.41deg
+Ep 03 [FLOP  ] t=17.00s | pin_z=630.88m | err_xy= 39.9cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.65cm/0.73deg
+Ep 03 [FLOP  ] t=18.00s | pin_z=614.26m | err_xy= 46.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.26cm/0.29deg
+Ep 03 [FLOP  ] t=19.00s | pin_z=597.65m | err_xy= 52.9cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=1.20cm/0.51deg
+Ep 03 [FLOP  ] t=20.00s | pin_z=581.03m | err_xy= 63.6cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.66cm/0.34deg
+Ep 03 [FLOP  ] t=21.00s | pin_z=564.41m | err_xy= 69.5cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.78cm/0.33deg
+Ep 03 [FLOP  ] t=22.00s | pin_z=547.80m | err_xy= 74.8cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.72cm/0.46deg
+Ep 03 [FLOP  ] t=23.00s | pin_z=531.18m | err_xy= 83.6cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.99cm/0.60deg
+Ep 03 [FLOP  ] t=24.00s | pin_z=514.56m | err_xy= 88.4cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.71cm/0.33deg
+Ep 03 [FLOP  ] t=25.00s | pin_z=497.95m | err_xy= 91.1cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.17cm/0.50deg
+Ep 03 [FLOP  ] t=26.00s | pin_z=481.33m | err_xy= 95.2cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=2.02cm/0.32deg
+Ep 03 [FLOP  ] t=27.00s | pin_z=464.72m | err_xy= 99.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.92cm/0.67deg
+Ep 03 [FLOP  ] t=28.00s | pin_z=448.10m | err_xy=103.2cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.18cm/0.74deg
+Ep 03 [FLOP  ] t=29.00s | pin_z=431.48m | err_xy=105.1cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.46cm/0.43deg
+Ep 03 [FLOP  ] t=30.00s | pin_z=414.87m | err_xy=106.7cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.64cm/0.74deg
+Ep 03 [FLOP  ] t=31.00s | pin_z=398.25m | err_xy=108.4cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.37cm/0.73deg
+Ep 03 [FLOP  ] t=32.00s | pin_z=381.64m | err_xy=111.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.64cm/0.60deg
+Ep 03 [FLOP  ] t=33.00s | pin_z=365.02m | err_xy=115.4cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=2.08cm/0.20deg
+Ep 03 [FLOP  ] t=34.00s | pin_z=348.40m | err_xy=116.9cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.19cm/0.40deg
+Ep 03 [FLOP  ] t=35.00s | pin_z=331.79m | err_xy=116.4cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.50cm/0.39deg
+Ep 03 [FLOP  ] t=36.00s | pin_z=315.17m | err_xy=118.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=2.04cm/0.51deg
+Ep 03 [FLOP  ] t=37.00s | pin_z=298.55m | err_xy=120.7cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.08cm/0.76deg
+Ep 03 [FLOP  ] t=38.00s | pin_z=281.94m | err_xy=120.6cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.89cm/0.54deg
+Ep 03 [FLOP  ] t=39.00s | pin_z=265.32m | err_xy=120.2cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.88cm/0.72deg
+Ep 03 [FLOP  ] t=40.00s | pin_z=248.71m | err_xy=121.2cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.67cm/0.43deg
+Ep 03 [FLOP  ] t=41.00s | pin_z=232.09m | err_xy=124.0cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.82cm/0.59deg
+Ep 03 [FLOP  ] t=42.00s | pin_z=215.47m | err_xy=122.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.33cm/0.46deg
+Ep 03 [FLOP  ] t=43.00s | pin_z=198.86m | err_xy=118.4cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=1.63cm/0.45deg
+Ep 03 [FLOP  ] t=44.00s | pin_z=182.24m | err_xy=119.2cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.58cm/0.54deg
+Ep 03 [FLOP  ] t=45.00s | pin_z=165.63m | err_xy=121.4cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.88cm/0.69deg
+Ep 03 [FLOP  ] t=46.00s | pin_z=149.01m | err_xy=124.9cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.02cm/0.47deg
+Ep 03 [FLOP  ] t=47.00s | pin_z=132.40m | err_xy=123.5cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.59deg
+Ep 03 [FLOP  ] t=48.00s | pin_z=115.78m | err_xy=123.5cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.65cm/0.56deg
+Ep 03 [FLOP  ] t=49.00s | pin_z= 99.16m | err_xy=126.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.19cm/0.46deg
+Ep 03 [FLOP  ] t=50.00s | pin_z= 82.55m | err_xy=126.2cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.93cm/0.40deg
+  >>> [FAULT INJECTED @ 71.25m: CHAMBER_PRESSURE_DROP (82%)] Ep 03 @ t=50.68s
+Ep 03 [FLOP  ] t=51.00s | pin_z= 65.93m | err_xy=124.8cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.00cm/0.38deg
+  >>> [AERO/RCS PITCH-UP] Ep 03 @ t=51.12s | pin_z=63.97m | tilt=89.9deg
+  >>> [ABORT GATE @ 59.97m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 03 @ t=51.37s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 03 @ t=51.49s | pin_z=57.99m | tilt=64.8deg | err_xy=132.9cm | vz=-16.76m/s
+Ep 03 [BURN  ] t=52.00s | pin_z= 49.75m | err_xy=147.2cm | tilt=37.1deg | T=293.4N ( 70%) | ekf_err=3.16cm/0.95deg
+Ep 03 [BURN  ] t=53.00s | pin_z= 35.62m | err_xy=133.8cm | tilt=30.0deg | T=276.6N ( 66%) | ekf_err=2.85cm/0.11deg
+Ep 03 [BURN  ] t=54.00s | pin_z= 24.24m | err_xy=692.3cm | tilt=28.6deg | T=273.1N ( 65%) | ekf_err=2.61cm/0.80deg
+Ep 03 [BURN  ] t=55.00s | pin_z= 15.87m | err_xy=1463.8cm | tilt=28.3deg | T=278.1N ( 66%) | ekf_err=1.97cm/0.46deg
+Ep 03 [BURN  ] t=56.00s | pin_z= 10.68m | err_xy=2425.6cm | tilt=28.3deg | T=306.8N ( 73%) | ekf_err=2.79cm/0.61deg
+Ep 03 [BURN  ] t=57.00s | pin_z=  9.19m | err_xy=3560.8cm | tilt= 2.9deg | T=307.8N ( 73%) | ekf_err=1.67cm/1.43deg
+Ep 03 [BURN  ] t=58.00s | pin_z=  9.46m | err_xy=4386.0cm | tilt=26.9deg | T=168.0N ( 40%) | ekf_err=4.52cm/0.98deg
+Ep 03 [BURN  ] t=59.00s | pin_z=  6.86m | err_xy=4765.3cm | tilt=25.0deg | T=168.0N ( 40%) | ekf_err=2.39cm/0.33deg
+Ep 03 [BURN  ] t=60.00s | pin_z=  2.20m | err_xy=4838.3cm | tilt= 1.4deg | T=344.4N ( 82%) | ekf_err=1.67cm/1.02deg
+Ep 03 [BURN  ] t=61.00s | pin_z=  1.37m | err_xy=4890.8cm | tilt= 7.7deg | T=211.4N ( 50%) | ekf_err=1.24cm/0.62deg
+Ep 03 [BURN  ] t=62.00s | pin_z=  1.22m | err_xy=5004.4cm | tilt= 3.2deg | T=173.0N ( 41%) | ekf_err=0.54cm/0.92deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 03 @ t=62.80s | pad=(50.64m, -0.18m) | pad_err=66.9cm | vz=-0.02m/s | tilt=2.24deg
+  [GNC Verification] EKF Pos RMS/Max: 2.10/10.15cm | Att Max: 2.11deg | LCVx Max Slack Gap: 21.0025N | Prop Rem: 1.52kg
+Cumulative: 3/3 (100.0%)
+
+================ EPISODE 04 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(998cm, 312cm, 900.44m) | vel=(-70cm/s, -33cm/s, -2.91m/s)
+Ep 04 [FLOP  ] t= 1.00s | pin_z=893.28m | err_xy=999.3cm | tilt=84.7deg | T=  0.0N (  0%) | ekf_err=7.21cm/0.24deg
+Ep 04 [FLOP  ] t= 2.00s | pin_z=880.24m | err_xy=885.5cm | tilt=88.5deg | T=  0.0N (  0%) | ekf_err=3.59cm/0.71deg
+Ep 04 [FLOP  ] t= 3.00s | pin_z=864.78m | err_xy=758.6cm | tilt=92.2deg | T=  0.0N (  0%) | ekf_err=1.42cm/0.55deg
+Ep 04 [FLOP  ] t= 4.00s | pin_z=848.56m | err_xy=659.3cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.67cm/0.45deg
+Ep 04 [FLOP  ] t= 5.00s | pin_z=832.08m | err_xy=572.9cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=2.08cm/0.67deg
+Ep 04 [FLOP  ] t= 6.00s | pin_z=815.50m | err_xy=487.8cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.81cm/0.54deg
+Ep 04 [FLOP  ] t= 7.00s | pin_z=798.90m | err_xy=415.0cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.29cm/0.33deg
+Ep 04 [FLOP  ] t= 8.00s | pin_z=782.30m | err_xy=350.4cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.01cm/0.73deg
+Ep 04 [FLOP  ] t= 9.00s | pin_z=765.68m | err_xy=286.0cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.90cm/0.39deg
+Ep 04 [FLOP  ] t=10.00s | pin_z=749.06m | err_xy=231.2cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.26cm/0.29deg
+Ep 04 [FLOP  ] t=11.00s | pin_z=732.46m | err_xy=186.9cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.63cm/0.42deg
+Ep 04 [FLOP  ] t=12.00s | pin_z=715.84m | err_xy=145.5cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.96cm/0.53deg
+Ep 04 [FLOP  ] t=13.00s | pin_z=699.22m | err_xy=106.6cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.65cm/0.50deg
+Ep 04 [FLOP  ] t=14.00s | pin_z=682.61m | err_xy= 74.3cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.42deg
+Ep 04 [FLOP  ] t=15.00s | pin_z=666.00m | err_xy= 49.1cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=2.19cm/0.24deg
+Ep 04 [FLOP  ] t=16.00s | pin_z=649.38m | err_xy= 28.4cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.06cm/0.70deg
+Ep 04 [FLOP  ] t=17.00s | pin_z=632.77m | err_xy= 18.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.78cm/0.45deg
+Ep 04 [FLOP  ] t=18.00s | pin_z=616.15m | err_xy= 20.7cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.49cm/0.67deg
+Ep 04 [FLOP  ] t=19.00s | pin_z=599.54m | err_xy= 27.9cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.52cm/0.18deg
+Ep 04 [FLOP  ] t=20.00s | pin_z=582.92m | err_xy= 38.0cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.47cm/0.40deg
+Ep 04 [FLOP  ] t=21.00s | pin_z=566.30m | err_xy= 45.4cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.64cm/0.36deg
+Ep 04 [FLOP  ] t=22.00s | pin_z=549.69m | err_xy= 50.2cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.06cm/0.52deg
+Ep 04 [FLOP  ] t=23.00s | pin_z=533.07m | err_xy= 56.8cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.62cm/0.56deg
+Ep 04 [FLOP  ] t=24.00s | pin_z=516.45m | err_xy= 64.4cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.95cm/0.37deg
+Ep 04 [FLOP  ] t=25.00s | pin_z=499.84m | err_xy= 66.8cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.77cm/0.30deg
+Ep 04 [FLOP  ] t=26.00s | pin_z=483.22m | err_xy= 70.9cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.56cm/0.44deg
+Ep 04 [FLOP  ] t=27.00s | pin_z=466.60m | err_xy= 78.0cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.01cm/0.22deg
+Ep 04 [FLOP  ] t=28.00s | pin_z=449.99m | err_xy= 82.7cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.88cm/0.36deg
+Ep 04 [FLOP  ] t=29.00s | pin_z=433.37m | err_xy= 85.4cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.63deg
+Ep 04 [FLOP  ] t=30.00s | pin_z=416.76m | err_xy= 88.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.44cm/0.68deg
+Ep 04 [FLOP  ] t=31.00s | pin_z=400.14m | err_xy= 92.0cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.41cm/0.13deg
+Ep 04 [FLOP  ] t=32.00s | pin_z=383.52m | err_xy= 95.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.14cm/0.42deg
+Ep 04 [FLOP  ] t=33.00s | pin_z=366.91m | err_xy= 95.6cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.58cm/0.69deg
+Ep 04 [FLOP  ] t=34.00s | pin_z=350.30m | err_xy= 94.6cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=1.06cm/0.66deg
+Ep 04 [FLOP  ] t=35.00s | pin_z=333.68m | err_xy= 97.9cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.80cm/0.69deg
+Ep 04 [FLOP  ] t=36.00s | pin_z=317.06m | err_xy=100.9cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.21cm/0.32deg
+Ep 04 [FLOP  ] t=37.00s | pin_z=300.44m | err_xy=100.7cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.79cm/0.10deg
+Ep 04 [FLOP  ] t=38.00s | pin_z=283.83m | err_xy=100.5cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.64cm/0.25deg
+Ep 04 [FLOP  ] t=39.00s | pin_z=267.21m | err_xy=101.9cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.73cm/0.46deg
+Ep 04 [FLOP  ] t=40.00s | pin_z=250.59m | err_xy=106.5cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.91cm/0.49deg
+Ep 04 [FLOP  ] t=41.00s | pin_z=233.98m | err_xy=105.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.10cm/0.57deg
+Ep 04 [FLOP  ] t=42.00s | pin_z=217.37m | err_xy=103.4cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=1.46cm/0.42deg
+Ep 04 [FLOP  ] t=43.00s | pin_z=200.75m | err_xy=106.7cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.79cm/0.38deg
+Ep 04 [FLOP  ] t=44.00s | pin_z=184.13m | err_xy=108.6cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.78cm/0.47deg
+Ep 04 [FLOP  ] t=45.00s | pin_z=167.51m | err_xy=108.3cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.96cm/0.58deg
+Ep 04 [FLOP  ] t=46.00s | pin_z=150.90m | err_xy=107.4cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.31cm/0.49deg
+Ep 04 [FLOP  ] t=47.00s | pin_z=134.28m | err_xy=109.4cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.20cm/0.29deg
+Ep 04 [FLOP  ] t=48.00s | pin_z=117.67m | err_xy=112.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.64cm/0.39deg
+Ep 04 [FLOP  ] t=49.00s | pin_z=101.05m | err_xy=111.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.86cm/0.40deg
+Ep 04 [FLOP  ] t=50.00s | pin_z= 84.44m | err_xy=109.3cm | tilt=89.5deg | T=  0.0N (  0%) | ekf_err=2.10cm/0.45deg
+  >>> [FAULT INJECTED @ 72.30m: RCS_THRUSTER_STUCK] Ep 04 @ t=50.73s | tau=(+1.6, -1.6)Nm
+Ep 04 [FLOP  ] t=51.00s | pin_z= 67.87m | err_xy=109.8cm | tilt=84.1deg | T=  0.0N (  0%) | ekf_err=4.52cm/35.15deg
+  >>> [AERO/RCS PITCH-UP] Ep 04 @ t=51.23s | pin_z=63.98m | tilt=92.0deg
+  >>> [ABORT GATE @ 60.00m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 04 @ t=51.49s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 04 @ t=51.61s | pin_z=58.00m | tilt=50.4deg | err_xy=378.6cm | vz=-17.27m/s
+Ep 04 [BURN  ] t=52.00s | pin_z= 51.28m | err_xy=472.4cm | tilt=25.8deg | T=342.7N ( 82%) | ekf_err=4.26cm/8.02deg
+Ep 04 [BURN  ] t=53.00s | pin_z= 36.50m | err_xy=731.7cm | tilt=26.2deg | T=274.8N ( 65%) | ekf_err=1.46cm/0.87deg
+Ep 04 [BURN  ] t=54.00s | pin_z= 24.86m | err_xy=1222.6cm | tilt=27.5deg | T=278.2N ( 66%) | ekf_err=1.15cm/0.53deg
+Ep 04 [BURN  ] t=55.00s | pin_z= 16.37m | err_xy=1963.6cm | tilt=28.0deg | T=281.2N ( 67%) | ekf_err=2.77cm/0.73deg
+Ep 04 [BURN  ] t=56.00s | pin_z= 11.01m | err_xy=2896.2cm | tilt=27.8deg | T=309.2N ( 74%) | ekf_err=3.53cm/0.39deg
+Ep 04 [BURN  ] t=57.00s | pin_z=  9.62m | err_xy=3956.1cm | tilt= 9.4deg | T=251.7N ( 60%) | ekf_err=2.56cm/1.24deg
+Ep 04 [BURN  ] t=58.00s | pin_z=  9.20m | err_xy=4643.9cm | tilt=28.8deg | T=168.0N ( 40%) | ekf_err=5.10cm/0.70deg
+Ep 04 [BURN  ] t=59.00s | pin_z=  5.53m | err_xy=4951.0cm | tilt=16.7deg | T=168.0N ( 40%) | ekf_err=3.02cm/0.57deg
+Ep 04 [BURN  ] t=60.00s | pin_z=  1.63m | err_xy=5006.7cm | tilt= 4.8deg | T=272.2N ( 65%) | ekf_err=2.37cm/0.41deg
+Ep 04 [BURN  ] t=61.00s | pin_z=  1.21m | err_xy=4932.7cm | tilt= 1.7deg | T=230.9N ( 55%) | ekf_err=1.61cm/0.32deg
+Ep 04 [BURN  ] t=62.00s | pin_z=  1.49m | err_xy=4893.9cm | tilt= 9.7deg | T=210.4N ( 50%) | ekf_err=1.18cm/0.30deg
+Ep 04 [BURN  ] t=63.00s | pin_z=  1.30m | err_xy=4951.6cm | tilt= 2.2deg | T=241.2N ( 57%) | ekf_err=0.67cm/0.88deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 04 @ t=63.44s | pad=(49.86m, -0.12m) | pad_err=18.9cm | vz=-0.07m/s | tilt=3.16deg
+  [GNC Verification] EKF Pos RMS/Max: 2.21/12.56cm | Att Max: 40.47deg | LCVx Max Slack Gap: 13.7346N | Prop Rem: 1.44kg
+Cumulative: 4/4 (100.0%)
+
+================ EPISODE 05 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(973cm, -244cm, 900.87m) | vel=(-60cm/s, 39cm/s, -2.91m/s)
+Ep 05 [FLOP  ] t= 1.00s | pin_z=893.72m | err_xy=966.2cm | tilt=84.0deg | T=  0.0N (  0%) | ekf_err=6.35cm/0.30deg
+Ep 05 [FLOP  ] t= 2.00s | pin_z=880.67m | err_xy=859.7cm | tilt=88.4deg | T=  0.0N (  0%) | ekf_err=3.60cm/0.83deg
+Ep 05 [FLOP  ] t= 3.00s | pin_z=865.21m | err_xy=739.2cm | tilt=92.1deg | T=  0.0N (  0%) | ekf_err=0.64cm/1.33deg
+Ep 05 [FLOP  ] t= 4.00s | pin_z=848.99m | err_xy=645.1cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.45cm/1.23deg
+Ep 05 [FLOP  ] t= 5.00s | pin_z=832.50m | err_xy=564.5cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.95cm/0.23deg
+Ep 05 [FLOP  ] t= 6.00s | pin_z=815.92m | err_xy=484.8cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.38cm/0.67deg
+Ep 05 [FLOP  ] t= 7.00s | pin_z=799.32m | err_xy=414.3cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.51cm/0.41deg
+Ep 05 [FLOP  ] t= 8.00s | pin_z=782.71m | err_xy=353.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.61cm/0.67deg
+Ep 05 [FLOP  ] t= 9.00s | pin_z=766.10m | err_xy=294.4cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.47cm/0.34deg
+Ep 05 [FLOP  ] t=10.00s | pin_z=749.48m | err_xy=237.8cm | tilt=90.9deg | T=  0.0N (  0%) | ekf_err=1.50cm/0.73deg
+Ep 05 [FLOP  ] t=11.00s | pin_z=732.87m | err_xy=193.1cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.10cm/0.67deg
+Ep 05 [FLOP  ] t=12.00s | pin_z=716.26m | err_xy=156.0cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.53cm/0.41deg
+Ep 05 [FLOP  ] t=13.00s | pin_z=699.64m | err_xy=118.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.73cm/0.83deg
+Ep 05 [FLOP  ] t=14.00s | pin_z=683.03m | err_xy= 85.1cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.88cm/0.74deg
+Ep 05 [FLOP  ] t=15.00s | pin_z=666.41m | err_xy= 57.6cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.92cm/0.69deg
+Ep 05 [FLOP  ] t=16.00s | pin_z=649.80m | err_xy= 36.8cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.66cm/0.72deg
+Ep 05 [FLOP  ] t=17.00s | pin_z=633.18m | err_xy= 22.5cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.33cm/0.78deg
+Ep 05 [FLOP  ] t=18.00s | pin_z=616.57m | err_xy= 18.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.30cm/0.76deg
+Ep 05 [FLOP  ] t=19.00s | pin_z=599.96m | err_xy= 22.5cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.96cm/1.00deg
+Ep 05 [FLOP  ] t=20.00s | pin_z=583.34m | err_xy= 29.8cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.26cm/0.55deg
+Ep 05 [FLOP  ] t=21.00s | pin_z=566.72m | err_xy= 34.5cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.53deg
+Ep 05 [FLOP  ] t=22.00s | pin_z=550.11m | err_xy= 40.7cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.22cm/0.82deg
+Ep 05 [FLOP  ] t=23.00s | pin_z=533.49m | err_xy= 46.2cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=2.16cm/0.33deg
+Ep 05 [FLOP  ] t=24.00s | pin_z=516.88m | err_xy= 51.2cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.96cm/0.46deg
+Ep 05 [FLOP  ] t=25.00s | pin_z=500.26m | err_xy= 58.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.39cm/0.68deg
+Ep 05 [FLOP  ] t=26.00s | pin_z=483.64m | err_xy= 64.6cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.55cm/0.69deg
+Ep 05 [FLOP  ] t=27.00s | pin_z=467.03m | err_xy= 67.0cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.64cm/0.69deg
+Ep 05 [FLOP  ] t=28.00s | pin_z=450.41m | err_xy= 68.3cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.37cm/0.57deg
+Ep 05 [FLOP  ] t=29.00s | pin_z=433.79m | err_xy= 71.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.28cm/0.83deg
+Ep 05 [FLOP  ] t=30.00s | pin_z=417.18m | err_xy= 72.0cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.25cm/0.83deg
+Ep 05 [FLOP  ] t=31.00s | pin_z=400.57m | err_xy= 74.8cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.43cm/0.38deg
+Ep 05 [FLOP  ] t=32.00s | pin_z=383.94m | err_xy= 81.7cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.49cm/1.08deg
+Ep 05 [FLOP  ] t=33.00s | pin_z=367.33m | err_xy= 82.7cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.01cm/0.68deg
+Ep 05 [FLOP  ] t=34.00s | pin_z=350.71m | err_xy= 83.8cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.93cm/0.62deg
+Ep 05 [FLOP  ] t=35.00s | pin_z=334.10m | err_xy= 86.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.89cm/0.70deg
+Ep 05 [FLOP  ] t=36.00s | pin_z=317.48m | err_xy= 88.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.63cm/0.55deg
+Ep 05 [FLOP  ] t=37.00s | pin_z=300.87m | err_xy= 91.1cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=2.15cm/0.76deg
+Ep 05 [FLOP  ] t=38.00s | pin_z=284.25m | err_xy= 93.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.90cm/0.64deg
+Ep 05 [FLOP  ] t=39.00s | pin_z=267.63m | err_xy= 92.0cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.87cm/0.85deg
+Ep 05 [FLOP  ] t=40.00s | pin_z=251.02m | err_xy= 92.0cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.88cm/0.77deg
+Ep 05 [FLOP  ] t=41.00s | pin_z=234.40m | err_xy= 94.0cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.18cm/0.62deg
+Ep 05 [FLOP  ] t=42.00s | pin_z=217.79m | err_xy= 91.1cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=1.09cm/0.64deg
+Ep 05 [FLOP  ] t=43.00s | pin_z=201.17m | err_xy= 91.7cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.79cm/0.56deg
+Ep 05 [FLOP  ] t=44.00s | pin_z=184.55m | err_xy= 92.6cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.87cm/0.77deg
+Ep 05 [FLOP  ] t=45.00s | pin_z=167.93m | err_xy= 96.2cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.61cm/0.60deg
+Ep 05 [FLOP  ] t=46.00s | pin_z=151.32m | err_xy= 97.2cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.98cm/0.63deg
+Ep 05 [FLOP  ] t=47.00s | pin_z=134.70m | err_xy= 97.2cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.39deg
+Ep 05 [FLOP  ] t=48.00s | pin_z=118.09m | err_xy= 97.2cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.64cm/0.77deg
+Ep 05 [FLOP  ] t=49.00s | pin_z=101.47m | err_xy= 96.8cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.32cm/0.53deg
+Ep 05 [FLOP  ] t=50.00s | pin_z= 84.86m | err_xy= 99.1cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.71cm/0.65deg
+  >>> [FAULT INJECTED @ 68.64m: FLAP_ACTUATOR_JAM (idx=0 @ -0.85rad)] Ep 05 @ t=50.98s
+Ep 05 [FLOP  ] t=51.00s | pin_z= 68.24m | err_xy= 89.5cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=13.98cm/0.95deg
+  >>> [AERO/RCS PITCH-UP] Ep 05 @ t=51.25s | pin_z=63.98m | tilt=115.2deg
+  >>> [ABORT GATE @ 60.00m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 05 @ t=51.50s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 05 @ t=51.63s | pin_z=58.00m | tilt=63.1deg | err_xy=306.9cm | vz=-16.66m/s
+Ep 05 [BURN  ] t=52.00s | pin_z= 51.89m | err_xy=430.3cm | tilt=28.1deg | T=290.4N ( 69%) | ekf_err=1.84cm/13.75deg
+Ep 05 [BURN  ] t=53.00s | pin_z= 36.87m | err_xy=715.2cm | tilt=26.1deg | T=285.8N ( 68%) | ekf_err=4.14cm/2.30deg
+Ep 05 [BURN  ] t=54.00s | pin_z= 25.11m | err_xy=1196.7cm | tilt=27.1deg | T=281.4N ( 67%) | ekf_err=1.42cm/0.46deg
+Ep 05 [BURN  ] t=55.00s | pin_z= 16.54m | err_xy=1939.1cm | tilt=28.1deg | T=280.9N ( 67%) | ekf_err=2.48cm/0.97deg
+Ep 05 [BURN  ] t=56.00s | pin_z= 11.05m | err_xy=2872.4cm | tilt=28.1deg | T=326.6N ( 78%) | ekf_err=1.67cm/0.77deg
+Ep 05 [BURN  ] t=57.00s | pin_z=  9.65m | err_xy=3949.6cm | tilt= 9.0deg | T=245.7N ( 59%) | ekf_err=2.66cm/1.56deg
+Ep 05 [BURN  ] t=58.00s | pin_z=  9.32m | err_xy=4660.3cm | tilt=28.1deg | T=168.0N ( 40%) | ekf_err=4.30cm/0.58deg
+
+================ EPISODE 01 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1050cm, -320cm, 450.00m) | vel=(-80cm/s, 25cm/s, -2.50m/s)
+Ep 01 [FLOP  ] t= 1.00s | pin_z=443.18m | err_xy=1045.0cm | tilt=85.8deg | T=  0.0N (  0%) | ekf_err=8.56cm/0.72deg
+Ep 01 [FLOP  ] t= 2.00s | pin_z=430.33m | err_xy=931.4cm | tilt=88.7deg | T=  0.0N (  0%) | ekf_err=4.78cm/0.63deg
+Ep 01 [FLOP  ] t= 3.00s | pin_z=414.94m | err_xy=806.2cm | tilt=91.7deg | T=  0.0N (  0%) | ekf_err=1.14cm/0.68deg
+Ep 01 [FLOP  ] t= 4.00s | pin_z=398.75m | err_xy=701.9cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.32cm/0.33deg
+Ep 01 [FLOP  ] t= 5.00s | pin_z=382.26m | err_xy=607.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.50deg
+Ep 01 [FLOP  ] t= 6.00s | pin_z=365.69m | err_xy=519.0cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.89cm/0.37deg
+Ep 01 [FLOP  ] t= 7.00s | pin_z=349.09m | err_xy=443.6cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.69cm/0.31deg
+Ep 01 [FLOP  ] t= 8.00s | pin_z=332.49m | err_xy=377.8cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.22cm/0.77deg
+Ep 01 [FLOP  ] t= 9.00s | pin_z=315.87m | err_xy=310.7cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.38cm/0.70deg
+Ep 01 [FLOP  ] t=10.00s | pin_z=299.26m | err_xy=254.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.43deg
+Ep 01 [FLOP  ] t=11.00s | pin_z=282.65m | err_xy=205.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.87cm/0.24deg
+Ep 01 [FLOP  ] t=12.00s | pin_z=266.04m | err_xy=160.3cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.69cm/0.16deg
+Ep 01 [FLOP  ] t=13.00s | pin_z=249.42m | err_xy=122.3cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.16deg
+Ep 01 [FLOP  ] t=14.00s | pin_z=232.81m | err_xy= 88.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.35deg
+Ep 01 [FLOP  ] t=15.00s | pin_z=216.19m | err_xy= 55.0cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.59cm/0.54deg
+Ep 01 [FLOP  ] t=16.00s | pin_z=199.58m | err_xy= 29.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.47cm/0.41deg
+Ep 01 [FLOP  ] t=17.00s | pin_z=182.96m | err_xy= 10.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.92cm/0.32deg
+Ep 01 [FLOP  ] t=18.00s | pin_z=166.35m | err_xy= 11.6cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.66cm/0.45deg
+Ep 01 [FLOP  ] t=19.00s | pin_z=149.73m | err_xy= 22.7cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.55deg
+Ep 01 [FLOP  ] t=20.00s | pin_z=133.12m | err_xy= 32.6cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.02cm/0.29deg
+Ep 01 [FLOP  ] t=21.00s | pin_z=116.50m | err_xy= 44.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.92cm/0.35deg
+Ep 01 [FLOP  ] t=22.00s | pin_z= 99.88m | err_xy= 54.3cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.94cm/0.18deg
+Ep 01 [FLOP  ] t=23.00s | pin_z= 83.27m | err_xy= 59.7cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.25cm/0.57deg
+  >>> [FAULT INJECTED @ 73.90m: GPS_GLITCH] Ep 01 @ t=23.57s | ekf_std=2.32m
+Ep 01 [FLOP  ] t=24.00s | pin_z= 66.66m | err_xy= 66.0cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.99cm/0.61deg
+  >>> [AERO/RCS PITCH-UP] Ep 01 @ t=24.16s | pin_z=63.98m | tilt=89.9deg
+  >>> [ABORT GATE @ 59.97m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 01 @ t=24.41s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 01 @ t=24.53s | pin_z=58.00m | tilt=64.0deg | err_xy=78.2cm | vz=-16.75m/s
+Ep 01 [BURN  ] t=25.00s | pin_z= 50.48m | err_xy= 93.4cm | tilt=37.9deg | T=299.5N ( 71%) | ekf_err=2.57cm/1.14deg
+Ep 01 [BURN  ] t=26.00s | pin_z= 36.26m | err_xy=176.5cm | tilt=30.1deg | T=272.1N ( 65%) | ekf_err=2.37cm/0.24deg
+Ep 01 [BURN  ] t=27.00s | pin_z= 24.76m | err_xy=725.8cm | tilt=28.8deg | T=277.0N ( 66%) | ekf_err=2.47cm/0.02deg
+Ep 01 [BURN  ] t=28.00s | pin_z= 16.24m | err_xy=1490.6cm | tilt=28.4deg | T=283.6N ( 68%) | ekf_err=1.63cm/0.43deg
+Ep 01 [BURN  ] t=29.00s | pin_z= 10.85m | err_xy=2443.9cm | tilt=28.3deg | T=320.2N ( 76%) | ekf_err=2.32cm/0.79deg
+Ep 01 [BURN  ] t=30.00s | pin_z=  9.23m | err_xy=3574.8cm | tilt= 2.8deg | T=305.2N ( 73%) | ekf_err=1.08cm/1.20deg
+Ep 01 [BURN  ] t=31.00s | pin_z=  9.49m | err_xy=4399.0cm | tilt=26.9deg | T=168.0N ( 40%) | ekf_err=4.98cm/0.83deg
+Ep 01 [BURN  ] t=32.00s | pin_z=  6.89m | err_xy=4779.4cm | tilt=23.9deg | T=168.0N ( 40%) | ekf_err=5.66cm/0.54deg
+Ep 01 [BURN  ] t=33.00s | pin_z=  2.31m | err_xy=4852.9cm | tilt= 2.6deg | T=322.8N ( 77%) | ekf_err=1.71cm/0.99deg
+Ep 01 [BURN  ] t=34.00s | pin_z=  1.67m | err_xy=4853.8cm | tilt=10.2deg | T=197.2N ( 47%) | ekf_err=1.18cm/0.41deg
+Ep 01 [BURN  ] t=35.00s | pin_z=  1.24m | err_xy=4966.2cm | tilt= 3.6deg | T=233.8N ( 56%) | ekf_err=2.16cm/0.61deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 01 @ t=35.13s | pad=(49.82m, 0.12m) | pad_err=21.8cm | vz=-0.21m/s | tilt=3.47deg
+  [GNC Verification] EKF Pos RMS/Max: 2.66/9.99cm | Att Max: 1.49deg | LCVx Max Slack Gap: 14.1033N | Prop Rem: 1.58kg
+Cumulative: 1/1 (100.0%)
+
+================ EPISODE 02 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1126cm, 302cm, 449.41m) | vel=(-66cm/s, -23cm/s, -2.21m/s)
+Ep 02 [FLOP  ] t= 1.00s | pin_z=442.84m | err_xy=1126.1cm | tilt=83.4deg | T=  0.0N (  0%) | ekf_err=8.00cm/0.68deg
+Ep 02 [FLOP  ] t= 2.00s | pin_z=430.06m | err_xy=1012.1cm | tilt=87.1deg | T=  0.0N (  0%) | ekf_err=3.47cm/0.57deg
+Ep 02 [FLOP  ] t= 3.00s | pin_z=414.66m | err_xy=867.8cm | tilt=91.8deg | T=  0.0N (  0%) | ekf_err=0.78cm/0.03deg
+Ep 02 [FLOP  ] t= 4.00s | pin_z=398.46m | err_xy=745.2cm | tilt=91.7deg | T=  0.0N (  0%) | ekf_err=1.90cm/0.25deg
+Ep 02 [FLOP  ] t= 5.00s | pin_z=381.99m | err_xy=647.9cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.68cm/0.32deg
+Ep 02 [FLOP  ] t= 6.00s | pin_z=365.42m | err_xy=558.9cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.86cm/0.26deg
+Ep 02 [FLOP  ] t= 7.00s | pin_z=348.82m | err_xy=476.5cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.27cm/0.72deg
+Ep 02 [FLOP  ] t= 8.00s | pin_z=332.22m | err_xy=403.9cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.69cm/0.81deg
+Ep 02 [FLOP  ] t= 9.00s | pin_z=315.61m | err_xy=338.4cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.56cm/0.46deg
+Ep 02 [FLOP  ] t=10.00s | pin_z=299.00m | err_xy=275.9cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.87cm/0.59deg
+Ep 02 [FLOP  ] t=11.00s | pin_z=282.38m | err_xy=219.9cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.32deg
+Ep 02 [FLOP  ] t=12.00s | pin_z=265.77m | err_xy=174.3cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.44cm/0.21deg
+Ep 02 [FLOP  ] t=13.00s | pin_z=249.16m | err_xy=135.0cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.07cm/0.52deg
+Ep 02 [FLOP  ] t=14.00s | pin_z=232.54m | err_xy= 95.2cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.33cm/0.30deg
+Ep 02 [FLOP  ] t=15.00s | pin_z=215.92m | err_xy= 59.1cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.78cm/0.35deg
+Ep 02 [FLOP  ] t=16.00s | pin_z=199.31m | err_xy= 33.8cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.01cm/0.44deg
+Ep 02 [FLOP  ] t=17.00s | pin_z=182.69m | err_xy= 13.5cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.34cm/0.63deg
+Ep 02 [FLOP  ] t=18.00s | pin_z=166.08m | err_xy= 18.8cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.14cm/0.24deg
+Ep 02 [FLOP  ] t=19.00s | pin_z=149.47m | err_xy= 28.9cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.67cm/0.62deg
+Ep 02 [FLOP  ] t=20.00s | pin_z=132.85m | err_xy= 39.1cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=0.87cm/0.24deg
+Ep 02 [FLOP  ] t=21.00s | pin_z=116.23m | err_xy= 54.1cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.38cm/0.63deg
+Ep 02 [FLOP  ] t=22.00s | pin_z= 99.61m | err_xy= 64.5cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.70cm/0.48deg
+Ep 02 [FLOP  ] t=23.00s | pin_z= 83.00m | err_xy= 71.2cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.02cm/0.49deg
+Ep 02 [FLOP  ] t=24.00s | pin_z= 66.39m | err_xy= 77.9cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.35cm/0.54deg
+  >>> [FAULT INJECTED @ 66.22m: FLAP_DRIFT] Ep 02 @ t=24.01s | vxy=(-4.90, +5.29)m/s
+  >>> [AERO/RCS PITCH-UP] Ep 02 @ t=24.16s | pin_z=63.97m | tilt=61.7deg
+  >>> [ABORT GATE @ 59.99m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 02 @ t=24.40s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 02 @ t=24.52s | pin_z=57.98m | tilt=48.0deg | err_xy=412.4cm | vz=-16.78m/s
+Ep 02 [BURN  ] t=25.00s | pin_z= 50.13m | err_xy=651.5cm | tilt=55.1deg | T=299.5N ( 71%) | ekf_err=6.17cm/12.92deg
+Ep 02 [BURN  ] t=26.00s | pin_z= 35.56m | err_xy=592.3cm | tilt=35.4deg | T=297.7N ( 71%) | ekf_err=5.81cm/1.11deg
+Ep 02 [BURN  ] t=27.00s | pin_z= 24.23m | err_xy=318.2cm | tilt=28.8deg | T=280.7N ( 67%) | ekf_err=1.73cm/0.78deg
+Ep 02 [BURN  ] t=28.00s | pin_z= 15.92m | err_xy=936.9cm | tilt=28.3deg | T=281.3N ( 67%) | ekf_err=2.68cm/0.54deg
+Ep 02 [BURN  ] t=29.00s | pin_z= 10.76m | err_xy=1884.4cm | tilt=28.0deg | T=310.3N ( 74%) | ekf_err=3.00cm/0.55deg
+Ep 02 [BURN  ] t=30.00s | pin_z=  9.13m | err_xy=3013.0cm | tilt=18.1deg | T=241.8N ( 58%) | ekf_err=2.19cm/0.83deg
+Ep 02 [BURN  ] t=31.00s | pin_z=  9.25m | err_xy=3992.2cm | tilt=18.2deg | T=239.8N ( 57%) | ekf_err=6.02cm/0.79deg
+Ep 02 [BURN  ] t=32.00s | pin_z=  8.86m | err_xy=4519.1cm | tilt=27.7deg | T=168.0N ( 40%) | ekf_err=3.22cm/0.93deg
+Ep 02 [BURN  ] t=33.00s | pin_z=  5.34m | err_xy=4735.7cm | tilt=14.1deg | T=168.0N ( 40%) | ekf_err=2.39cm/0.66deg
+Ep 02 [BURN  ] t=34.00s | pin_z=  2.34m | err_xy=4790.7cm | tilt= 7.9deg | T=261.2N ( 62%) | ekf_err=1.50cm/0.86deg
+Ep 02 [BURN  ] t=35.00s | pin_z=  1.64m | err_xy=4919.6cm | tilt= 7.4deg | T=216.9N ( 52%) | ekf_err=0.75cm/0.74deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 02 @ t=35.81s | pad=(50.11m, 0.22m) | pad_err=25.1cm | vz=-0.17m/s | tilt=4.99deg
+  [GNC Verification] EKF Pos RMS/Max: 3.32/27.95cm | Att Max: 45.97deg | LCVx Max Slack Gap: 20.5918N | Prop Rem: 1.48kg
+Cumulative: 2/2 (100.0%)
+
+================ EPISODE 03 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(975cm, -259cm, 450.41m) | vel=(-62cm/s, 27cm/s, -3.06m/s)
+Ep 03 [FLOP  ] t= 1.00s | pin_z=443.13m | err_xy=971.6cm | tilt=84.0deg | T=  0.0N (  0%) | ekf_err=6.34cm/0.49deg
+Ep 03 [FLOP  ] t= 2.00s | pin_z=430.01m | err_xy=861.6cm | tilt=88.0deg | T=  0.0N (  0%) | ekf_err=3.05cm/0.27deg
+Ep 03 [FLOP  ] t= 3.00s | pin_z=414.51m | err_xy=732.2cm | tilt=92.1deg | T=  0.0N (  0%) | ekf_err=1.57cm/0.72deg
+Ep 03 [FLOP  ] t= 4.00s | pin_z=398.28m | err_xy=630.0cm | tilt=91.2deg | T=  0.0N (  0%) | ekf_err=1.04cm/0.38deg
+Ep 03 [FLOP  ] t= 5.00s | pin_z=381.80m | err_xy=546.2cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=1.77cm/0.31deg
+Ep 03 [FLOP  ] t= 6.00s | pin_z=365.21m | err_xy=463.0cm | tilt=91.0deg | T=  0.0N (  0%) | ekf_err=1.40cm/0.77deg
+Ep 03 [FLOP  ] t= 7.00s | pin_z=348.62m | err_xy=392.2cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.34cm/0.35deg
+Ep 03 [FLOP  ] t= 8.00s | pin_z=332.01m | err_xy=328.2cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.24deg
+Ep 03 [FLOP  ] t= 9.00s | pin_z=315.39m | err_xy=267.1cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.61cm/0.51deg
+Ep 03 [FLOP  ] t=10.00s | pin_z=298.78m | err_xy=216.1cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=0.92cm/0.53deg
+Ep 03 [FLOP  ] t=11.00s | pin_z=282.17m | err_xy=172.2cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.54cm/0.49deg
+Ep 03 [FLOP  ] t=12.00s | pin_z=265.55m | err_xy=129.8cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.81cm/0.58deg
+Ep 03 [FLOP  ] t=13.00s | pin_z=248.94m | err_xy= 94.0cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.66cm/0.37deg
+Ep 03 [FLOP  ] t=14.00s | pin_z=232.33m | err_xy= 65.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.17cm/0.13deg
+Ep 03 [FLOP  ] t=15.00s | pin_z=215.72m | err_xy= 38.9cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.73cm/0.17deg
+Ep 03 [FLOP  ] t=16.00s | pin_z=199.10m | err_xy= 18.4cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.83cm/0.63deg
+Ep 03 [FLOP  ] t=17.00s | pin_z=182.48m | err_xy= 16.0cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.44cm/0.46deg
+Ep 03 [FLOP  ] t=18.00s | pin_z=165.87m | err_xy= 20.6cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.00cm/0.57deg
+Ep 03 [FLOP  ] t=19.00s | pin_z=149.25m | err_xy= 30.9cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.91cm/0.57deg
+Ep 03 [FLOP  ] t=20.00s | pin_z=132.64m | err_xy= 42.6cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.55cm/0.32deg
+Ep 03 [FLOP  ] t=21.00s | pin_z=116.02m | err_xy= 52.2cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.24cm/0.61deg
+Ep 03 [FLOP  ] t=22.00s | pin_z= 99.40m | err_xy= 59.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.64cm/0.38deg
+Ep 03 [FLOP  ] t=23.00s | pin_z= 82.79m | err_xy= 65.8cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.89cm/1.02deg
+Ep 03 [FLOP  ] t=24.00s | pin_z= 66.17m | err_xy= 70.9cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.65cm/0.25deg
+  >>> [FAULT INJECTED @ 64.11m: CHAMBER_PRESSURE_DROP (82%)] Ep 03 @ t=24.13s
+  >>> [AERO/RCS PITCH-UP] Ep 03 @ t=24.13s | pin_z=63.98m | tilt=89.9deg
+  >>> [ABORT GATE @ 59.99m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 03 @ t=24.38s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 03 @ t=24.51s | pin_z=57.97m | tilt=64.1deg | err_xy=79.8cm | vz=-16.74m/s
+Ep 03 [BURN  ] t=25.00s | pin_z= 49.98m | err_xy= 95.2cm | tilt=37.1deg | T=293.0N ( 70%) | ekf_err=2.66cm/0.49deg
+Ep 03 [BURN  ] t=26.00s | pin_z= 35.81m | err_xy=180.1cm | tilt=30.0deg | T=275.8N ( 66%) | ekf_err=2.90cm/0.16deg
+Ep 03 [BURN  ] t=27.00s | pin_z= 24.40m | err_xy=735.5cm | tilt=28.7deg | T=270.5N ( 64%) | ekf_err=2.83cm/0.07deg
+Ep 03 [BURN  ] t=28.00s | pin_z= 15.98m | err_xy=1505.4cm | tilt=28.4deg | T=275.9N ( 66%) | ekf_err=2.39cm/0.43deg
+Ep 03 [BURN  ] t=29.00s | pin_z= 10.73m | err_xy=2465.2cm | tilt=28.3deg | T=310.0N ( 74%) | ekf_err=1.88cm/0.47deg
+Ep 03 [BURN  ] t=30.00s | pin_z=  9.23m | err_xy=3597.4cm | tilt= 2.6deg | T=300.1N ( 71%) | ekf_err=1.02cm/1.73deg
+Ep 03 [BURN  ] t=31.00s | pin_z=  9.48m | err_xy=4413.3cm | tilt=26.9deg | T=168.0N ( 40%) | ekf_err=4.39cm/0.87deg
+Ep 03 [BURN  ] t=32.00s | pin_z=  6.80m | err_xy=4790.1cm | tilt=22.8deg | T=168.0N ( 40%) | ekf_err=3.08cm/0.32deg
+Ep 03 [BURN  ] t=33.00s | pin_z=  2.03m | err_xy=4864.0cm | tilt= 3.9deg | T=344.4N ( 82%) | ekf_err=2.84cm/0.83deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 03 @ t=33.37s | pad=(48.44m, -0.01m) | pad_err=156.2cm | vz=-1.04m/s | tilt=4.38deg
+  [GNC Verification] EKF Pos RMS/Max: 2.53/9.34cm | Att Max: 1.88deg | LCVx Max Slack Gap: 10.6754N | Prop Rem: 1.76kg
+Cumulative: 3/3 (100.0%)
+
+================ EPISODE 04 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1158cm, 367cm, 450.76m) | vel=(-80cm/s, -25cm/s, -2.44m/s)
+Ep 04 [FLOP  ] t= 1.00s | pin_z=443.99m | err_xy=1160.9cm | tilt=84.4deg | T=  0.0N (  0%) | ekf_err=8.45cm/0.85deg
+Ep 04 [FLOP  ] t= 2.00s | pin_z=431.13m | err_xy=1038.6cm | tilt=88.6deg | T=  0.0N (  0%) | ekf_err=4.14cm/0.99deg
+Ep 04 [FLOP  ] t= 3.00s | pin_z=415.74m | err_xy=900.7cm | tilt=91.8deg | T=  0.0N (  0%) | ekf_err=2.38cm/0.75deg
+Ep 04 [FLOP  ] t= 4.00s | pin_z=399.54m | err_xy=787.0cm | tilt=91.1deg | T=  0.0N (  0%) | ekf_err=1.85cm/0.48deg
+Ep 04 [FLOP  ] t= 5.00s | pin_z=383.06m | err_xy=690.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.88cm/0.73deg
+Ep 04 [FLOP  ] t= 6.00s | pin_z=366.49m | err_xy=596.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.89cm/0.75deg
+Ep 04 [FLOP  ] t= 7.00s | pin_z=349.88m | err_xy=510.2cm | tilt=91.0deg | T=  0.0N (  0%) | ekf_err=1.17cm/0.45deg
+Ep 04 [FLOP  ] t= 8.00s | pin_z=333.28m | err_xy=436.6cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=2.21cm/0.20deg
+Ep 04 [FLOP  ] t= 9.00s | pin_z=316.67m | err_xy=370.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=2.37cm/0.45deg
+Ep 04 [FLOP  ] t=10.00s | pin_z=300.06m | err_xy=310.3cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.73cm/0.57deg
+Ep 04 [FLOP  ] t=11.00s | pin_z=283.45m | err_xy=254.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=2.08cm/0.28deg
+Ep 04 [FLOP  ] t=12.00s | pin_z=266.83m | err_xy=204.5cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.77cm/0.64deg
+Ep 04 [FLOP  ] t=13.00s | pin_z=250.22m | err_xy=160.9cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.00cm/0.51deg
+Ep 04 [FLOP  ] t=14.00s | pin_z=233.61m | err_xy=124.0cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.86cm/0.38deg
+Ep 04 [FLOP  ] t=15.00s | pin_z=216.99m | err_xy= 90.2cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.44cm/0.55deg
+Ep 04 [FLOP  ] t=16.00s | pin_z=200.38m | err_xy= 59.8cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.51cm/0.58deg
+Ep 04 [FLOP  ] t=17.00s | pin_z=183.76m | err_xy= 37.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.39cm/0.77deg
+Ep 04 [FLOP  ] t=18.00s | pin_z=167.15m | err_xy= 21.8cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.57cm/0.30deg
+Ep 04 [FLOP  ] t=19.00s | pin_z=150.53m | err_xy= 14.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.52cm/0.50deg
+Ep 04 [FLOP  ] t=20.00s | pin_z=133.92m | err_xy= 20.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.76cm/0.35deg
+Ep 04 [FLOP  ] t=21.00s | pin_z=117.30m | err_xy= 27.7cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.54cm/0.42deg
+Ep 04 [FLOP  ] t=22.00s | pin_z=100.69m | err_xy= 36.3cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.08cm/0.13deg
+Ep 04 [FLOP  ] t=23.00s | pin_z= 84.07m | err_xy= 46.7cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.21cm/0.65deg
+  >>> [FAULT INJECTED @ 68.28m: RCS_THRUSTER_STUCK] Ep 04 @ t=23.95s | tau=(-1.6, +1.6)Nm
+Ep 04 [FLOP  ] t=24.00s | pin_z= 67.45m | err_xy= 78.4cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=2.98cm/36.97deg
+  >>> [AERO/RCS PITCH-UP] Ep 04 @ t=24.22s | pin_z=63.97m | tilt=68.7deg
+  >>> [ABORT GATE @ 59.99m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 04 @ t=24.46s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 04 @ t=24.59s | pin_z=57.97m | tilt=62.9deg | err_xy=391.2cm | vz=-16.54m/s
+Ep 04 [BURN  ] t=25.00s | pin_z= 51.23m | err_xy=545.4cm | tilt=57.1deg | T=274.8N ( 65%) | ekf_err=4.44cm/10.64deg
+Ep 04 [BURN  ] t=26.00s | pin_z= 36.64m | err_xy=468.0cm | tilt=36.0deg | T=284.7N ( 68%) | ekf_err=5.43cm/1.07deg
+Ep 04 [BURN  ] t=27.00s | pin_z= 25.04m | err_xy=283.7cm | tilt=30.1deg | T=270.6N ( 64%) | ekf_err=3.04cm/0.38deg
+Ep 04 [BURN  ] t=28.00s | pin_z= 16.38m | err_xy=971.3cm | tilt=29.2deg | T=274.5N ( 65%) | ekf_err=2.03cm/0.47deg
+Ep 04 [BURN  ] t=29.00s | pin_z= 10.85m | err_xy=1931.4cm | tilt=28.7deg | T=319.6N ( 76%) | ekf_err=3.02cm/0.43deg
+Ep 04 [BURN  ] t=30.00s | pin_z=  9.12m | err_xy=3071.2cm | tilt=13.8deg | T=228.3N ( 54%) | ekf_err=2.04cm/1.14deg
+Ep 04 [BURN  ] t=31.00s | pin_z=  9.23m | err_xy=4020.9cm | tilt=17.9deg | T=227.9N ( 54%) | ekf_err=4.29cm/0.69deg
+Ep 04 [BURN  ] t=32.00s | pin_z=  8.64m | err_xy=4541.5cm | tilt=27.6deg | T=168.0N ( 40%) | ekf_err=3.44cm/0.56deg
+Ep 04 [BURN  ] t=33.00s | pin_z=  4.97m | err_xy=4745.2cm | tilt=13.0deg | T=168.0N ( 40%) | ekf_err=2.38cm/0.87deg
+Ep 04 [BURN  ] t=34.00s | pin_z=  2.19m | err_xy=4833.6cm | tilt= 5.9deg | T=247.2N ( 59%) | ekf_err=1.06cm/0.84deg
+Ep 04 [BURN  ] t=35.00s | pin_z=  1.53m | err_xy=4984.2cm | tilt= 8.4deg | T=227.0N ( 54%) | ekf_err=1.02cm/0.40deg
+Ep 04 [BURN  ] t=36.00s | pin_z=  1.21m | err_xy=5042.6cm | tilt= 8.6deg | T=219.6N ( 52%) | ekf_err=2.41cm/0.89deg
+[FAIL - GROUND IMPACT] Ep 04 @ t=36.01s | err_xy=5042.5cm | tilt=8.50deg | vz=-0.26m/s
+  [GNC Verification] EKF Pos RMS/Max: 3.00/11.38cm | Att Max: 37.06deg | LCVx Max Slack Gap: 20.7112N | Prop Rem: 1.49kg
+Cumulative: 3/4 (75.0%)
+
+================ EPISODE 05 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1118cm, -251cm, 451.85m) | vel=(-86cm/s, 26cm/s, -2.70m/s)
+Ep 05 [FLOP  ] t= 1.00s | pin_z=444.86m | err_xy=1087.6cm | tilt=84.9deg | T=  0.0N (  0%) | ekf_err=7.60cm/0.46deg
+Ep 05 [FLOP  ] t= 2.00s | pin_z=431.90m | err_xy=963.0cm | tilt=88.7deg | T=  0.0N (  0%) | ekf_err=4.20cm/0.32deg
+Ep 05 [FLOP  ] t= 3.00s | pin_z=416.48m | err_xy=825.7cm | tilt=91.9deg | T=  0.0N (  0%) | ekf_err=1.45cm/0.68deg
+Ep 05 [FLOP  ] t= 4.00s | pin_z=400.27m | err_xy=712.7cm | tilt=91.2deg | T=  0.0N (  0%) | ekf_err=2.46cm/0.26deg
+Ep 05 [FLOP  ] t= 5.00s | pin_z=383.80m | err_xy=618.0cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.95cm/0.39deg
+Ep 05 [FLOP  ] t= 6.00s | pin_z=367.21m | err_xy=527.2cm | tilt=90.9deg | T=  0.0N (  0%) | ekf_err=1.55cm/0.47deg
+Ep 05 [FLOP  ] t= 7.00s | pin_z=350.62m | err_xy=447.8cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.11cm/0.76deg
+Ep 05 [FLOP  ] t= 8.00s | pin_z=334.01m | err_xy=378.2cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.59cm/0.59deg
+Ep 05 [FLOP  ] t= 9.00s | pin_z=317.40m | err_xy=311.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.07cm/0.21deg
+Ep 05 [FLOP  ] t=10.00s | pin_z=300.78m | err_xy=250.3cm | tilt=90.9deg | T=  0.0N (  0%) | ekf_err=2.12cm/0.42deg
+Ep 05 [FLOP  ] t=11.00s | pin_z=284.18m | err_xy=202.0cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.78cm/0.33deg
+Ep 05 [FLOP  ] t=12.00s | pin_z=267.56m | err_xy=158.4cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.05cm/0.31deg
+Ep 05 [FLOP  ] t=13.00s | pin_z=250.95m | err_xy=118.4cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.81cm/0.32deg
+Ep 05 [FLOP  ] t=14.00s | pin_z=234.34m | err_xy= 80.6cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.81cm/0.24deg
+Ep 05 [FLOP  ] t=15.00s | pin_z=217.72m | err_xy= 46.7cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.90cm/0.21deg
+Ep 05 [FLOP  ] t=16.00s | pin_z=201.10m | err_xy= 19.9cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.58cm/0.44deg
+Ep 05 [FLOP  ] t=17.00s | pin_z=184.49m | err_xy=  3.8cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.05cm/0.24deg
+Ep 05 [FLOP  ] t=18.00s | pin_z=167.87m | err_xy= 19.9cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.05cm/0.34deg
+Ep 05 [FLOP  ] t=19.00s | pin_z=151.26m | err_xy= 32.2cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.39cm/0.21deg
+Ep 05 [FLOP  ] t=20.00s | pin_z=134.64m | err_xy= 44.0cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.01cm/0.75deg
+Ep 05 [FLOP  ] t=21.00s | pin_z=118.03m | err_xy= 54.3cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.58cm/0.48deg
+Ep 05 [FLOP  ] t=22.00s | pin_z=101.41m | err_xy= 63.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.08cm/0.40deg
+Ep 05 [FLOP  ] t=23.00s | pin_z= 84.80m | err_xy= 70.3cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.34cm/0.58deg
+Ep 05 [FLOP  ] t=24.00s | pin_z= 68.18m | err_xy= 77.0cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.87cm/0.57deg
+  >>> [FAULT INJECTED @ 68.01m: FLAP_ACTUATOR_JAM (idx=1 @ +0.85rad)] Ep 05 @ t=24.01s
+  >>> [AERO/RCS PITCH-UP] Ep 05 @ t=24.27s | pin_z=63.98m | tilt=61.5deg
+  >>> [ABORT GATE @ 59.99m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 05 @ t=24.51s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 05 @ t=24.63s | pin_z=58.00m | tilt=56.6deg | err_xy=432.8cm | vz=-16.63m/s
+Ep 05 [BURN  ] t=25.00s | pin_z= 51.89m | err_xy=604.2cm | tilt=57.1deg | T=289.5N ( 69%) | ekf_err=4.65cm/12.65deg
+Ep 05 [BURN  ] t=26.00s | pin_z= 37.18m | err_xy=570.8cm | tilt=35.7deg | T=290.8N ( 69%) | ekf_err=4.42cm/1.34deg
+Ep 05 [BURN  ] t=27.00s | pin_z= 25.57m | err_xy=211.5cm | tilt=29.1deg | T=273.9N ( 65%) | ekf_err=1.50cm/0.05deg
+Ep 05 [BURN  ] t=28.00s | pin_z= 16.88m | err_xy=792.0cm | tilt=28.2deg | T=283.4N ( 67%) | ekf_err=1.24cm/0.39deg
+Ep 05 [BURN  ] t=29.00s | pin_z= 11.26m | err_xy=1712.9cm | tilt=28.1deg | T=326.5N ( 78%) | ekf_err=1.79cm/0.50deg
+Ep 05 [BURN  ] t=30.00s | pin_z=  9.20m | err_xy=2829.3cm | tilt=20.8deg | T=252.2N ( 60%) | ekf_err=1.92cm/0.42deg
+Ep 05 [BURN  ] t=31.00s | pin_z=  9.11m | err_xy=3862.7cm | tilt=15.0deg | T=246.8N ( 59%) | ekf_err=4.39cm/1.54deg
+Ep 05 [BURN  ] t=32.00s | pin_z=  9.03m | err_xy=4446.6cm | tilt=27.7deg | T=168.0N ( 40%) | ekf_err=2.96cm/0.88deg
+Ep 05 [BURN  ] t=33.00s | pin_z=  5.93m | err_xy=4692.6cm | tilt=15.0deg | T=168.0N ( 40%) | ekf_err=1.62cm/1.11deg
+Ep 05 [BURN  ] t=34.00s | pin_z=  2.45m | err_xy=4828.4cm | tilt= 3.3deg | T=259.0N ( 62%) | ekf_err=2.37cm/1.00deg
+Ep 05 [BURN  ] t=35.00s | pin_z=  1.70m | err_xy=4994.0cm | tilt=10.1deg | T=222.4N ( 53%) | ekf_err=1.87cm/0.85deg
+Ep 05 [BURN  ] t=36.00s | pin_z=  1.37m | err_xy=5049.4cm | tilt= 9.9deg | T=218.0N ( 52%) | ekf_err=1.54cm/0.77deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 05 @ t=36.52s | pad=(50.21m, -0.28m) | pad_err=34.5cm | vz=-0.09m/s | tilt=4.34deg
+  [GNC Verification] EKF Pos RMS/Max: 3.03/24.81cm | Att Max: 40.50deg | LCVx Max Slack Gap: 20.1879N | Prop Rem: 1.43kg
+Cumulative: 4/5 (80.0%)
+
+================ EPISODE 06 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1104cm, 315cm, 448.13m) | vel=(-69cm/s, -22cm/s, -2.82m/s)
+Ep 06 [FLOP  ] t= 1.00s | pin_z=441.05m | err_xy=1104.7cm | tilt=83.4deg | T=  0.0N (  0%) | ekf_err=7.85cm/0.59deg
+Ep 06 [FLOP  ] t= 2.00s | pin_z=428.01m | err_xy=985.0cm | tilt=87.7deg | T=  0.0N (  0%) | ekf_err=3.90cm/1.16deg
+Ep 06 [FLOP  ] t= 3.00s | pin_z=412.52m | err_xy=843.4cm | tilt=92.4deg | T=  0.0N (  0%) | ekf_err=2.94cm/0.45deg
+Ep 06 [FLOP  ] t= 4.00s | pin_z=396.30m | err_xy=730.5cm | tilt=91.1deg | T=  0.0N (  0%) | ekf_err=1.27cm/0.33deg
+Ep 06 [FLOP  ] t= 5.00s | pin_z=379.82m | err_xy=635.9cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.01cm/0.76deg
+Ep 06 [FLOP  ] t= 6.00s | pin_z=363.25m | err_xy=544.4cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.06cm/0.38deg
+Ep 06 [FLOP  ] t= 7.00s | pin_z=346.64m | err_xy=462.5cm | tilt=91.1deg | T=  0.0N (  0%) | ekf_err=1.86cm/0.27deg
+Ep 06 [FLOP  ] t= 8.00s | pin_z=330.04m | err_xy=394.4cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.48cm/0.70deg
+Ep 06 [FLOP  ] t= 9.00s | pin_z=313.43m | err_xy=330.7cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.95cm/0.58deg
+Ep 06 [FLOP  ] t=10.00s | pin_z=296.81m | err_xy=268.4cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.52cm/0.39deg
+Ep 06 [FLOP  ] t=11.00s | pin_z=280.20m | err_xy=213.6cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.52cm/0.39deg
+Ep 06 [FLOP  ] t=12.00s | pin_z=263.59m | err_xy=169.3cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.02cm/0.12deg
+Ep 06 [FLOP  ] t=13.00s | pin_z=246.98m | err_xy=129.6cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.72cm/0.59deg
+Ep 06 [FLOP  ] t=14.00s | pin_z=230.36m | err_xy= 94.4cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.89cm/0.36deg
+Ep 06 [FLOP  ] t=15.00s | pin_z=213.75m | err_xy= 69.4cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.80cm/0.15deg
+Ep 06 [FLOP  ] t=16.00s | pin_z=197.13m | err_xy= 47.7cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.60deg
+Ep 06 [FLOP  ] t=17.00s | pin_z=180.52m | err_xy= 38.1cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.17cm/0.42deg
+Ep 06 [FLOP  ] t=18.00s | pin_z=163.90m | err_xy= 38.6cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.22cm/0.56deg
+Ep 06 [FLOP  ] t=19.00s | pin_z=147.29m | err_xy= 41.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.31deg
+Ep 06 [FLOP  ] t=20.00s | pin_z=130.68m | err_xy= 45.0cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.28cm/0.48deg
+Ep 06 [FLOP  ] t=21.00s | pin_z=114.06m | err_xy= 54.1cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.43cm/0.32deg
+Ep 06 [FLOP  ] t=22.00s | pin_z= 97.44m | err_xy= 63.6cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.93cm/0.49deg
+Ep 06 [FLOP  ] t=23.00s | pin_z= 80.82m | err_xy= 70.9cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.92cm/0.38deg
+  >>> [FAULT INJECTED @ 71.72m: TVC_GIMBAL_LAG (55% slew)] Ep 06 @ t=23.55s
+Ep 06 [FLOP  ] t=24.00s | pin_z= 64.21m | err_xy= 74.6cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=1.28cm/0.22deg
+  >>> [AERO/RCS PITCH-UP] Ep 06 @ t=24.02s | pin_z=63.98m | tilt=89.8deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 06 @ t=24.26s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 06 @ t=24.39s | pin_z=57.97m | tilt=63.7deg | err_xy=84.2cm | vz=-16.78m/s
+Ep 06 [BURN  ] t=25.00s | pin_z= 48.21m | err_xy= 80.0cm | tilt=34.6deg | T=284.7N ( 68%) | ekf_err=4.27cm/0.57deg
+Ep 06 [BURN  ] t=26.00s | pin_z= 34.29m | err_xy=259.3cm | tilt=29.5deg | T=272.0N ( 65%) | ekf_err=2.55cm/0.49deg
+Ep 06 [BURN  ] t=27.00s | pin_z= 23.10m | err_xy=871.5cm | tilt=28.4deg | T=281.3N ( 67%) | ekf_err=1.83cm/0.60deg
+Ep 06 [BURN  ] t=28.00s | pin_z= 14.97m | err_xy=1695.7cm | tilt=28.3deg | T=272.1N ( 65%) | ekf_err=1.45cm/0.24deg
+Ep 06 [BURN  ] t=29.00s | pin_z= 10.11m | err_xy=2712.7cm | tilt=28.0deg | T=304.2N ( 72%) | ekf_err=2.58cm/0.71deg
+Ep 06 [BURN  ] t=30.00s | pin_z=  9.35m | err_xy=3826.3cm | tilt=13.3deg | T=238.2N ( 57%) | ekf_err=2.93cm/1.56deg
+Ep 06 [BURN  ] t=31.00s | pin_z=  9.05m | err_xy=4501.5cm | tilt=28.6deg | T=168.0N ( 40%) | ekf_err=2.13cm/0.50deg
+Ep 06 [BURN  ] t=32.00s | pin_z=  5.70m | err_xy=4785.3cm | tilt=20.8deg | T=168.0N ( 40%) | ekf_err=2.35cm/0.56deg
+Ep 06 [BURN  ] t=33.00s | pin_z=  2.04m | err_xy=4853.4cm | tilt= 4.9deg | T=273.7N ( 65%) | ekf_err=0.88cm/0.54deg
+Ep 06 [BURN  ] t=34.00s | pin_z=  1.26m | err_xy=4971.2cm | tilt= 4.1deg | T=232.3N ( 55%) | ekf_err=1.02cm/0.81deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 06 @ t=34.18s | pad=(49.94m, 0.37m) | pad_err=37.5cm | vz=-0.16m/s | tilt=3.71deg
+  [GNC Verification] EKF Pos RMS/Max: 2.56/9.22cm | Att Max: 1.56deg | LCVx Max Slack Gap: 20.8470N | Prop Rem: 1.65kg
+Cumulative: 5/6 (83.3%)
+
+================ EPISODE 07 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1141cm, -267cm, 452.26m) | vel=(-80cm/s, 22cm/s, -2.30m/s)
+Ep 07 [FLOP  ] t= 1.00s | pin_z=445.61m | err_xy=1120.3cm | tilt=84.0deg | T=  0.0N (  0%) | ekf_err=7.89cm/0.29deg
+Ep 07 [FLOP  ] t= 2.00s | pin_z=432.80m | err_xy=998.1cm | tilt=87.9deg | T=  0.0N (  0%) | ekf_err=3.92cm/0.60deg
+Ep 07 [FLOP  ] t= 3.00s | pin_z=417.41m | err_xy=856.2cm | tilt=92.1deg | T=  0.0N (  0%) | ekf_err=1.58cm/0.58deg
+Ep 07 [FLOP  ] t= 4.00s | pin_z=401.22m | err_xy=740.9cm | tilt=91.3deg | T=  0.0N (  0%) | ekf_err=1.06cm/0.56deg
+Ep 07 [FLOP  ] t= 5.00s | pin_z=384.75m | err_xy=645.1cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.45cm/0.30deg
+Ep 07 [FLOP  ] t= 6.00s | pin_z=368.17m | err_xy=553.5cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.37cm/0.14deg
+Ep 07 [FLOP  ] t= 7.00s | pin_z=351.57m | err_xy=470.7cm | tilt=90.9deg | T=  0.0N (  0%) | ekf_err=0.37cm/0.37deg
+Ep 07 [FLOP  ] t= 8.00s | pin_z=334.97m | err_xy=400.0cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.21cm/0.60deg
+Ep 07 [FLOP  ] t= 9.00s | pin_z=318.36m | err_xy=334.9cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.20cm/0.40deg
+Ep 07 [FLOP  ] t=10.00s | pin_z=301.75m | err_xy=273.9cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.71cm/0.06deg
+Ep 07 [FLOP  ] t=11.00s | pin_z=285.13m | err_xy=220.7cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.31cm/0.49deg
+Ep 07 [FLOP  ] t=12.00s | pin_z=268.52m | err_xy=176.6cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.57cm/0.74deg
+Ep 07 [FLOP  ] t=13.00s | pin_z=251.91m | err_xy=138.5cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.46deg
+Ep 07 [FLOP  ] t=14.00s | pin_z=235.30m | err_xy=101.9cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.90cm/0.42deg
+Ep 07 [FLOP  ] t=15.00s | pin_z=218.68m | err_xy= 67.3cm | tilt=90.8deg | T=  0.0N (  0%) | ekf_err=1.23cm/0.59deg
+Ep 07 [FLOP  ] t=16.00s | pin_z=202.07m | err_xy= 45.2cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.35cm/0.27deg
+Ep 07 [FLOP  ] t=17.00s | pin_z=185.45m | err_xy= 27.0cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.36cm/0.57deg
+Ep 07 [FLOP  ] t=18.00s | pin_z=168.83m | err_xy= 17.2cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.34cm/0.85deg
+Ep 07 [FLOP  ] t=19.00s | pin_z=152.22m | err_xy= 24.0cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.36deg
+Ep 07 [FLOP  ] t=20.00s | pin_z=135.61m | err_xy= 31.0cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.35cm/0.73deg
+Ep 07 [FLOP  ] t=21.00s | pin_z=118.99m | err_xy= 41.4cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=2.17cm/0.44deg
+Ep 07 [FLOP  ] t=22.00s | pin_z=102.37m | err_xy= 51.4cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.26cm/0.21deg
+Ep 07 [FLOP  ] t=23.00s | pin_z= 85.76m | err_xy= 58.3cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=1.17cm/0.23deg
+  >>> [FAULT INJECTED @ 72.73m: FLIGHT_SW_WATCHDOG (0.35s freeze)] Ep 07 @ t=23.79s
+Ep 07 [FLOP  ] t=24.00s | pin_z= 69.13m | err_xy=156.1cm | tilt=91.1deg | T=  0.0N (  0%) | ekf_err=11.24cm/30.94deg
+  >>> [AERO/RCS PITCH-UP] Ep 07 @ t=24.31s | pin_z=63.99m | tilt=85.9deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 07 @ t=24.56s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 07 @ t=24.76s | pin_z=56.72m | tilt=64.8deg | err_xy=445.2cm | vz=-16.85m/s
+Ep 07 [BURN  ] t=25.00s | pin_z= 52.71m | err_xy=509.2cm | tilt=53.7deg | T=278.1N ( 66%) | ekf_err=3.49cm/8.71deg
+Ep 07 [BURN  ] t=26.00s | pin_z= 37.87m | err_xy=409.8cm | tilt=33.8deg | T=272.5N ( 65%) | ekf_err=3.48cm/0.82deg
+Ep 07 [BURN  ] t=27.00s | pin_z= 26.08m | err_xy=226.1cm | tilt=29.0deg | T=277.3N ( 66%) | ekf_err=1.94cm/0.34deg
+Ep 07 [BURN  ] t=28.00s | pin_z= 17.23m | err_xy=922.9cm | tilt=28.5deg | T=277.2N ( 66%) | ekf_err=2.29cm/0.62deg
+Ep 07 [BURN  ] t=29.00s | pin_z= 11.41m | err_xy=1844.8cm | tilt=28.2deg | T=316.6N ( 75%) | ekf_err=3.20cm/0.76deg
+Ep 07 [BURN  ] t=30.00s | pin_z=  9.21m | err_xy=2963.1cm | tilt=20.2deg | T=248.6N ( 59%) | ekf_err=1.43cm/0.88deg
+Ep 07 [BURN  ] t=31.00s | pin_z=  9.20m | err_xy=3963.8cm | tilt=19.5deg | T=239.1N ( 57%) | ekf_err=4.44cm/0.95deg
+Ep 07 [BURN  ] t=32.00s | pin_z=  8.47m | err_xy=4486.7cm | tilt=28.6deg | T=168.0N ( 40%) | ekf_err=1.95cm/1.03deg
+Ep 07 [BURN  ] t=33.00s | pin_z=  4.68m | err_xy=4702.7cm | tilt=16.2deg | T=273.9N ( 65%) | ekf_err=1.38cm/1.29deg
+Ep 07 [BURN  ] t=34.00s | pin_z=  2.23m | err_xy=4911.9cm | tilt= 4.7deg | T=252.3N ( 60%) | ekf_err=1.81cm/1.03deg
+Ep 07 [BURN  ] t=35.00s | pin_z=  2.02m | err_xy=5073.1cm | tilt=11.5deg | T=213.4N ( 51%) | ekf_err=2.08cm/1.05deg
+Ep 07 [BURN  ] t=36.00s | pin_z=  1.95m | err_xy=5098.9cm | tilt=11.7deg | T=200.7N ( 48%) | ekf_err=2.26cm/0.68deg
+
+================ EPISODE 01 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1050cm, -320cm, 750.00m) | vel=(-80cm/s, 25cm/s, -2.50m/s)
+Ep 01 [FLOP  ] t= 1.00s | pin_z=743.18m | err_xy=1045.0cm | tilt=85.8deg | T=  0.0N (  0%) | ekf_err=8.56cm/0.72deg
+Ep 01 [FLOP  ] t= 2.00s | pin_z=730.33m | err_xy=931.4cm | tilt=88.7deg | T=  0.0N (  0%) | ekf_err=4.78cm/0.63deg
+Ep 01 [FLOP  ] t= 3.00s | pin_z=714.94m | err_xy=806.2cm | tilt=91.7deg | T=  0.0N (  0%) | ekf_err=1.14cm/0.68deg
+Ep 01 [FLOP  ] t= 4.00s | pin_z=698.75m | err_xy=701.9cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.32cm/0.33deg
+Ep 01 [FLOP  ] t= 5.00s | pin_z=682.26m | err_xy=607.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.50deg
+Ep 01 [FLOP  ] t= 6.00s | pin_z=665.69m | err_xy=519.0cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.89cm/0.37deg
+Ep 01 [FLOP  ] t= 7.00s | pin_z=649.09m | err_xy=443.6cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.69cm/0.31deg
+Ep 01 [FLOP  ] t= 8.00s | pin_z=632.49m | err_xy=377.8cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.22cm/0.77deg
+Ep 01 [FLOP  ] t= 9.00s | pin_z=615.87m | err_xy=310.7cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.38cm/0.70deg
+Ep 01 [FLOP  ] t=10.00s | pin_z=599.26m | err_xy=254.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.43deg
+Ep 01 [FLOP  ] t=11.00s | pin_z=582.65m | err_xy=205.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.87cm/0.24deg
+Ep 01 [FLOP  ] t=12.00s | pin_z=566.04m | err_xy=160.3cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.69cm/0.16deg
+Ep 01 [FLOP  ] t=13.00s | pin_z=549.42m | err_xy=122.3cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.16deg
+Ep 01 [FLOP  ] t=14.00s | pin_z=532.81m | err_xy= 88.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.35deg
+Ep 01 [FLOP  ] t=15.00s | pin_z=516.19m | err_xy= 55.0cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.59cm/0.54deg
+Ep 01 [FLOP  ] t=16.00s | pin_z=499.58m | err_xy= 29.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.47cm/0.41deg
+Ep 01 [FLOP  ] t=17.00s | pin_z=482.96m | err_xy= 10.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.92cm/0.32deg
+Ep 01 [FLOP  ] t=18.00s | pin_z=466.35m | err_xy= 11.6cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.66cm/0.45deg
+Ep 01 [FLOP  ] t=19.00s | pin_z=449.73m | err_xy= 22.7cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.55deg
+Ep 01 [FLOP  ] t=20.00s | pin_z=433.12m | err_xy= 32.6cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.02cm/0.29deg
+Ep 01 [FLOP  ] t=21.00s | pin_z=416.50m | err_xy= 44.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.92cm/0.35deg
+Ep 01 [FLOP  ] t=22.00s | pin_z=399.88m | err_xy= 54.3cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.94cm/0.18deg
+Ep 01 [FLOP  ] t=23.00s | pin_z=383.27m | err_xy= 59.7cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.25cm/0.57deg
+Ep 01 [FLOP  ] t=24.00s | pin_z=366.65m | err_xy= 66.0cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.59cm/0.59deg
+Ep 01 [FLOP  ] t=25.00s | pin_z=350.04m | err_xy= 72.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.01cm/0.38deg
+Ep 01 [FLOP  ] t=26.00s | pin_z=333.42m | err_xy= 79.4cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.97cm/0.27deg
+Ep 01 [FLOP  ] t=27.00s | pin_z=316.81m | err_xy= 85.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.21cm/0.22deg
+Ep 01 [FLOP  ] t=28.00s | pin_z=300.19m | err_xy= 89.6cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.77cm/0.29deg
+Ep 01 [FLOP  ] t=29.00s | pin_z=283.57m | err_xy= 95.0cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.36deg
+Ep 01 [FLOP  ] t=30.00s | pin_z=266.96m | err_xy= 97.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.26deg
+Ep 01 [FLOP  ] t=31.00s | pin_z=250.34m | err_xy= 96.5cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.78cm/0.62deg
+Ep 01 [FLOP  ] t=32.00s | pin_z=233.73m | err_xy= 96.7cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.36cm/0.21deg
+Ep 01 [FLOP  ] t=33.00s | pin_z=217.11m | err_xy=101.0cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.42deg
+Ep 01 [FLOP  ] t=34.00s | pin_z=200.49m | err_xy=103.7cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.38cm/0.56deg
+Ep 01 [FLOP  ] t=35.00s | pin_z=183.88m | err_xy=102.8cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.05cm/0.41deg
+Ep 01 [FLOP  ] t=36.00s | pin_z=167.26m | err_xy=104.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.59cm/0.18deg
+Ep 01 [FLOP  ] t=37.00s | pin_z=150.65m | err_xy=105.5cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.99cm/0.44deg
+Ep 01 [FLOP  ] t=38.00s | pin_z=134.03m | err_xy=107.9cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.39cm/0.25deg
+Ep 01 [FLOP  ] t=39.00s | pin_z=117.42m | err_xy=109.2cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.78cm/0.43deg
+Ep 01 [FLOP  ] t=40.00s | pin_z=100.80m | err_xy=111.4cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.99cm/0.57deg
+Ep 01 [FLOP  ] t=41.00s | pin_z= 84.18m | err_xy=113.3cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.79cm/0.44deg
+  >>> [FAULT INJECTED @ 73.92m: GPS_GLITCH] Ep 01 @ t=41.62s | ekf_std=2.32m
+Ep 01 [FLOP  ] t=42.00s | pin_z= 67.57m | err_xy=112.9cm | tilt=89.4deg | T=  0.0N (  0%) | ekf_err=1.40cm/0.53deg
+  >>> [AERO/RCS PITCH-UP] Ep 01 @ t=42.22s | pin_z=63.98m | tilt=89.6deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 01 @ t=42.46s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 01 @ t=42.59s | pin_z=57.97m | tilt=64.2deg | err_xy=123.3cm | vz=-16.73m/s
+Ep 01 [BURN  ] t=43.00s | pin_z= 51.32m | err_xy=141.8cm | tilt=39.0deg | T=306.8N ( 73%) | ekf_err=3.36cm/0.96deg
+Ep 01 [BURN  ] t=44.00s | pin_z= 36.98m | err_xy=108.7cm | tilt=30.2deg | T=274.2N ( 65%) | ekf_err=3.11cm/0.40deg
+Ep 01 [BURN  ] t=45.00s | pin_z= 25.30m | err_xy=643.1cm | tilt=28.7deg | T=271.7N ( 65%) | ekf_err=1.47cm/0.46deg
+Ep 01 [BURN  ] t=46.00s | pin_z= 16.64m | err_xy=1397.5cm | tilt=28.4deg | T=271.8N ( 65%) | ekf_err=1.69cm/0.65deg
+Ep 01 [BURN  ] t=47.00s | pin_z= 11.06m | err_xy=2337.8cm | tilt=28.3deg | T=319.9N ( 76%) | ekf_err=2.82cm/0.55deg
+Ep 01 [BURN  ] t=48.00s | pin_z=  9.19m | err_xy=3467.0cm | tilt= 8.7deg | T=341.0N ( 81%) | ekf_err=0.95cm/0.96deg
+Ep 01 [BURN  ] t=49.00s | pin_z=  9.56m | err_xy=4341.4cm | tilt=25.9deg | T=168.0N ( 40%) | ekf_err=4.48cm/0.60deg
+Ep 01 [BURN  ] t=50.00s | pin_z=  7.29m | err_xy=4757.5cm | tilt=26.0deg | T=168.0N ( 40%) | ekf_err=2.93cm/0.28deg
+Ep 01 [BURN  ] t=51.00s | pin_z=  2.58m | err_xy=4855.7cm | tilt= 4.1deg | T=420.0N (100%) | ekf_err=2.92cm/0.27deg
+Ep 01 [BURN  ] t=52.00s | pin_z=  1.61m | err_xy=4860.7cm | tilt=10.0deg | T=210.3N ( 50%) | ekf_err=2.29cm/0.41deg
+Ep 01 [BURN  ] t=53.00s | pin_z=  1.21m | err_xy=4978.8cm | tilt= 3.0deg | T=230.1N ( 55%) | ekf_err=1.21cm/0.57deg
+Ep 01 [BURN  ] t=54.00s | pin_z=  1.20m | err_xy=5075.1cm | tilt= 0.5deg | T=191.7N ( 46%) | ekf_err=1.34cm/0.62deg
+Ep 01 [BURN  ] t=55.00s | pin_z=  1.39m | err_xy=5132.2cm | tilt= 9.6deg | T=210.8N ( 50%) | ekf_err=2.01cm/0.33deg
+Ep 01 [BURN  ] t=56.00s | pin_z=  1.24m | err_xy=5055.0cm | tilt= 1.1deg | T=204.1N ( 49%) | ekf_err=1.20cm/0.52deg
+Ep 01 [BURN  ] t=57.00s | pin_z=  1.20m | err_xy=4933.5cm | tilt= 1.7deg | T=186.8N ( 44%) | ekf_err=1.13cm/0.56deg
+Ep 01 [BURN  ] t=58.00s | pin_z=  1.51m | err_xy=4832.0cm | tilt= 8.7deg | T=209.4N ( 50%) | ekf_err=0.56cm/0.33deg
+Ep 01 [BURN  ] t=59.00s | pin_z=  1.61m | err_xy=4860.7cm | tilt=11.2deg | T=189.0N ( 45%) | ekf_err=1.43cm/0.40deg
+Ep 01 [BURN  ] t=60.00s | pin_z=  1.21m | err_xy=4998.6cm | tilt= 3.8deg | T=218.9N ( 52%) | ekf_err=0.89cm/0.81deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 01 @ t=60.01s | pad=(50.03m, 0.07m) | pad_err=7.2cm | vz=-0.25m/s | tilt=3.76deg
+  [GNC Verification] EKF Pos RMS/Max: 6.34/205.89cm | Att Max: 2.05deg | LCVx Max Slack Gap: 14.0119N | Prop Rem: 0.93kg
+Cumulative: 1/1 (100.0%)
+
+================ EPISODE 02 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1039cm, 297cm, 750.25m) | vel=(-81cm/s, -33cm/s, -1.95m/s)
+Ep 02 [FLOP  ] t= 1.00s | pin_z=743.89m | err_xy=1025.5cm | tilt=86.1deg | T=  0.0N (  0%) | ekf_err=6.86cm/0.83deg
+Ep 02 [FLOP  ] t= 2.00s | pin_z=731.29m | err_xy=914.5cm | tilt=88.9deg | T=  0.0N (  0%) | ekf_err=4.93cm/0.28deg
+Ep 02 [FLOP  ] t= 3.00s | pin_z=716.01m | err_xy=793.7cm | tilt=91.1deg | T=  0.0N (  0%) | ekf_err=1.42cm/0.93deg
+Ep 02 [FLOP  ] t= 4.00s | pin_z=699.83m | err_xy=689.0cm | tilt=91.0deg | T=  0.0N (  0%) | ekf_err=0.90cm/0.35deg
+Ep 02 [FLOP  ] t= 5.00s | pin_z=683.36m | err_xy=600.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.47cm/0.57deg
+Ep 02 [FLOP  ] t= 6.00s | pin_z=666.79m | err_xy=517.6cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.29deg
+Ep 02 [FLOP  ] t= 7.00s | pin_z=650.19m | err_xy=440.9cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.42cm/0.61deg
+Ep 02 [FLOP  ] t= 8.00s | pin_z=633.59m | err_xy=374.3cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.46cm/0.39deg
+Ep 02 [FLOP  ] t= 9.00s | pin_z=616.98m | err_xy=314.7cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.28cm/0.16deg
+Ep 02 [FLOP  ] t=10.00s | pin_z=600.36m | err_xy=257.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.19cm/0.76deg
+Ep 02 [FLOP  ] t=11.00s | pin_z=583.75m | err_xy=205.4cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.57cm/0.25deg
+Ep 02 [FLOP  ] t=12.00s | pin_z=567.14m | err_xy=161.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.58cm/0.45deg
+Ep 02 [FLOP  ] t=13.00s | pin_z=550.52m | err_xy=121.0cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.18cm/0.36deg
+Ep 02 [FLOP  ] t=14.00s | pin_z=533.91m | err_xy= 86.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.09cm/0.53deg
+Ep 02 [FLOP  ] t=15.00s | pin_z=517.29m | err_xy= 54.9cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.23cm/0.23deg
+Ep 02 [FLOP  ] t=16.00s | pin_z=500.68m | err_xy= 29.7cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.80cm/0.65deg
+Ep 02 [FLOP  ] t=17.00s | pin_z=484.06m | err_xy=  5.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.09cm/0.17deg
+Ep 02 [FLOP  ] t=18.00s | pin_z=467.44m | err_xy= 13.9cm | tilt=90.9deg | T=  0.0N (  0%) | ekf_err=1.04cm/0.24deg
+Ep 02 [FLOP  ] t=19.00s | pin_z=450.83m | err_xy= 23.1cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.01cm/0.33deg
+Ep 02 [FLOP  ] t=20.00s | pin_z=434.22m | err_xy= 33.2cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.34cm/0.57deg
+Ep 02 [FLOP  ] t=21.00s | pin_z=417.60m | err_xy= 43.0cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.95cm/0.41deg
+Ep 02 [FLOP  ] t=22.00s | pin_z=400.98m | err_xy= 51.6cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.46cm/0.50deg
+Ep 02 [FLOP  ] t=23.00s | pin_z=384.37m | err_xy= 60.0cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.87cm/0.17deg
+Ep 02 [FLOP  ] t=24.00s | pin_z=367.75m | err_xy= 67.0cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.65cm/0.28deg
+Ep 02 [FLOP  ] t=25.00s | pin_z=351.14m | err_xy= 73.1cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.15cm/0.34deg
+Ep 02 [FLOP  ] t=26.00s | pin_z=334.52m | err_xy= 77.7cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.63cm/0.39deg
+Ep 02 [FLOP  ] t=27.00s | pin_z=317.90m | err_xy= 82.4cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.60cm/0.25deg
+Ep 02 [FLOP  ] t=28.00s | pin_z=301.29m | err_xy= 88.2cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=2.04cm/0.40deg
+Ep 02 [FLOP  ] t=29.00s | pin_z=284.67m | err_xy= 91.6cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.35cm/0.17deg
+Ep 02 [FLOP  ] t=30.00s | pin_z=268.06m | err_xy= 92.3cm | tilt=89.5deg | T=  0.0N (  0%) | ekf_err=1.30cm/0.34deg
+Ep 02 [FLOP  ] t=31.00s | pin_z=251.44m | err_xy= 98.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.88cm/0.13deg
+Ep 02 [FLOP  ] t=32.00s | pin_z=234.82m | err_xy=102.0cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.10cm/0.35deg
+Ep 02 [FLOP  ] t=33.00s | pin_z=218.20m | err_xy=105.5cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.45cm/0.49deg
+Ep 02 [FLOP  ] t=34.00s | pin_z=201.59m | err_xy=106.2cm | tilt=89.5deg | T=  0.0N (  0%) | ekf_err=2.15cm/0.40deg
+Ep 02 [FLOP  ] t=35.00s | pin_z=184.97m | err_xy=109.0cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.62cm/0.37deg
+Ep 02 [FLOP  ] t=36.00s | pin_z=168.35m | err_xy=112.2cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.51deg
+Ep 02 [FLOP  ] t=37.00s | pin_z=151.74m | err_xy=110.9cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.81cm/0.47deg
+Ep 02 [FLOP  ] t=38.00s | pin_z=135.12m | err_xy=112.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.45cm/0.36deg
+Ep 02 [FLOP  ] t=39.00s | pin_z=118.50m | err_xy=113.8cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.08cm/0.31deg
+Ep 02 [FLOP  ] t=40.00s | pin_z=101.89m | err_xy=115.5cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.61cm/0.41deg
+Ep 02 [FLOP  ] t=41.00s | pin_z= 85.27m | err_xy=117.2cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.77cm/0.34deg
+  >>> [FAULT INJECTED @ 75.77m: FLAP_DRIFT] Ep 02 @ t=41.57s | vxy=(-4.86, -5.30)m/s
+Ep 02 [FLOP  ] t=42.00s | pin_z= 68.62m | err_xy=384.5cm | tilt=97.3deg | T=  0.0N (  0%) | ekf_err=11.61cm/33.43deg
+  >>> [AERO/RCS PITCH-UP] Ep 02 @ t=42.29s | pin_z=63.99m | tilt=88.8deg
+  >>> [ABORT GATE @ 59.99m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 02 @ t=42.53s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 02 @ t=42.76s | pin_z=56.22m | tilt=64.9deg | err_xy=773.2cm | vz=-16.94m/s
+Ep 02 [BURN  ] t=43.00s | pin_z= 52.20m | err_xy=861.7cm | tilt=53.5deg | T=276.8N ( 66%) | ekf_err=2.32cm/9.10deg
+Ep 02 [BURN  ] t=44.00s | pin_z= 37.09m | err_xy=830.6cm | tilt=33.9deg | T=321.7N ( 77%) | ekf_err=5.17cm/1.00deg
+Ep 02 [BURN  ] t=45.00s | pin_z= 25.54m | err_xy=367.8cm | tilt=29.1deg | T=272.2N ( 65%) | ekf_err=1.55cm/0.27deg
+Ep 02 [BURN  ] t=46.00s | pin_z= 16.89m | err_xy=585.6cm | tilt=28.4deg | T=274.1N ( 65%) | ekf_err=2.22cm/0.28deg
+Ep 02 [BURN  ] t=47.00s | pin_z= 11.24m | err_xy=1486.1cm | tilt=28.2deg | T=330.7N ( 79%) | ekf_err=3.34cm/0.57deg
+Ep 02 [BURN  ] t=48.00s | pin_z=  9.19m | err_xy=2603.9cm | tilt=20.1deg | T=237.0N ( 56%) | ekf_err=1.18cm/1.12deg
+Ep 02 [BURN  ] t=49.00s | pin_z=  9.00m | err_xy=3680.2cm | tilt= 2.2deg | T=298.5N ( 71%) | ekf_err=2.83cm/0.75deg
+Ep 02 [BURN  ] t=50.00s | pin_z=  9.31m | err_xy=4427.0cm | tilt=26.4deg | T=168.0N ( 40%) | ekf_err=3.39cm/0.71deg
+Ep 02 [BURN  ] t=51.00s | pin_z=  6.70m | err_xy=4760.7cm | tilt=23.3deg | T=168.0N ( 40%) | ekf_err=3.38cm/0.74deg
+Ep 02 [BURN  ] t=52.00s | pin_z=  2.44m | err_xy=4834.5cm | tilt= 4.3deg | T=324.8N ( 77%) | ekf_err=1.31cm/1.25deg
+Ep 02 [BURN  ] t=53.00s | pin_z=  1.42m | err_xy=4933.6cm | tilt= 7.1deg | T=242.7N ( 58%) | ekf_err=1.19cm/0.85deg
+Ep 02 [BURN  ] t=54.00s | pin_z=  1.22m | err_xy=5006.7cm | tilt= 3.3deg | T=168.0N ( 40%) | ekf_err=1.19cm/0.46deg
+Ep 02 [BURN  ] t=55.00s | pin_z=  1.22m | err_xy=5035.9cm | tilt= 2.8deg | T=179.7N ( 43%) | ekf_err=0.81cm/0.78deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 02 @ t=55.35s | pad=(50.43m, 0.38m) | pad_err=57.3cm | vz=-0.06m/s | tilt=2.18deg
+  [GNC Verification] EKF Pos RMS/Max: 3.51/54.77cm | Att Max: 46.42deg | LCVx Max Slack Gap: 21.5285N | Prop Rem: 1.40kg
+Cumulative: 2/2 (100.0%)
+
+================ EPISODE 03 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1185cm, -262cm, 750.33m) | vel=(-94cm/s, 29cm/s, -2.11m/s)
+Ep 03 [FLOP  ] t= 1.00s | pin_z=743.84m | err_xy=1147.7cm | tilt=85.2deg | T=  0.0N (  0%) | ekf_err=7.12cm/0.63deg
+Ep 03 [FLOP  ] t= 2.00s | pin_z=731.14m | err_xy=1018.9cm | tilt=88.5deg | T=  0.0N (  0%) | ekf_err=3.57cm/0.75deg
+Ep 03 [FLOP  ] t= 3.00s | pin_z=715.80m | err_xy=877.2cm | tilt=91.9deg | T=  0.0N (  0%) | ekf_err=0.83cm/0.63deg
+Ep 03 [FLOP  ] t= 4.00s | pin_z=699.63m | err_xy=760.0cm | tilt=91.2deg | T=  0.0N (  0%) | ekf_err=0.77cm/0.72deg
+Ep 03 [FLOP  ] t= 5.00s | pin_z=683.16m | err_xy=661.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.17cm/0.32deg
+Ep 03 [FLOP  ] t= 6.00s | pin_z=666.59m | err_xy=567.0cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.80cm/0.81deg
+Ep 03 [FLOP  ] t= 7.00s | pin_z=649.99m | err_xy=479.9cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.74cm/0.15deg
+Ep 03 [FLOP  ] t= 8.00s | pin_z=633.38m | err_xy=406.8cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.65cm/0.49deg
+Ep 03 [FLOP  ] t= 9.00s | pin_z=616.78m | err_xy=343.5cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.78cm/0.57deg
+Ep 03 [FLOP  ] t=10.00s | pin_z=600.16m | err_xy=279.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.56cm/0.09deg
+Ep 03 [FLOP  ] t=11.00s | pin_z=583.55m | err_xy=221.3cm | tilt=90.9deg | T=  0.0N (  0%) | ekf_err=0.21cm/0.58deg
+Ep 03 [FLOP  ] t=12.00s | pin_z=566.94m | err_xy=176.3cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.48cm/0.56deg
+Ep 03 [FLOP  ] t=13.00s | pin_z=550.33m | err_xy=134.9cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.99cm/0.35deg
+Ep 03 [FLOP  ] t=14.00s | pin_z=533.71m | err_xy= 93.8cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.24cm/0.49deg
+Ep 03 [FLOP  ] t=15.00s | pin_z=517.09m | err_xy= 59.6cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.09cm/0.19deg
+Ep 03 [FLOP  ] t=16.00s | pin_z=500.48m | err_xy= 31.6cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.64cm/0.48deg
+Ep 03 [FLOP  ] t=17.00s | pin_z=483.86m | err_xy= 12.8cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=2.23cm/0.33deg
+Ep 03 [FLOP  ] t=18.00s | pin_z=467.25m | err_xy= 13.8cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.31deg
+Ep 03 [FLOP  ] t=19.00s | pin_z=450.63m | err_xy= 26.6cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.90cm/0.32deg
+Ep 03 [FLOP  ] t=20.00s | pin_z=434.02m | err_xy= 37.3cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.53cm/0.27deg
+Ep 03 [FLOP  ] t=21.00s | pin_z=417.41m | err_xy= 44.8cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=0.74cm/0.38deg
+Ep 03 [FLOP  ] t=22.00s | pin_z=400.78m | err_xy= 56.1cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=0.93cm/0.39deg
+Ep 03 [FLOP  ] t=23.00s | pin_z=384.17m | err_xy= 63.5cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.26cm/0.45deg
+Ep 03 [FLOP  ] t=24.00s | pin_z=367.56m | err_xy= 69.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.74cm/0.53deg
+Ep 03 [FLOP  ] t=25.00s | pin_z=350.94m | err_xy= 76.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.47deg
+Ep 03 [FLOP  ] t=26.00s | pin_z=334.32m | err_xy= 82.3cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=2.07cm/0.36deg
+Ep 03 [FLOP  ] t=27.00s | pin_z=317.71m | err_xy= 83.7cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.82cm/0.73deg
+Ep 03 [FLOP  ] t=28.00s | pin_z=301.09m | err_xy= 88.6cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.02cm/0.53deg
+Ep 03 [FLOP  ] t=29.00s | pin_z=284.48m | err_xy= 94.3cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.48cm/0.36deg
+Ep 03 [FLOP  ] t=30.00s | pin_z=267.86m | err_xy= 96.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.28cm/0.59deg
+Ep 03 [FLOP  ] t=31.00s | pin_z=251.25m | err_xy= 97.2cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=0.85cm/0.42deg
+Ep 03 [FLOP  ] t=32.00s | pin_z=234.63m | err_xy=100.9cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.27cm/0.49deg
+Ep 03 [FLOP  ] t=33.00s | pin_z=218.01m | err_xy=104.7cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.35deg
+Ep 03 [FLOP  ] t=34.00s | pin_z=201.39m | err_xy=107.0cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.62cm/0.37deg
+Ep 03 [FLOP  ] t=35.00s | pin_z=184.78m | err_xy=109.1cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.05cm/0.48deg
+Ep 03 [FLOP  ] t=36.00s | pin_z=168.16m | err_xy=111.8cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.90cm/0.74deg
+Ep 03 [FLOP  ] t=37.00s | pin_z=151.55m | err_xy=114.4cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.25cm/0.69deg
+Ep 03 [FLOP  ] t=38.00s | pin_z=134.93m | err_xy=114.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.45cm/0.30deg
+Ep 03 [FLOP  ] t=39.00s | pin_z=118.32m | err_xy=114.1cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.16cm/0.90deg
+Ep 03 [FLOP  ] t=40.00s | pin_z=101.70m | err_xy=116.6cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.19cm/0.61deg
+Ep 03 [FLOP  ] t=41.00s | pin_z= 85.08m | err_xy=116.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.23cm/0.62deg
+  >>> [FAULT INJECTED @ 71.82m: CHAMBER_PRESSURE_DROP (82%)] Ep 03 @ t=41.80s
+Ep 03 [FLOP  ] t=42.00s | pin_z= 68.47m | err_xy=114.0cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=0.57cm/0.37deg
+  >>> [AERO/RCS PITCH-UP] Ep 03 @ t=42.27s | pin_z=63.99m | tilt=89.6deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 03 @ t=42.52s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 03 @ t=42.64s | pin_z=57.97m | tilt=64.5deg | err_xy=121.0cm | vz=-16.74m/s
+Ep 03 [BURN  ] t=43.00s | pin_z= 52.16m | err_xy=143.9cm | tilt=40.5deg | T=274.5N ( 65%) | ekf_err=2.04cm/1.08deg
+Ep 03 [BURN  ] t=44.00s | pin_z= 37.60m | err_xy= 80.0cm | tilt=30.5deg | T=277.2N ( 66%) | ekf_err=3.31cm/0.26deg
+Ep 03 [BURN  ] t=45.00s | pin_z= 25.79m | err_xy=602.9cm | tilt=28.7deg | T=280.0N ( 67%) | ekf_err=2.01cm/0.39deg
+Ep 03 [BURN  ] t=46.00s | pin_z= 16.95m | err_xy=1346.1cm | tilt=28.4deg | T=278.3N ( 66%) | ekf_err=1.35cm/0.15deg
+Ep 03 [BURN  ] t=47.00s | pin_z= 11.22m | err_xy=2278.7cm | tilt=28.2deg | T=326.7N ( 78%) | ekf_err=1.37cm/0.54deg
+Ep 03 [BURN  ] t=48.00s | pin_z=  9.17m | err_xy=3403.2cm | tilt=12.2deg | T=338.3N ( 81%) | ekf_err=0.66cm/0.79deg
+Ep 03 [BURN  ] t=49.00s | pin_z=  9.57m | err_xy=4303.2cm | tilt=25.4deg | T=168.0N ( 40%) | ekf_err=4.39cm/0.74deg
+Ep 03 [BURN  ] t=50.00s | pin_z=  7.48m | err_xy=4738.3cm | tilt=26.9deg | T=168.0N ( 40%) | ekf_err=4.40cm/0.64deg
+Ep 03 [BURN  ] t=51.00s | pin_z=  2.73m | err_xy=4849.5cm | tilt= 4.9deg | T=344.4N ( 82%) | ekf_err=1.65cm/1.00deg
+Ep 03 [BURN  ] t=52.00s | pin_z=  1.32m | err_xy=4874.8cm | tilt= 8.9deg | T=192.0N ( 46%) | ekf_err=1.37cm/0.49deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 03 @ t=52.72s | pad=(49.62m, -0.03m) | pad_err=38.0cm | vz=-0.18m/s | tilt=2.89deg
+  [GNC Verification] EKF Pos RMS/Max: 2.23/9.04cm | Att Max: 1.91deg | LCVx Max Slack Gap: 19.5076N | Prop Rem: 1.63kg
+Cumulative: 3/3 (100.0%)
+
+================ EPISODE 04 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1076cm, 323cm, 752.12m) | vel=(-96cm/s, -17cm/s, -2.73m/s)
+Ep 04 [FLOP  ] t= 1.00s | pin_z=745.09m | err_xy=1057.6cm | tilt=86.4deg | T=  0.0N (  0%) | ekf_err=6.73cm/0.74deg
+Ep 04 [FLOP  ] t= 2.00s | pin_z=732.14m | err_xy=931.1cm | tilt=89.5deg | T=  0.0N (  0%) | ekf_err=3.10cm/0.06deg
+Ep 04 [FLOP  ] t= 3.00s | pin_z=716.74m | err_xy=798.1cm | tilt=91.6deg | T=  0.0N (  0%) | ekf_err=1.72cm/0.13deg
+Ep 04 [FLOP  ] t= 4.00s | pin_z=700.53m | err_xy=689.2cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.69cm/0.58deg
+Ep 04 [FLOP  ] t= 5.00s | pin_z=684.05m | err_xy=595.1cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.90cm/0.31deg
+Ep 04 [FLOP  ] t= 6.00s | pin_z=667.47m | err_xy=505.7cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=2.08cm/0.07deg
+Ep 04 [FLOP  ] t= 7.00s | pin_z=650.88m | err_xy=427.7cm | tilt=90.8deg | T=  0.0N (  0%) | ekf_err=1.04cm/0.69deg
+Ep 04 [FLOP  ] t= 8.00s | pin_z=634.27m | err_xy=358.6cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=2.10cm/0.29deg
+Ep 04 [FLOP  ] t= 9.00s | pin_z=617.66m | err_xy=292.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.27deg
+Ep 04 [FLOP  ] t=10.00s | pin_z=601.05m | err_xy=232.6cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.06cm/0.32deg
+Ep 04 [FLOP  ] t=11.00s | pin_z=584.44m | err_xy=184.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.20cm/0.54deg
+Ep 04 [FLOP  ] t=12.00s | pin_z=567.82m | err_xy=139.0cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.31cm/0.26deg
+Ep 04 [FLOP  ] t=13.00s | pin_z=551.21m | err_xy=101.1cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.56deg
+Ep 04 [FLOP  ] t=14.00s | pin_z=534.60m | err_xy= 69.6cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.31cm/0.43deg
+Ep 04 [FLOP  ] t=15.00s | pin_z=517.98m | err_xy= 40.2cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.29cm/0.40deg
+Ep 04 [FLOP  ] t=16.00s | pin_z=501.36m | err_xy= 21.8cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.41cm/0.43deg
+Ep 04 [FLOP  ] t=17.00s | pin_z=484.75m | err_xy= 17.4cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.14cm/0.36deg
+Ep 04 [FLOP  ] t=18.00s | pin_z=468.14m | err_xy= 24.1cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=2.00cm/0.05deg
+Ep 04 [FLOP  ] t=19.00s | pin_z=451.52m | err_xy= 35.0cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.05cm/0.47deg
+Ep 04 [FLOP  ] t=20.00s | pin_z=434.90m | err_xy= 46.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.03cm/0.36deg
+Ep 04 [FLOP  ] t=21.00s | pin_z=418.29m | err_xy= 58.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.31cm/0.38deg
+Ep 04 [FLOP  ] t=22.00s | pin_z=401.67m | err_xy= 66.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.59cm/0.44deg
+Ep 04 [FLOP  ] t=23.00s | pin_z=385.06m | err_xy= 73.4cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.70cm/0.57deg
+Ep 04 [FLOP  ] t=24.00s | pin_z=368.44m | err_xy= 80.8cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=2.71cm/0.59deg
+Ep 04 [FLOP  ] t=25.00s | pin_z=351.83m | err_xy= 88.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=2.21cm/0.20deg
+Ep 04 [FLOP  ] t=26.00s | pin_z=335.21m | err_xy= 95.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.50cm/0.41deg
+Ep 04 [FLOP  ] t=27.00s | pin_z=318.59m | err_xy= 99.5cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.36cm/0.54deg
+Ep 04 [FLOP  ] t=28.00s | pin_z=301.98m | err_xy=101.2cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.36cm/0.34deg
+Ep 04 [FLOP  ] t=29.00s | pin_z=285.36m | err_xy=103.6cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.93cm/0.41deg
+Ep 04 [FLOP  ] t=30.00s | pin_z=268.75m | err_xy=106.7cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.07cm/0.30deg
+Ep 04 [FLOP  ] t=31.00s | pin_z=252.13m | err_xy=109.7cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.60cm/0.41deg
+Ep 04 [FLOP  ] t=32.00s | pin_z=235.51m | err_xy=111.0cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.65cm/0.19deg
+Ep 04 [FLOP  ] t=33.00s | pin_z=218.90m | err_xy=113.4cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.52deg
+Ep 04 [FLOP  ] t=34.00s | pin_z=202.28m | err_xy=113.2cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.42cm/0.23deg
+Ep 04 [FLOP  ] t=35.00s | pin_z=185.67m | err_xy=113.2cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.06cm/0.40deg
+Ep 04 [FLOP  ] t=36.00s | pin_z=169.05m | err_xy=115.6cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.26cm/0.34deg
+Ep 04 [FLOP  ] t=37.00s | pin_z=152.43m | err_xy=118.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.90cm/0.57deg
+Ep 04 [FLOP  ] t=38.00s | pin_z=135.82m | err_xy=118.0cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.51cm/0.47deg
+Ep 04 [FLOP  ] t=39.00s | pin_z=119.20m | err_xy=118.1cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.81cm/0.57deg
+Ep 04 [FLOP  ] t=40.00s | pin_z=102.59m | err_xy=117.5cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.73cm/0.49deg
+Ep 04 [FLOP  ] t=41.00s | pin_z= 85.97m | err_xy=118.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.71cm/0.60deg
+Ep 04 [FLOP  ] t=42.00s | pin_z= 69.35m | err_xy=118.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.72cm/0.25deg
+  >>> [FAULT INJECTED @ 64.84m: RCS_THRUSTER_STUCK] Ep 04 @ t=42.27s | tau=(-1.6, +1.6)Nm
+  >>> [AERO/RCS PITCH-UP] Ep 04 @ t=42.32s | pin_z=64.00m | tilt=90.0deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 04 @ t=42.58s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 04 @ t=42.70s | pin_z=57.98m | tilt=46.0deg | err_xy=348.7cm | vz=-16.87m/s
+Ep 04 [BURN  ] t=43.00s | pin_z= 52.92m | err_xy=500.1cm | tilt=55.9deg | T=330.1N ( 79%) | ekf_err=2.82cm/16.39deg
+Ep 04 [BURN  ] t=44.00s | pin_z= 38.12m | err_xy=523.9cm | tilt=37.3deg | T=285.0N ( 68%) | ekf_err=6.22cm/1.76deg
+Ep 04 [BURN  ] t=45.00s | pin_z= 26.16m | err_xy=348.5cm | tilt=30.0deg | T=276.6N ( 66%) | ekf_err=1.05cm/0.51deg
+Ep 04 [BURN  ] t=46.00s | pin_z= 17.15m | err_xy=937.2cm | tilt=28.9deg | T=271.9N ( 65%) | ekf_err=1.15cm/0.78deg
+Ep 04 [BURN  ] t=47.00s | pin_z= 11.27m | err_xy=1860.8cm | tilt=28.4deg | T=334.5N ( 80%) | ekf_err=2.40cm/0.91deg
+Ep 04 [BURN  ] t=48.00s | pin_z=  9.18m | err_xy=2984.5cm | tilt=15.9deg | T=239.5N ( 57%) | ekf_err=1.26cm/1.18deg
+Ep 04 [BURN  ] t=49.00s | pin_z=  9.19m | err_xy=3967.8cm | tilt=17.8deg | T=248.5N ( 59%) | ekf_err=4.53cm/1.07deg
+Ep 04 [BURN  ] t=50.00s | pin_z=  8.97m | err_xy=4506.4cm | tilt=26.1deg | T=168.0N ( 40%) | ekf_err=3.35cm/0.44deg
+Ep 04 [BURN  ] t=51.00s | pin_z=  5.76m | err_xy=4742.8cm | tilt=16.1deg | T=168.0N ( 40%) | ekf_err=3.03cm/1.43deg
+Ep 04 [BURN  ] t=52.00s | pin_z=  2.30m | err_xy=4810.1cm | tilt= 7.7deg | T=287.7N ( 69%) | ekf_err=2.47cm/0.96deg
+Ep 04 [BURN  ] t=53.00s | pin_z=  1.67m | err_xy=4938.7cm | tilt= 7.2deg | T=221.8N ( 53%) | ekf_err=1.91cm/0.59deg
+Ep 04 [BURN  ] t=54.00s | pin_z=  1.31m | err_xy=5039.6cm | tilt= 9.6deg | T=217.1N ( 52%) | ekf_err=0.94cm/0.59deg
+[FAIL - GROUND IMPACT] Ep 04 @ t=54.37s | err_xy=5042.6cm | tilt=9.90deg | vz=-0.22m/s
+  [GNC Verification] EKF Pos RMS/Max: 3.32/47.18cm | Att Max: 38.42deg | LCVx Max Slack Gap: 20.7821N | Prop Rem: 1.45kg
+Cumulative: 3/4 (75.0%)
+
+================ EPISODE 05 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(962cm, -245cm, 748.33m) | vel=(-60cm/s, 38cm/s, -2.59m/s)
+Ep 05 [FLOP  ] t= 1.00s | pin_z=741.45m | err_xy=956.6cm | tilt=84.3deg | T=  0.0N (  0%) | ekf_err=6.69cm/0.40deg
+Ep 05 [FLOP  ] t= 2.00s | pin_z=728.54m | err_xy=853.1cm | tilt=88.0deg | T=  0.0N (  0%) | ekf_err=3.81cm/0.49deg
+Ep 05 [FLOP  ] t= 3.00s | pin_z=713.12m | err_xy=730.7cm | tilt=91.9deg | T=  0.0N (  0%) | ekf_err=1.02cm/0.34deg
+Ep 05 [FLOP  ] t= 4.00s | pin_z=696.91m | err_xy=628.2cm | tilt=91.2deg | T=  0.0N (  0%) | ekf_err=1.62cm/0.41deg
+Ep 05 [FLOP  ] t= 5.00s | pin_z=680.43m | err_xy=545.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.15cm/0.47deg
+Ep 05 [FLOP  ] t= 6.00s | pin_z=663.85m | err_xy=465.5cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.79cm/0.11deg
+Ep 05 [FLOP  ] t= 7.00s | pin_z=647.25m | err_xy=391.7cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.51cm/0.85deg
+Ep 05 [FLOP  ] t= 8.00s | pin_z=630.65m | err_xy=327.2cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.79cm/0.22deg
+Ep 05 [FLOP  ] t= 9.00s | pin_z=614.03m | err_xy=266.8cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=0.89cm/0.48deg
+Ep 05 [FLOP  ] t=10.00s | pin_z=597.42m | err_xy=213.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.56cm/0.33deg
+Ep 05 [FLOP  ] t=11.00s | pin_z=580.81m | err_xy=167.4cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.71cm/0.46deg
+Ep 05 [FLOP  ] t=12.00s | pin_z=564.20m | err_xy=128.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.42cm/0.10deg
+Ep 05 [FLOP  ] t=13.00s | pin_z=547.58m | err_xy= 89.6cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.62cm/0.35deg
+Ep 05 [FLOP  ] t=14.00s | pin_z=530.96m | err_xy= 55.7cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.20deg
+Ep 05 [FLOP  ] t=15.00s | pin_z=514.35m | err_xy= 28.9cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.36cm/0.36deg
+Ep 05 [FLOP  ] t=16.00s | pin_z=497.74m | err_xy= 10.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.61cm/0.64deg
+Ep 05 [FLOP  ] t=17.00s | pin_z=481.12m | err_xy= 18.9cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.11cm/0.72deg
+Ep 05 [FLOP  ] t=18.00s | pin_z=464.51m | err_xy= 27.9cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.06cm/0.13deg
+Ep 05 [FLOP  ] t=19.00s | pin_z=447.89m | err_xy= 39.6cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.00cm/0.49deg
+Ep 05 [FLOP  ] t=20.00s | pin_z=431.27m | err_xy= 52.6cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=0.89cm/0.86deg
+Ep 05 [FLOP  ] t=21.00s | pin_z=414.66m | err_xy= 58.2cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.18cm/0.44deg
+Ep 05 [FLOP  ] t=22.00s | pin_z=398.05m | err_xy= 62.1cm | tilt=89.4deg | T=  0.0N (  0%) | ekf_err=0.57cm/0.53deg
+Ep 05 [FLOP  ] t=23.00s | pin_z=381.42m | err_xy= 74.5cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.94cm/0.21deg
+Ep 05 [FLOP  ] t=24.00s | pin_z=364.81m | err_xy= 82.8cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.96cm/0.09deg
+Ep 05 [FLOP  ] t=25.00s | pin_z=348.19m | err_xy= 85.2cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.21cm/0.38deg
+Ep 05 [FLOP  ] t=26.00s | pin_z=331.58m | err_xy= 91.0cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.01cm/0.64deg
+Ep 05 [FLOP  ] t=27.00s | pin_z=314.96m | err_xy= 96.9cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.51cm/0.13deg
+Ep 05 [FLOP  ] t=28.00s | pin_z=298.35m | err_xy= 99.1cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.92cm/0.52deg
+Ep 05 [FLOP  ] t=29.00s | pin_z=281.73m | err_xy=102.9cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.69cm/0.40deg
+Ep 05 [FLOP  ] t=30.00s | pin_z=265.11m | err_xy=107.2cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.38cm/0.81deg
+Ep 05 [FLOP  ] t=31.00s | pin_z=248.50m | err_xy=108.2cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.75cm/0.51deg
+Ep 05 [FLOP  ] t=32.00s | pin_z=231.88m | err_xy=110.2cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.09cm/0.23deg
+Ep 05 [FLOP  ] t=33.00s | pin_z=215.26m | err_xy=113.3cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.29cm/0.48deg
+Ep 05 [FLOP  ] t=34.00s | pin_z=198.65m | err_xy=115.0cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.71cm/0.07deg
+Ep 05 [FLOP  ] t=35.00s | pin_z=182.03m | err_xy=114.5cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.24deg
+Ep 05 [FLOP  ] t=36.00s | pin_z=165.42m | err_xy=115.7cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=1.39cm/0.72deg
+Ep 05 [FLOP  ] t=37.00s | pin_z=148.80m | err_xy=121.2cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.25cm/0.30deg
+Ep 05 [FLOP  ] t=38.00s | pin_z=132.18m | err_xy=122.5cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.44cm/0.62deg
+Ep 05 [FLOP  ] t=39.00s | pin_z=115.57m | err_xy=119.1cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.94cm/0.76deg
+Ep 05 [FLOP  ] t=40.00s | pin_z= 98.95m | err_xy=119.4cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.94cm/0.63deg
+Ep 05 [FLOP  ] t=41.00s | pin_z= 82.33m | err_xy=121.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.90cm/0.67deg
+  >>> [FAULT INJECTED @ 71.73m: FLAP_ACTUATOR_JAM (idx=1 @ -0.85rad)] Ep 05 @ t=41.64s
+Ep 05 [FLOP  ] t=42.00s | pin_z= 65.68m | err_xy=302.6cm | tilt=97.0deg | T=  0.0N (  0%) | ekf_err=1.19cm/28.46deg
+  >>> [AERO/RCS PITCH-UP] Ep 05 @ t=42.11s | pin_z=63.98m | tilt=84.2deg
+  >>> [ABORT GATE @ 59.99m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 05 @ t=42.35s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 05 @ t=42.57s | pin_z=56.50m | tilt=65.0deg | err_xy=557.1cm | vz=-16.74m/s
+Ep 05 [BURN  ] t=43.00s | pin_z= 49.42m | err_xy=684.0cm | tilt=49.0deg | T=297.9N ( 71%) | ekf_err=4.84cm/6.27deg
+Ep 05 [BURN  ] t=44.00s | pin_z= 35.08m | err_xy=531.5cm | tilt=33.0deg | T=276.1N ( 66%) | ekf_err=5.14cm/0.31deg
+Ep 05 [BURN  ] t=45.00s | pin_z= 23.89m | err_xy=251.1cm | tilt=29.1deg | T=285.3N ( 68%) | ekf_err=3.76cm/0.49deg
+Ep 05 [BURN  ] t=46.00s | pin_z= 15.66m | err_xy=927.4cm | tilt=28.5deg | T=273.0N ( 65%) | ekf_err=1.85cm/0.31deg
+Ep 05 [BURN  ] t=47.00s | pin_z= 10.58m | err_xy=1891.6cm | tilt=28.3deg | T=309.3N ( 74%) | ekf_err=2.13cm/0.16deg
+Ep 05 [BURN  ] t=48.00s | pin_z=  9.09m | err_xy=3033.3cm | tilt=14.2deg | T=219.1N ( 52%) | ekf_err=1.71cm/1.41deg
+Ep 05 [BURN  ] t=49.00s | pin_z=  9.18m | err_xy=3995.1cm | tilt=18.1deg | T=227.4N ( 54%) | ekf_err=4.64cm/0.73deg
+Ep 05 [BURN  ] t=50.00s | pin_z=  8.42m | err_xy=4512.1cm | tilt=28.8deg | T=168.0N ( 40%) | ekf_err=3.13cm/0.55deg
+Ep 05 [BURN  ] t=51.00s | pin_z=  4.53m | err_xy=4706.5cm | tilt=13.2deg | T=330.2N ( 79%) | ekf_err=3.50cm/2.10deg
+Ep 05 [BURN  ] t=52.00s | pin_z=  2.13m | err_xy=4968.2cm | tilt= 6.1deg | T=250.4N ( 60%) | ekf_err=0.78cm/0.63deg
+Ep 05 [BURN  ] t=53.00s | pin_z=  1.77m | err_xy=5153.8cm | tilt=11.4deg | T=223.5N ( 53%) | ekf_err=3.33cm/0.65deg
+Ep 05 [BURN  ] t=54.00s | pin_z=  1.75m | err_xy=5147.2cm | tilt=11.4deg | T=199.5N ( 47%) | ekf_err=2.65cm/0.15deg
+Ep 05 [BURN  ] t=55.00s | pin_z=  1.24m | err_xy=5010.6cm | tilt= 4.4deg | T=235.3N ( 56%) | ekf_err=0.51cm/0.89deg
+Ep 05 [BURN  ] t=56.00s | pin_z=  1.22m | err_xy=4916.4cm | tilt= 1.6deg | T=221.6N ( 53%) | ekf_err=1.93cm/0.31deg
+
+================ EPISODE 01 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1050cm, -320cm, 150.00m) | vel=(-80cm/s, 25cm/s, -2.50m/s)
+Ep 01 [FLOP  ] t= 1.00s | pin_z=143.18m | err_xy=1045.0cm | tilt=85.8deg | T=  0.0N (  0%) | ekf_err=8.56cm/0.72deg
+Ep 01 [FLOP  ] t= 2.00s | pin_z=130.33m | err_xy=931.4cm | tilt=88.7deg | T=  0.0N (  0%) | ekf_err=4.78cm/0.63deg
+Ep 01 [FLOP  ] t= 3.00s | pin_z=114.94m | err_xy=806.2cm | tilt=91.7deg | T=  0.0N (  0%) | ekf_err=1.14cm/0.68deg
+Ep 01 [FLOP  ] t= 4.00s | pin_z= 98.75m | err_xy=701.9cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.32cm/0.33deg
+Ep 01 [FLOP  ] t= 5.00s | pin_z= 82.26m | err_xy=607.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.50deg
+  >>> [FAULT INJECTED @ 73.91m: GPS_GLITCH] Ep 01 @ t=5.51s | ekf_std=2.32m
+Ep 01 [FLOP  ] t= 6.00s | pin_z= 65.69m | err_xy=519.3cm | tilt=90.9deg | T=  0.0N (  0%) | ekf_err=1.15cm/0.52deg
+  >>> [AERO/RCS PITCH-UP] Ep 01 @ t=6.10s | pin_z=63.99m | tilt=90.5deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 01 @ t=6.35s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 01 @ t=6.48s | pin_z=58.00m | tilt=64.8deg | err_xy=474.3cm | vz=-16.76m/s
+Ep 01 [BURN  ] t= 7.00s | pin_z= 49.60m | err_xy=436.9cm | tilt=37.3deg | T=314.1N ( 75%) | ekf_err=4.60cm/0.69deg
+Ep 01 [BURN  ] t= 8.00s | pin_z= 35.63m | err_xy=691.6cm | tilt=30.2deg | T=275.4N ( 66%) | ekf_err=2.83cm/0.25deg
+Ep 01 [BURN  ] t= 9.00s | pin_z= 24.30m | err_xy=1238.0cm | tilt=28.7deg | T=275.5N ( 66%) | ekf_err=1.64cm/0.32deg
+Ep 01 [BURN  ] t=10.00s | pin_z= 15.95m | err_xy=2007.4cm | tilt=28.5deg | T=276.6N ( 66%) | ekf_err=2.70cm/0.51deg
+Ep 01 [BURN  ] t=11.00s | pin_z= 10.71m | err_xy=2967.9cm | tilt=28.5deg | T=312.5N ( 74%) | ekf_err=2.75cm/0.69deg
+Ep 01 [BURN  ] t=12.00s | pin_z=  9.74m | err_xy=4046.9cm | tilt=13.0deg | T=227.8N ( 54%) | ekf_err=3.40cm/1.86deg
+Ep 01 [BURN  ] t=13.00s | pin_z=  9.10m | err_xy=4721.4cm | tilt=28.4deg | T=168.0N ( 40%) | ekf_err=3.33cm/0.66deg
+Ep 01 [BURN  ] t=14.00s | pin_z=  5.27m | err_xy=5035.4cm | tilt=11.3deg | T=168.0N ( 40%) | ekf_err=1.28cm/0.37deg
+Ep 01 [BURN  ] t=15.00s | pin_z=  1.89m | err_xy=5126.9cm | tilt=11.1deg | T=250.4N ( 60%) | ekf_err=1.66cm/0.33deg
+Ep 01 [BURN  ] t=16.00s | pin_z=  1.23m | err_xy=5018.0cm | tilt= 2.0deg | T=229.4N ( 55%) | ekf_err=0.90cm/0.98deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 01 @ t=16.11s | pad=(50.03m, 0.06m) | pad_err=7.0cm | vz=-0.17m/s | tilt=2.44deg
+  [GNC Verification] EKF Pos RMS/Max: 9.64/160.26cm | Att Max: 2.01deg | LCVx Max Slack Gap: 6.7045N | Prop Rem: 1.67kg
+Cumulative: 1/1 (100.0%)
+
+================ EPISODE 02 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(959cm, 291cm, 152.35m) | vel=(-66cm/s, -39cm/s, -2.99m/s)
+Ep 02 [FLOP  ] t= 1.00s | pin_z=145.13m | err_xy=958.4cm | tilt=84.4deg | T=  0.0N (  0%) | ekf_err=7.81cm/0.61deg
+Ep 02 [FLOP  ] t= 2.00s | pin_z=132.05m | err_xy=846.4cm | tilt=88.5deg | T=  0.0N (  0%) | ekf_err=3.67cm/0.52deg
+Ep 02 [FLOP  ] t= 3.00s | pin_z=116.58m | err_xy=720.1cm | tilt=92.1deg | T=  0.0N (  0%) | ekf_err=0.89cm/0.58deg
+Ep 02 [FLOP  ] t= 4.00s | pin_z=100.36m | err_xy=620.3cm | tilt=91.1deg | T=  0.0N (  0%) | ekf_err=1.66cm/0.31deg
+Ep 02 [FLOP  ] t= 5.00s | pin_z= 83.87m | err_xy=538.4cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=0.59cm/0.23deg
+Ep 02 [FLOP  ] t= 6.00s | pin_z= 67.29m | err_xy=455.5cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=0.49cm/0.25deg
+  >>> [FAULT INJECTED @ 64.37m: FLAP_DRIFT] Ep 02 @ t=6.18s | vxy=(-6.21, +5.09)m/s
+  >>> [AERO/RCS PITCH-UP] Ep 02 @ t=6.20s | pin_z=63.97m | tilt=90.9deg
+  >>> [ABORT GATE @ 60.00m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 02 @ t=6.46s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 02 @ t=6.58s | pin_z=57.99m | tilt=39.0deg | err_xy=362.8cm | vz=-17.11m/s
+Ep 02 [BURN  ] t= 7.00s | pin_z= 50.91m | err_xy=476.3cm | tilt=61.7deg | T=297.5N ( 71%) | ekf_err=5.19cm/18.22deg
+Ep 02 [BURN  ] t= 8.00s | pin_z= 35.74m | err_xy=542.9cm | tilt=38.4deg | T=348.9N ( 83%) | ekf_err=5.93cm/2.37deg
+Ep 02 [BURN  ] t= 9.00s | pin_z= 24.22m | err_xy=640.7cm | tilt=29.4deg | T=274.4N ( 65%) | ekf_err=0.91cm/0.71deg
+Ep 02 [BURN  ] t=10.00s | pin_z= 15.88m | err_xy=1324.3cm | tilt=28.5deg | T=278.6N ( 66%) | ekf_err=1.26cm/0.89deg
+Ep 02 [BURN  ] t=11.00s | pin_z= 10.70m | err_xy=2274.0cm | tilt=27.9deg | T=316.5N ( 75%) | ekf_err=3.26cm/0.51deg
+Ep 02 [BURN  ] t=12.00s | pin_z=  9.14m | err_xy=3396.3cm | tilt=12.1deg | T=311.7N ( 74%) | ekf_err=1.36cm/1.26deg
+Ep 02 [BURN  ] t=13.00s | pin_z=  9.53m | err_xy=4282.1cm | tilt=25.5deg | T=168.0N ( 40%) | ekf_err=4.94cm/0.98deg
+Ep 02 [BURN  ] t=14.00s | pin_z=  7.48m | err_xy=4714.7cm | tilt=27.9deg | T=168.0N ( 40%) | ekf_err=2.04cm/0.86deg
+Ep 02 [BURN  ] t=15.00s | pin_z=  2.88m | err_xy=4829.3cm | tilt= 4.4deg | T=394.1N ( 94%) | ekf_err=1.65cm/1.34deg
+Ep 02 [BURN  ] t=16.00s | pin_z=  1.63m | err_xy=4895.9cm | tilt= 9.4deg | T=221.5N ( 53%) | ekf_err=2.88cm/1.48deg
+Ep 02 [BURN  ] t=17.00s | pin_z=  1.25m | err_xy=4994.8cm | tilt= 4.7deg | T=177.0N ( 42%) | ekf_err=1.02cm/0.58deg
+Ep 02 [BURN  ] t=18.00s | pin_z=  1.24m | err_xy=5045.4cm | tilt= 2.7deg | T=204.6N ( 49%) | ekf_err=1.05cm/0.81deg
+Ep 02 [BURN  ] t=19.00s | pin_z=  1.27m | err_xy=5046.1cm | tilt= 9.7deg | T=194.6N ( 46%) | ekf_err=1.95cm/0.77deg
+Ep 02 [BURN  ] t=20.00s | pin_z=  1.24m | err_xy=5007.6cm | tilt=10.2deg | T=168.9N ( 40%) | ekf_err=1.92cm/1.02deg
+Ep 02 [BURN  ] t=21.00s | pin_z=  1.23m | err_xy=5018.2cm | tilt= 2.0deg | T=242.6N ( 58%) | ekf_err=1.25cm/1.11deg
+Ep 02 [BURN  ] t=22.00s | pin_z=  1.72m | err_xy=5047.7cm | tilt=10.4deg | T=194.7N ( 46%) | ekf_err=0.36cm/1.06deg
+Ep 02 [BURN  ] t=23.00s | pin_z=  1.67m | err_xy=5044.3cm | tilt= 9.3deg | T=214.0N ( 51%) | ekf_err=0.82cm/1.01deg
+Ep 02 [BURN  ] t=24.00s | pin_z=  1.22m | err_xy=4988.2cm | tilt= 2.8deg | T=202.4N ( 48%) | ekf_err=2.37cm/1.27deg
+Ep 02 [BURN  ] t=25.00s | pin_z=  1.24m | err_xy=4950.8cm | tilt= 3.7deg | T=214.3N ( 51%) | ekf_err=0.85cm/0.83deg
+Ep 02 [BURN  ] t=26.00s | pin_z=  1.44m | err_xy=4966.6cm | tilt=10.2deg | T=198.8N ( 47%) | ekf_err=0.90cm/0.62deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 02 @ t=26.91s | pad=(49.99m, 0.39m) | pad_err=39.1cm | vz=-0.22m/s | tilt=3.91deg
+  [GNC Verification] EKF Pos RMS/Max: 5.14/56.03cm | Att Max: 52.89deg | LCVx Max Slack Gap: 20.7327N | Prop Rem: 0.65kg
+Cumulative: 2/2 (100.0%)
+
+================ EPISODE 03 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1035cm, -325cm, 147.53m) | vel=(-63cm/s, 39cm/s, -3.06m/s)
+Ep 03 [FLOP  ] t= 1.00s | pin_z=140.26m | err_xy=1042.2cm | tilt=83.8deg | T=  0.0N (  0%) | ekf_err=6.14cm/0.44deg
+Ep 03 [FLOP  ] t= 2.00s | pin_z=127.14m | err_xy=929.0cm | tilt=88.1deg | T=  0.0N (  0%) | ekf_err=3.46cm/0.43deg
+Ep 03 [FLOP  ] t= 3.00s | pin_z=111.64m | err_xy=799.7cm | tilt=92.3deg | T=  0.0N (  0%) | ekf_err=1.79cm/0.65deg
+Ep 03 [FLOP  ] t= 4.00s | pin_z= 95.41m | err_xy=697.6cm | tilt=90.9deg | T=  0.0N (  0%) | ekf_err=0.67cm/0.62deg
+Ep 03 [FLOP  ] t= 5.00s | pin_z= 78.93m | err_xy=610.5cm | tilt=89.5deg | T=  0.0N (  0%) | ekf_err=0.69cm/0.54deg
+  >>> [FAULT INJECTED @ 71.07m: CHAMBER_PRESSURE_DROP (82%)] Ep 03 @ t=5.48s
+  >>> [AERO/RCS PITCH-UP] Ep 03 @ t=5.90s | pin_z=63.98m | tilt=91.0deg
+Ep 03 [FLIP  ] t= 6.00s | pin_z= 62.35m | err_xy=521.4cm | tilt=89.0deg | T=  0.0N (  0%) | ekf_err=1.64cm/0.34deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 03 @ t=6.15s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 03 @ t=6.28s | pin_z=57.91m | tilt=64.9deg | err_xy=490.9cm | vz=-16.75m/s
+Ep 03 [BURN  ] t= 7.00s | pin_z= 46.39m | err_xy=455.3cm | tilt=34.7deg | T=302.0N ( 72%) | ekf_err=4.30cm/0.90deg
+Ep 03 [BURN  ] t= 8.00s | pin_z= 32.89m | err_xy=764.2cm | tilt=29.8deg | T=271.5N ( 65%) | ekf_err=2.59cm/0.35deg
+Ep 03 [BURN  ] t= 9.00s | pin_z= 22.20m | err_xy=1356.9cm | tilt=28.7deg | T=275.7N ( 66%) | ekf_err=2.96cm/0.31deg
+Ep 03 [BURN  ] t=10.00s | pin_z= 14.49m | err_xy=2165.4cm | tilt=28.5deg | T=273.6N ( 65%) | ekf_err=2.87cm/0.71deg
+Ep 03 [BURN  ] t=11.00s | pin_z= 10.07m | err_xy=3171.9cm | tilt=28.4deg | T=259.3N ( 62%) | ekf_err=3.10cm/0.40deg
+Ep 03 [BURN  ] t=12.00s | pin_z=  9.72m | err_xy=4199.2cm | tilt=19.1deg | T=172.9N ( 41%) | ekf_err=4.56cm/1.31deg
+Ep 03 [BURN  ] t=13.00s | pin_z=  8.60m | err_xy=4776.8cm | tilt=26.4deg | T=168.0N ( 40%) | ekf_err=3.86cm/0.49deg
+Ep 03 [BURN  ] t=14.00s | pin_z=  4.42m | err_xy=5026.4cm | tilt= 9.7deg | T=168.0N ( 40%) | ekf_err=2.56cm/0.47deg
+[FAIL - GROUND IMPACT] Ep 03 @ t=14.91s | err_xy=5090.2cm | tilt=9.26deg | vz=-0.97m/s
+  [GNC Verification] EKF Pos RMS/Max: 3.48/8.74cm | Att Max: 1.58deg | LCVx Max Slack Gap: 0.9472N | Prop Rem: 1.78kg
+Cumulative: 2/3 (66.7%)
+
+================ EPISODE 04 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1066cm, 358cm, 150.10m) | vel=(-99cm/s, -22cm/s, -1.99m/s)
+Ep 04 [FLOP  ] t= 1.00s | pin_z=143.69m | err_xy=1056.0cm | tilt=87.7deg | T=  0.0N (  0%) | ekf_err=7.52cm/0.78deg
+Ep 04 [FLOP  ] t= 2.00s | pin_z=131.08m | err_xy=938.6cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=4.60cm/1.10deg
+Ep 04 [FLOP  ] t= 3.00s | pin_z=115.82m | err_xy=824.5cm | tilt=91.1deg | T=  0.0N (  0%) | ekf_err=1.95cm/0.88deg
+Ep 04 [FLOP  ] t= 4.00s | pin_z= 99.65m | err_xy=725.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.42cm/0.56deg
+Ep 04 [FLOP  ] t= 5.00s | pin_z= 83.17m | err_xy=631.1cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.44deg
+  >>> [FAULT INJECTED @ 72.11m: RCS_THRUSTER_STUCK] Ep 04 @ t=5.67s | tau=(-1.6, -1.6)Nm
+Ep 04 [FLOP  ] t= 6.00s | pin_z= 66.59m | err_xy=369.5cm | tilt=94.2deg | T=  0.0N (  0%) | ekf_err=14.75cm/37.66deg
+  >>> [AERO/RCS PITCH-UP] Ep 04 @ t=6.17s | pin_z=63.98m | tilt=75.7deg
+  >>> [ABORT GATE @ 59.99m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 04 @ t=6.41s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 04 @ t=6.62s | pin_z=56.65m | tilt=64.9deg | err_xy=143.9cm | vz=-16.71m/s
+Ep 04 [BURN  ] t= 7.00s | pin_z= 50.28m | err_xy=189.0cm | tilt=53.2deg | T=296.2N ( 71%) | ekf_err=5.94cm/9.99deg
+Ep 04 [BURN  ] t= 8.00s | pin_z= 35.53m | err_xy=119.1cm | tilt=34.0deg | T=319.6N ( 76%) | ekf_err=5.93cm/1.43deg
+Ep 04 [BURN  ] t= 9.00s | pin_z= 24.40m | err_xy=529.7cm | tilt=28.7deg | T=279.4N ( 67%) | ekf_err=1.27cm/0.47deg
+Ep 04 [BURN  ] t=10.00s | pin_z= 16.19m | err_xy=1287.4cm | tilt=28.3deg | T=270.4N ( 64%) | ekf_err=2.63cm/0.24deg
+Ep 04 [BURN  ] t=11.00s | pin_z= 10.97m | err_xy=2217.2cm | tilt=28.1deg | T=314.0N ( 75%) | ekf_err=1.83cm/0.49deg
+Ep 04 [BURN  ] t=12.00s | pin_z=  9.17m | err_xy=3335.4cm | tilt=16.7deg | T=303.7N ( 72%) | ekf_err=2.00cm/0.28deg
+Ep 04 [BURN  ] t=13.00s | pin_z=  9.58m | err_xy=4259.4cm | tilt=24.5deg | T=168.1N ( 40%) | ekf_err=4.93cm/0.67deg
+Ep 04 [BURN  ] t=14.00s | pin_z=  7.69m | err_xy=4710.0cm | tilt=28.6deg | T=168.0N ( 40%) | ekf_err=4.23cm/0.68deg
+Ep 04 [BURN  ] t=15.00s | pin_z=  3.05m | err_xy=4826.2cm | tilt= 2.4deg | T=413.6N ( 98%) | ekf_err=1.21cm/1.53deg
+Ep 04 [BURN  ] t=16.00s | pin_z=  1.62m | err_xy=4882.2cm | tilt= 7.6deg | T=243.4N ( 58%) | ekf_err=1.44cm/1.17deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 04 @ t=16.84s | pad=(49.84m, 0.29m) | pad_err=33.3cm | vz=-0.18m/s | tilt=3.51deg
+  [GNC Verification] EKF Pos RMS/Max: 5.70/48.81cm | Att Max: 41.99deg | LCVx Max Slack Gap: 21.3454N | Prop Rem: 1.60kg
+Cumulative: 3/4 (75.0%)
+
+================ EPISODE 05 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(977cm, -345cm, 148.89m) | vel=(-89cm/s, 34cm/s, -1.97m/s)
+Ep 05 [FLOP  ] t= 1.00s | pin_z=142.52m | err_xy=974.0cm | tilt=86.9deg | T=  0.0N (  0%) | ekf_err=7.96cm/0.43deg
+Ep 05 [FLOP  ] t= 2.00s | pin_z=129.91m | err_xy=860.0cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=4.31cm/0.61deg
+Ep 05 [FLOP  ] t= 3.00s | pin_z=114.65m | err_xy=743.5cm | tilt=90.8deg | T=  0.0N (  0%) | ekf_err=1.65cm/0.46deg
+Ep 05 [FLOP  ] t= 4.00s | pin_z= 98.47m | err_xy=642.3cm | tilt=90.9deg | T=  0.0N (  0%) | ekf_err=0.81cm/0.73deg
+Ep 05 [FLOP  ] t= 5.00s | pin_z= 82.00m | err_xy=553.3cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=0.66cm/0.42deg
+Ep 05 [FLOP  ] t= 6.00s | pin_z= 65.43m | err_xy=469.4cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.45cm/0.56deg
+  >>> [FAULT INJECTED @ 64.77m: FLAP_ACTUATOR_JAM (idx=0 @ +0.85rad)] Ep 05 @ t=6.04s
+  >>> [AERO/RCS PITCH-UP] Ep 05 @ t=6.09s | pin_z=63.99m | tilt=91.1deg
+  >>> [ABORT GATE @ 59.99m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 05 @ t=6.32s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 05 @ t=6.60s | pin_z=55.70m | tilt=63.6deg | err_xy=727.5cm | vz=-16.79m/s
+Ep 05 [BURN  ] t= 7.00s | pin_z= 49.12m | err_xy=834.9cm | tilt=25.8deg | T=361.4N ( 86%) | ekf_err=4.71cm/12.64deg
+Ep 05 [BURN  ] t= 8.00s | pin_z= 34.88m | err_xy=1142.1cm | tilt=25.7deg | T=288.9N ( 69%) | ekf_err=3.50cm/1.74deg
+Ep 05 [BURN  ] t= 9.00s | pin_z= 23.69m | err_xy=1645.0cm | tilt=27.4deg | T=283.8N ( 68%) | ekf_err=2.85cm/0.19deg
+Ep 05 [BURN  ] t=10.00s | pin_z= 15.57m | err_xy=2404.8cm | tilt=28.4deg | T=277.7N ( 66%) | ekf_err=1.85cm/0.59deg
+Ep 05 [BURN  ] t=11.00s | pin_z= 10.51m | err_xy=3365.0cm | tilt=27.3deg | T=249.4N ( 59%) | ekf_err=2.26cm/0.59deg
+Ep 05 [BURN  ] t=12.00s | pin_z=  9.93m | err_xy=4330.0cm | tilt=20.6deg | T=168.0N ( 40%) | ekf_err=4.02cm/1.33deg
+Ep 05 [BURN  ] t=13.00s | pin_z=  8.23m | err_xy=4874.6cm | tilt=22.5deg | T=168.0N ( 40%) | ekf_err=2.95cm/1.00deg
+Ep 05 [BURN  ] t=14.00s | pin_z=  3.65m | err_xy=5120.6cm | tilt=14.1deg | T=416.0N ( 99%) | ekf_err=1.43cm/1.28deg
+Ep 05 [BURN  ] t=15.00s | pin_z=  1.59m | err_xy=5066.8cm | tilt= 5.4deg | T=264.4N ( 63%) | ekf_err=1.22cm/0.46deg
+Ep 05 [BURN  ] t=16.00s | pin_z=  1.21m | err_xy=4914.6cm | tilt= 1.8deg | T=252.6N ( 60%) | ekf_err=1.29cm/0.79deg
+Ep 05 [BURN  ] t=17.00s | pin_z=  1.57m | err_xy=4834.8cm | tilt=10.2deg | T=203.1N ( 48%) | ekf_err=0.42cm/0.32deg
+Ep 05 [BURN  ] t=18.00s | pin_z=  1.42m | err_xy=4906.5cm | tilt= 4.4deg | T=223.0N ( 53%) | ekf_err=1.35cm/0.92deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 05 @ t=18.59s | pad=(49.86m, 0.09m) | pad_err=16.4cm | vz=-0.27m/s | tilt=3.51deg
+  [GNC Verification] EKF Pos RMS/Max: 3.52/10.21cm | Att Max: 42.39deg | LCVx Max Slack Gap: 4.5430N | Prop Rem: 1.42kg
+Cumulative: 4/5 (80.0%)
+
+================ EPISODE 06 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(951cm, 357cm, 152.34m) | vel=(-90cm/s, -39cm/s, -2.98m/s)
+Ep 06 [FLOP  ] t= 1.00s | pin_z=145.11m | err_xy=949.0cm | tilt=87.6deg | T=  0.0N (  0%) | ekf_err=7.64cm/0.67deg
+Ep 06 [FLOP  ] t= 2.00s | pin_z=132.09m | err_xy=834.0cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=3.93cm/0.53deg
+Ep 06 [FLOP  ] t= 3.00s | pin_z=116.68m | err_xy=722.4cm | tilt=90.8deg | T=  0.0N (  0%) | ekf_err=1.36cm/0.51deg
+Ep 06 [FLOP  ] t= 4.00s | pin_z=100.46m | err_xy=622.6cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=2.31cm/0.38deg
+Ep 06 [FLOP  ] t= 5.00s | pin_z= 83.97m | err_xy=534.5cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.95cm/0.51deg
+  >>> [FAULT INJECTED @ 73.60m: TVC_GIMBAL_LAG (55% slew)] Ep 06 @ t=5.63s
+Ep 06 [FLOP  ] t= 6.00s | pin_z= 67.40m | err_xy=455.8cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.14cm/0.52deg
+  >>> [AERO/RCS PITCH-UP] Ep 06 @ t=6.21s | pin_z=63.98m | tilt=90.1deg
+  >>> [ABORT GATE @ 59.99m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 06 @ t=6.45s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 06 @ t=6.58s | pin_z=57.99m | tilt=65.0deg | err_xy=407.6cm | vz=-16.75m/s
+Ep 06 [BURN  ] t= 7.00s | pin_z= 51.18m | err_xy=365.3cm | tilt=38.7deg | T=328.3N ( 78%) | ekf_err=3.46cm/0.87deg
+Ep 06 [BURN  ] t= 8.00s | pin_z= 37.04m | err_xy=554.8cm | tilt=30.1deg | T=283.1N ( 67%) | ekf_err=2.59cm/0.64deg
+Ep 06 [BURN  ] t= 9.00s | pin_z= 25.55m | err_xy=1041.4cm | tilt=28.8deg | T=277.6N ( 66%) | ekf_err=2.73cm/0.17deg
+Ep 06 [BURN  ] t=10.00s | pin_z= 17.03m | err_xy=1754.2cm | tilt=28.4deg | T=269.1N ( 64%) | ekf_err=2.06cm/0.25deg
+Ep 06 [BURN  ] t=11.00s | pin_z= 11.48m | err_xy=2648.7cm | tilt=28.4deg | T=313.8N ( 75%) | ekf_err=1.77cm/0.36deg
+Ep 06 [BURN  ] t=12.00s | pin_z=  9.43m | err_xy=3713.9cm | tilt= 4.8deg | T=349.2N ( 83%) | ekf_err=1.81cm/1.51deg
+Ep 06 [BURN  ] t=13.00s | pin_z=  9.55m | err_xy=4513.4cm | tilt=26.7deg | T=168.0N ( 40%) | ekf_err=4.38cm/1.18deg
+Ep 06 [BURN  ] t=14.00s | pin_z=  6.57m | err_xy=4883.1cm | tilt=19.0deg | T=168.0N ( 40%) | ekf_err=3.37cm/0.15deg
+Ep 06 [BURN  ] t=15.00s | pin_z=  1.97m | err_xy=4963.6cm | tilt= 6.3deg | T=351.5N ( 84%) | ekf_err=1.97cm/0.23deg
+Ep 06 [BURN  ] t=16.00s | pin_z=  1.39m | err_xy=4867.4cm | tilt= 7.2deg | T=233.3N ( 56%) | ekf_err=2.29cm/0.45deg
+Ep 06 [BURN  ] t=17.00s | pin_z=  1.61m | err_xy=4852.4cm | tilt=11.4deg | T=202.1N ( 48%) | ekf_err=2.31cm/0.19deg
+Ep 06 [BURN  ] t=18.00s | pin_z=  1.27m | err_xy=4957.0cm | tilt= 4.1deg | T=223.4N ( 53%) | ekf_err=1.52cm/0.70deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 06 @ t=18.20s | pad=(49.78m, -0.04m) | pad_err=22.2cm | vz=-0.21m/s | tilt=4.03deg
+  [GNC Verification] EKF Pos RMS/Max: 3.44/10.59cm | Att Max: 1.90deg | LCVx Max Slack Gap: 3.9033N | Prop Rem: 1.48kg
+Cumulative: 5/6 (83.3%)
+
+================ EPISODE 07 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1157cm, -271cm, 152.07m) | vel=(-69cm/s, 24cm/s, -3.03m/s)
+Ep 07 [FLOP  ] t= 1.00s | pin_z=144.82m | err_xy=1145.2cm | tilt=83.5deg | T=  0.0N (  0%) | ekf_err=8.13cm/0.69deg
+Ep 07 [FLOP  ] t= 2.00s | pin_z=131.69m | err_xy=1026.4cm | tilt=88.0deg | T=  0.0N (  0%) | ekf_err=3.24cm/0.87deg
+Ep 07 [FLOP  ] t= 3.00s | pin_z=116.20m | err_xy=887.6cm | tilt=91.8deg | T=  0.0N (  0%) | ekf_err=1.75cm/0.91deg
+Ep 07 [FLOP  ] t= 4.00s | pin_z= 99.96m | err_xy=773.5cm | tilt=91.1deg | T=  0.0N (  0%) | ekf_err=1.24cm/0.49deg
+Ep 07 [FLOP  ] t= 5.00s | pin_z= 83.48m | err_xy=677.9cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.44cm/0.76deg
+  >>> [FAULT INJECTED @ 74.80m: FLIGHT_SW_WATCHDOG (0.35s freeze)] Ep 07 @ t=5.53s
+Ep 07 [FLOP  ] t= 6.00s | pin_z= 67.01m | err_xy=711.4cm | tilt=76.3deg | T=  0.0N (  0%) | ekf_err=1.95cm/22.02deg
+  >>> [AERO/RCS PITCH-UP] Ep 07 @ t=6.18s | pin_z=63.97m | tilt=84.4deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 07 @ t=6.42s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 07 @ t=6.54s | pin_z=58.00m | tilt=52.2deg | err_xy=768.8cm | vz=-17.78m/s
+Ep 07 [BURN  ] t= 7.00s | pin_z= 50.09m | err_xy=780.3cm | tilt=28.6deg | T=396.7N ( 94%) | ekf_err=5.47cm/3.75deg
+Ep 07 [BURN  ] t= 8.00s | pin_z= 35.85m | err_xy=1085.2cm | tilt=27.4deg | T=286.2N ( 68%) | ekf_err=3.14cm/0.71deg
+Ep 07 [BURN  ] t= 9.00s | pin_z= 24.49m | err_xy=1651.9cm | tilt=28.3deg | T=284.5N ( 68%) | ekf_err=2.42cm/0.24deg
+Ep 07 [BURN  ] t=10.00s | pin_z= 16.10m | err_xy=2417.3cm | tilt=28.6deg | T=273.8N ( 65%) | ekf_err=2.17cm/0.70deg
+Ep 07 [BURN  ] t=11.00s | pin_z= 10.75m | err_xy=3365.2cm | tilt=27.8deg | T=256.5N ( 61%) | ekf_err=2.11cm/0.67deg
+Ep 07 [BURN  ] t=12.00s | pin_z=  9.90m | err_xy=4323.7cm | tilt=19.8deg | T=168.0N ( 40%) | ekf_err=3.73cm/1.05deg
+Ep 07 [BURN  ] t=13.00s | pin_z=  8.26m | err_xy=4868.4cm | tilt=23.1deg | T=168.0N ( 40%) | ekf_err=2.35cm/0.35deg
+Ep 07 [BURN  ] t=14.00s | pin_z=  3.73m | err_xy=5111.2cm | tilt=13.7deg | T=416.3N ( 99%) | ekf_err=3.73cm/0.60deg
+Ep 07 [BURN  ] t=15.00s | pin_z=  1.61m | err_xy=5065.8cm | tilt= 3.8deg | T=250.2N ( 60%) | ekf_err=2.28cm/0.57deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 07 @ t=15.95s | pad=(49.52m, -0.15m) | pad_err=50.8cm | vz=-0.10m/s | tilt=2.47deg
+  [GNC Verification] EKF Pos RMS/Max: 3.78/10.72cm | Att Max: 31.00deg | LCVx Max Slack Gap: 6.0273N | Prop Rem: 1.68kg
+Cumulative: 6/7 (85.7%)
+
+================ EPISODE 08 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1188cm, 258cm, 150.47m) | vel=(-91cm/s, -15cm/s, -3.04m/s)
+Ep 08 [FLOP  ] t= 1.00s | pin_z=143.20m | err_xy=1154.4cm | tilt=84.6deg | T=  0.0N (  0%) | ekf_err=7.81cm/0.70deg
+Ep 08 [FLOP  ] t= 2.00s | pin_z=130.09m | err_xy=1021.8cm | tilt=88.5deg | T=  0.0N (  0%) | ekf_err=3.21cm/0.88deg
+Ep 08 [FLOP  ] t= 3.00s | pin_z=114.60m | err_xy=874.0cm | tilt=92.1deg | T=  0.0N (  0%) | ekf_err=1.85cm/0.94deg
+Ep 08 [FLOP  ] t= 4.00s | pin_z= 98.37m | err_xy=754.8cm | tilt=91.3deg | T=  0.0N (  0%) | ekf_err=2.31cm/0.49deg
+Ep 08 [FLOP  ] t= 5.00s | pin_z= 81.90m | err_xy=657.2cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=0.75cm/0.35deg
+  >>> [FAULT INJECTED @ 65.81m: GPS_GLITCH] Ep 08 @ t=5.97s | ekf_std=2.32m
+Ep 08 [FLOP  ] t= 6.00s | pin_z= 65.32m | err_xy=562.1cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=2.89cm/0.37deg
+  >>> [AERO/RCS PITCH-UP] Ep 08 @ t=6.08s | pin_z=63.99m | tilt=90.8deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 08 @ t=6.33s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 08 @ t=6.45s | pin_z=57.98m | tilt=64.7deg | err_xy=513.1cm | vz=-16.76m/s
+Ep 08 [BURN  ] t= 7.00s | pin_z= 49.24m | err_xy=467.5cm | tilt=36.4deg | T=317.4N ( 76%) | ekf_err=4.41cm/0.56deg
+
+================ EPISODE 01 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1050cm, -320cm, 300.00m) | vel=(-80cm/s, 25cm/s, -2.50m/s)
+Ep 01 [FLOP  ] t= 1.00s | pin_z=293.18m | err_xy=1045.0cm | tilt=85.8deg | T=  0.0N (  0%) | ekf_err=8.56cm/0.72deg
+Ep 01 [FLOP  ] t= 2.00s | pin_z=280.33m | err_xy=931.4cm | tilt=88.7deg | T=  0.0N (  0%) | ekf_err=4.78cm/0.63deg
+Ep 01 [FLOP  ] t= 3.00s | pin_z=264.94m | err_xy=806.2cm | tilt=91.7deg | T=  0.0N (  0%) | ekf_err=1.14cm/0.68deg
+Ep 01 [FLOP  ] t= 4.00s | pin_z=248.75m | err_xy=701.9cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.32cm/0.33deg
+Ep 01 [FLOP  ] t= 5.00s | pin_z=232.26m | err_xy=607.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.91cm/0.50deg
+Ep 01 [FLOP  ] t= 6.00s | pin_z=215.69m | err_xy=519.0cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.89cm/0.37deg
+Ep 01 [FLOP  ] t= 7.00s | pin_z=199.09m | err_xy=443.6cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.69cm/0.31deg
+Ep 01 [FLOP  ] t= 8.00s | pin_z=182.49m | err_xy=377.8cm | tilt=89.7deg | T=  0.0N (  0%) | ekf_err=1.22cm/0.77deg
+Ep 01 [FLOP  ] t= 9.00s | pin_z=165.87m | err_xy=310.7cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.38cm/0.70deg
+Ep 01 [FLOP  ] t=10.00s | pin_z=149.26m | err_xy=254.8cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.43deg
+Ep 01 [FLOP  ] t=11.00s | pin_z=132.65m | err_xy=205.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.87cm/0.24deg
+Ep 01 [FLOP  ] t=12.00s | pin_z=116.04m | err_xy=160.3cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.69cm/0.16deg
+Ep 01 [FLOP  ] t=13.00s | pin_z= 99.42m | err_xy=122.3cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.16deg
+Ep 01 [FLOP  ] t=14.00s | pin_z= 82.81m | err_xy= 88.3cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=0.76cm/0.35deg
+  >>> [FAULT INJECTED @ 73.90m: GPS_GLITCH] Ep 01 @ t=14.54s | ekf_std=2.32m
+Ep 01 [FLOP  ] t=15.00s | pin_z= 66.19m | err_xy= 55.4cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.04cm/0.55deg
+  >>> [AERO/RCS PITCH-UP] Ep 01 @ t=15.13s | pin_z=64.00m | tilt=90.9deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 01 @ t=15.38s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 01 @ t=15.51s | pin_z=58.00m | tilt=64.9deg | err_xy=35.3cm | vz=-16.70m/s
+Ep 01 [BURN  ] t=16.00s | pin_z= 50.06m | err_xy= 19.8cm | tilt=37.4deg | T=301.3N ( 72%) | ekf_err=4.48cm/0.65deg
+Ep 01 [BURN  ] t=17.00s | pin_z= 35.96m | err_xy=283.5cm | tilt=30.1deg | T=273.1N ( 65%) | ekf_err=2.87cm/0.45deg
+Ep 01 [BURN  ] t=18.00s | pin_z= 24.53m | err_xy=835.8cm | tilt=28.7deg | T=272.7N ( 65%) | ekf_err=1.81cm/0.18deg
+Ep 01 [BURN  ] t=19.00s | pin_z= 16.10m | err_xy=1605.1cm | tilt=28.5deg | T=273.9N ( 65%) | ekf_err=2.85cm/0.43deg
+Ep 01 [BURN  ] t=20.00s | pin_z= 10.79m | err_xy=2562.5cm | tilt=28.3deg | T=321.5N ( 77%) | ekf_err=3.32cm/0.50deg
+Ep 01 [BURN  ] t=21.00s | pin_z=  9.32m | err_xy=3691.4cm | tilt= 0.6deg | T=286.6N ( 68%) | ekf_err=0.98cm/1.37deg
+Ep 01 [BURN  ] t=22.00s | pin_z=  9.51m | err_xy=4494.9cm | tilt=27.4deg | T=168.0N ( 40%) | ekf_err=4.41cm/0.55deg
+Ep 01 [BURN  ] t=23.00s | pin_z=  6.61m | err_xy=4871.0cm | tilt=19.5deg | T=168.0N ( 40%) | ekf_err=3.26cm/0.65deg
+Ep 01 [BURN  ] t=24.00s | pin_z=  2.02m | err_xy=4974.0cm | tilt= 6.9deg | T=346.7N ( 83%) | ekf_err=2.14cm/0.38deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 01 @ t=24.96s | pad=(49.20m, 0.05m) | pad_err=80.6cm | vz=-0.15m/s | tilt=2.21deg
+  [GNC Verification] EKF Pos RMS/Max: 9.92/211.11cm | Att Max: 1.68deg | LCVx Max Slack Gap: 5.0988N | Prop Rem: 1.69kg
+Cumulative: 1/1 (100.0%)
+
+================ EPISODE 02 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(958cm, 371cm, 300.80m) | vel=(-66cm/s, -18cm/s, -2.12m/s)
+Ep 02 [FLOP  ] t= 1.00s | pin_z=294.31m | err_xy=989.0cm | tilt=84.5deg | T=  0.0N (  0%) | ekf_err=6.03cm/0.72deg
+Ep 02 [FLOP  ] t= 2.00s | pin_z=281.58m | err_xy=882.5cm | tilt=88.4deg | T=  0.0N (  0%) | ekf_err=4.58cm/0.57deg
+Ep 02 [FLOP  ] t= 3.00s | pin_z=266.24m | err_xy=756.2cm | tilt=91.5deg | T=  0.0N (  0%) | ekf_err=2.06cm/0.70deg
+Ep 02 [FLOP  ] t= 4.00s | pin_z=250.05m | err_xy=650.4cm | tilt=91.2deg | T=  0.0N (  0%) | ekf_err=0.95cm/0.39deg
+Ep 02 [FLOP  ] t= 5.00s | pin_z=233.58m | err_xy=564.0cm | tilt=89.8deg | T=  0.0N (  0%) | ekf_err=1.30cm/0.59deg
+Ep 02 [FLOP  ] t= 6.00s | pin_z=217.01m | err_xy=480.0cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.72cm/0.76deg
+Ep 02 [FLOP  ] t= 7.00s | pin_z=200.40m | err_xy=402.7cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=0.99cm/0.49deg
+Ep 02 [FLOP  ] t= 8.00s | pin_z=183.80m | err_xy=338.0cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.90cm/0.27deg
+Ep 02 [FLOP  ] t= 9.00s | pin_z=167.19m | err_xy=278.6cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.29cm/0.24deg
+Ep 02 [FLOP  ] t=10.00s | pin_z=150.57m | err_xy=222.3cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=2.60cm/0.42deg
+Ep 02 [FLOP  ] t=11.00s | pin_z=133.96m | err_xy=174.4cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.13cm/0.27deg
+Ep 02 [FLOP  ] t=12.00s | pin_z=117.35m | err_xy=134.7cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.69cm/0.29deg
+Ep 02 [FLOP  ] t=13.00s | pin_z=100.73m | err_xy= 97.4cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.45cm/0.42deg
+Ep 02 [FLOP  ] t=14.00s | pin_z= 84.12m | err_xy= 65.2cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.66cm/0.67deg
+  >>> [FAULT INJECTED @ 69.96m: FLAP_DRIFT] Ep 02 @ t=14.85s | vxy=(+5.26, -5.54)m/s
+Ep 02 [FLOP  ] t=15.00s | pin_z= 67.52m | err_xy=108.2cm | tilt=88.7deg | T=  0.0N (  0%) | ekf_err=1.62cm/47.12deg
+  >>> [AERO/RCS PITCH-UP] Ep 02 @ t=15.21s | pin_z=64.00m | tilt=105.7deg
+  >>> [ABORT GATE @ 59.99m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 02 @ t=15.47s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 02 @ t=15.59s | pin_z=57.99m | tilt=55.3deg | err_xy=482.8cm | vz=-16.92m/s
+Ep 02 [BURN  ] t=16.00s | pin_z= 51.02m | err_xy=622.5cm | tilt=28.2deg | T=340.9N ( 81%) | ekf_err=3.64cm/12.33deg
+Ep 02 [BURN  ] t=17.00s | pin_z= 36.11m | err_xy=944.1cm | tilt=26.1deg | T=297.2N ( 71%) | ekf_err=2.55cm/1.45deg
+Ep 02 [BURN  ] t=18.00s | pin_z= 24.50m | err_xy=1457.6cm | tilt=27.4deg | T=283.3N ( 67%) | ekf_err=1.34cm/0.18deg
+Ep 02 [BURN  ] t=19.00s | pin_z= 16.09m | err_xy=2220.0cm | tilt=28.4deg | T=277.7N ( 66%) | ekf_err=1.05cm/0.63deg
+Ep 02 [BURN  ] t=20.00s | pin_z= 10.80m | err_xy=3171.2cm | tilt=28.3deg | T=292.5N ( 70%) | ekf_err=2.67cm/0.74deg
+Ep 02 [BURN  ] t=21.00s | pin_z=  9.87m | err_xy=4189.1cm | tilt=16.8deg | T=211.5N ( 50%) | ekf_err=5.54cm/1.41deg
+Ep 02 [BURN  ] t=22.00s | pin_z=  8.73m | err_xy=4796.5cm | tilt=25.9deg | T=168.0N ( 40%) | ekf_err=3.47cm/0.80deg
+Ep 02 [BURN  ] t=23.00s | pin_z=  4.52m | err_xy=5082.4cm | tilt=14.4deg | T=231.7N ( 55%) | ekf_err=1.84cm/0.26deg
+Ep 02 [BURN  ] t=24.00s | pin_z=  1.79m | err_xy=5085.9cm | tilt= 8.5deg | T=261.9N ( 62%) | ekf_err=1.47cm/0.50deg
+Ep 02 [BURN  ] t=25.00s | pin_z=  1.21m | err_xy=4947.0cm | tilt= 2.5deg | T=194.1N ( 46%) | ekf_err=1.62cm/1.63deg
+Ep 02 [BURN  ] t=26.00s | pin_z=  1.38m | err_xy=4865.5cm | tilt= 9.4deg | T=208.0N ( 50%) | ekf_err=1.20cm/0.61deg
+Ep 02 [BURN  ] t=27.00s | pin_z=  1.26m | err_xy=4925.6cm | tilt= 4.9deg | T=243.4N ( 58%) | ekf_err=1.51cm/0.62deg
+Ep 02 [BURN  ] t=28.00s | pin_z=  1.20m | err_xy=5044.0cm | tilt= 2.2deg | T=189.7N ( 45%) | ekf_err=0.53cm/1.10deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 02 @ t=28.21s | pad=(50.65m, 0.10m) | pad_err=65.9cm | vz=-0.03m/s | tilt=2.67deg
+  [GNC Verification] EKF Pos RMS/Max: 2.85/8.84cm | Att Max: 50.60deg | LCVx Max Slack Gap: 8.9636N | Prop Rem: 1.37kg
+Cumulative: 2/2 (100.0%)
+
+================ EPISODE 03 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1154cm, -375cm, 301.94m) | vel=(-98cm/s, 33cm/s, -2.50m/s)
+Ep 03 [FLOP  ] t= 1.00s | pin_z=295.11m | err_xy=1141.7cm | tilt=85.9deg | T=  0.0N (  0%) | ekf_err=6.83cm/0.54deg
+Ep 03 [FLOP  ] t= 2.00s | pin_z=282.26m | err_xy=1009.5cm | tilt=89.0deg | T=  0.0N (  0%) | ekf_err=3.56cm/0.44deg
+Ep 03 [FLOP  ] t= 3.00s | pin_z=266.88m | err_xy=869.5cm | tilt=91.9deg | T=  0.0N (  0%) | ekf_err=1.15cm/0.54deg
+Ep 03 [FLOP  ] t= 4.00s | pin_z=250.68m | err_xy=756.3cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.28cm/0.43deg
+Ep 03 [FLOP  ] t= 5.00s | pin_z=234.20m | err_xy=656.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.11cm/0.59deg
+Ep 03 [FLOP  ] t= 6.00s | pin_z=217.63m | err_xy=561.0cm | tilt=90.9deg | T=  0.0N (  0%) | ekf_err=0.78cm/0.60deg
+Ep 03 [FLOP  ] t= 7.00s | pin_z=201.04m | err_xy=479.2cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.87cm/0.41deg
+Ep 03 [FLOP  ] t= 8.00s | pin_z=184.43m | err_xy=407.6cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.87cm/0.41deg
+Ep 03 [FLOP  ] t= 9.00s | pin_z=167.82m | err_xy=342.4cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=2.28cm/0.82deg
+Ep 03 [FLOP  ] t=10.00s | pin_z=151.21m | err_xy=279.0cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.29cm/0.37deg
+Ep 03 [FLOP  ] t=11.00s | pin_z=134.60m | err_xy=226.1cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.19cm/0.37deg
+Ep 03 [FLOP  ] t=12.00s | pin_z=117.98m | err_xy=179.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.27deg
+Ep 03 [FLOP  ] t=13.00s | pin_z=101.37m | err_xy=136.9cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.45cm/0.14deg
+Ep 03 [FLOP  ] t=14.00s | pin_z= 84.76m | err_xy=100.2cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.97cm/0.44deg
+Ep 03 [FLOP  ] t=15.00s | pin_z= 68.14m | err_xy= 68.4cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=2.37cm/0.43deg
+  >>> [FAULT INJECTED @ 67.28m: CHAMBER_PRESSURE_DROP (82%)] Ep 03 @ t=15.05s
+  >>> [AERO/RCS PITCH-UP] Ep 03 @ t=15.25s | pin_z=64.00m | tilt=90.4deg
+  >>> [ABORT GATE @ 59.97m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 03 @ t=15.50s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 03 @ t=15.62s | pin_z=57.99m | tilt=64.8deg | err_xy=45.4cm | vz=-16.70m/s
+Ep 03 [BURN  ] t=16.00s | pin_z= 51.85m | err_xy= 34.6cm | tilt=39.9deg | T=277.5N ( 66%) | ekf_err=1.60cm/0.88deg
+Ep 03 [BURN  ] t=17.00s | pin_z= 37.33m | err_xy=214.2cm | tilt=30.4deg | T=270.3N ( 64%) | ekf_err=3.10cm/0.27deg
+Ep 03 [BURN  ] t=18.00s | pin_z= 25.61m | err_xy=736.4cm | tilt=28.8deg | T=274.8N ( 65%) | ekf_err=2.17cm/0.22deg
+Ep 03 [BURN  ] t=19.00s | pin_z= 16.82m | err_xy=1480.8cm | tilt=28.3deg | T=281.4N ( 67%) | ekf_err=1.19cm/0.74deg
+Ep 03 [BURN  ] t=20.00s | pin_z= 11.16m | err_xy=2415.4cm | tilt=28.3deg | T=327.1N ( 78%) | ekf_err=2.05cm/0.45deg
+Ep 03 [BURN  ] t=21.00s | pin_z=  9.23m | err_xy=3539.4cm | tilt= 7.2deg | T=344.4N ( 82%) | ekf_err=0.64cm/1.38deg
+Ep 03 [BURN  ] t=22.00s | pin_z=  9.61m | err_xy=4403.6cm | tilt=26.2deg | T=168.0N ( 40%) | ekf_err=4.19cm/0.66deg
+Ep 03 [BURN  ] t=23.00s | pin_z=  7.17m | err_xy=4818.7cm | tilt=22.7deg | T=168.0N ( 40%) | ekf_err=2.74cm/0.42deg
+Ep 03 [BURN  ] t=24.00s | pin_z=  2.30m | err_xy=4933.7cm | tilt= 9.1deg | T=344.4N ( 82%) | ekf_err=3.08cm/0.56deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 03 @ t=24.39s | pad=(49.15m, 0.00m) | pad_err=84.9cm | vz=-1.47m/s | tilt=2.45deg
+  [GNC Verification] EKF Pos RMS/Max: 2.78/8.28cm | Att Max: 1.61deg | LCVx Max Slack Gap: 6.7140N | Prop Rem: 1.78kg
+Cumulative: 3/3 (100.0%)
+
+================ EPISODE 04 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(943cm, 251cm, 298.25m) | vel=(-73cm/s, -34cm/s, -2.54m/s)
+Ep 04 [FLOP  ] t= 1.00s | pin_z=291.39m | err_xy=928.5cm | tilt=85.8deg | T=  0.0N (  0%) | ekf_err=7.74cm/0.29deg
+Ep 04 [FLOP  ] t= 2.00s | pin_z=278.52m | err_xy=822.0cm | tilt=88.8deg | T=  0.0N (  0%) | ekf_err=3.67cm/0.46deg
+Ep 04 [FLOP  ] t= 3.00s | pin_z=263.14m | err_xy=706.4cm | tilt=91.6deg | T=  0.0N (  0%) | ekf_err=1.71cm/0.42deg
+Ep 04 [FLOP  ] t= 4.00s | pin_z=246.94m | err_xy=610.3cm | tilt=91.4deg | T=  0.0N (  0%) | ekf_err=1.72cm/0.44deg
+Ep 04 [FLOP  ] t= 5.00s | pin_z=230.46m | err_xy=531.2cm | tilt=89.6deg | T=  0.0N (  0%) | ekf_err=0.84cm/0.50deg
+Ep 04 [FLOP  ] t= 6.00s | pin_z=213.88m | err_xy=450.0cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=2.47cm/0.25deg
+Ep 04 [FLOP  ] t= 7.00s | pin_z=197.28m | err_xy=377.2cm | tilt=90.8deg | T=  0.0N (  0%) | ekf_err=1.65cm/0.57deg
+Ep 04 [FLOP  ] t= 8.00s | pin_z=180.67m | err_xy=316.0cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.66cm/0.24deg
+Ep 04 [FLOP  ] t= 9.00s | pin_z=164.06m | err_xy=259.6cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.23cm/0.08deg
+Ep 04 [FLOP  ] t=10.00s | pin_z=147.45m | err_xy=209.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=0.57cm/1.04deg
+Ep 04 [FLOP  ] t=11.00s | pin_z=130.84m | err_xy=164.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.52cm/0.15deg
+Ep 04 [FLOP  ] t=12.00s | pin_z=114.22m | err_xy=122.8cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=0.85cm/0.14deg
+Ep 04 [FLOP  ] t=13.00s | pin_z= 97.61m | err_xy= 88.4cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.67cm/0.74deg
+Ep 04 [FLOP  ] t=14.00s | pin_z= 80.99m | err_xy= 55.8cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.75cm/0.19deg
+  >>> [FAULT INJECTED @ 67.23m: RCS_THRUSTER_STUCK] Ep 04 @ t=14.83s | tau=(-1.6, -1.6)Nm
+Ep 04 [FLOP  ] t=15.00s | pin_z= 64.37m | err_xy= 77.4cm | tilt=91.2deg | T=  0.0N (  0%) | ekf_err=7.50cm/38.81deg
+  >>> [AERO/RCS PITCH-UP] Ep 04 @ t=15.04s | pin_z=63.99m | tilt=63.6deg
+  >>> [ABORT GATE @ 59.97m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 04 @ t=15.28s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 04 @ t=15.40s | pin_z=57.99m | tilt=55.1deg | err_xy=323.6cm | vz=-16.63m/s
+Ep 04 [BURN  ] t=16.00s | pin_z= 48.28m | err_xy=548.9cm | tilt=50.1deg | T=307.0N ( 73%) | ekf_err=7.04cm/8.34deg
+Ep 04 [BURN  ] t=17.00s | pin_z= 34.28m | err_xy=382.4cm | tilt=32.8deg | T=283.0N ( 67%) | ekf_err=3.26cm/0.71deg
+Ep 04 [BURN  ] t=18.00s | pin_z= 23.33m | err_xy=392.7cm | tilt=28.2deg | T=277.9N ( 66%) | ekf_err=1.90cm/0.82deg
+Ep 04 [BURN  ] t=19.00s | pin_z= 15.40m | err_xy=1141.3cm | tilt=27.9deg | T=268.2N ( 64%) | ekf_err=1.77cm/0.23deg
+Ep 04 [BURN  ] t=20.00s | pin_z= 10.59m | err_xy=2096.2cm | tilt=27.6deg | T=294.0N ( 70%) | ekf_err=1.85cm/0.41deg
+Ep 04 [BURN  ] t=21.00s | pin_z=  9.12m | err_xy=3225.1cm | tilt=18.3deg | T=239.0N ( 57%) | ekf_err=1.19cm/0.52deg
+Ep 04 [BURN  ] t=22.00s | pin_z=  9.39m | err_xy=4156.1cm | tilt=23.7deg | T=230.8N ( 55%) | ekf_err=6.62cm/0.59deg
+Ep 04 [BURN  ] t=23.00s | pin_z=  7.87m | err_xy=4604.4cm | tilt=29.8deg | T=168.0N ( 40%) | ekf_err=4.02cm/0.45deg
+Ep 04 [BURN  ] t=24.00s | pin_z=  3.54m | err_xy=4742.9cm | tilt= 6.5deg | T=360.5N ( 86%) | ekf_err=1.53cm/0.96deg
+Ep 04 [BURN  ] t=25.00s | pin_z=  1.85m | err_xy=4905.1cm | tilt= 5.7deg | T=216.7N ( 52%) | ekf_err=0.85cm/0.44deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 04 @ t=25.89s | pad=(50.16m, 0.03m) | pad_err=16.4cm | vz=-0.21m/s | tilt=5.12deg
+  [GNC Verification] EKF Pos RMS/Max: 3.41/12.46cm | Att Max: 40.72deg | LCVx Max Slack Gap: 21.3111N | Prop Rem: 1.57kg
+Cumulative: 4/4 (100.0%)
+
+================ EPISODE 05 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(906cm, -285cm, 300.91m) | vel=(-77cm/s, 25cm/s, -2.06m/s)
+Ep 05 [FLOP  ] t= 1.00s | pin_z=294.45m | err_xy=901.1cm | tilt=86.7deg | T=  0.0N (  0%) | ekf_err=6.72cm/0.31deg
+Ep 05 [FLOP  ] t= 2.00s | pin_z=281.81m | err_xy=797.7cm | tilt=88.8deg | T=  0.0N (  0%) | ekf_err=4.89cm/0.35deg
+Ep 05 [FLOP  ] t= 3.00s | pin_z=266.51m | err_xy=685.2cm | tilt=91.0deg | T=  0.0N (  0%) | ekf_err=1.43cm/0.41deg
+Ep 05 [FLOP  ] t= 4.00s | pin_z=250.32m | err_xy=586.4cm | tilt=91.1deg | T=  0.0N (  0%) | ekf_err=2.12cm/0.83deg
+Ep 05 [FLOP  ] t= 5.00s | pin_z=233.85m | err_xy=502.4cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.33cm/0.07deg
+Ep 05 [FLOP  ] t= 6.00s | pin_z=217.28m | err_xy=425.9cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=0.40cm/0.62deg
+Ep 05 [FLOP  ] t= 7.00s | pin_z=200.69m | err_xy=355.5cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.10cm/0.51deg
+Ep 05 [FLOP  ] t= 8.00s | pin_z=184.08m | err_xy=290.2cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.39cm/0.53deg
+Ep 05 [FLOP  ] t= 9.00s | pin_z=167.47m | err_xy=233.9cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.69cm/0.65deg
+Ep 05 [FLOP  ] t=10.00s | pin_z=150.86m | err_xy=185.3cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=0.95cm/0.29deg
+Ep 05 [FLOP  ] t=11.00s | pin_z=134.24m | err_xy=141.0cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.33cm/0.28deg
+Ep 05 [FLOP  ] t=12.00s | pin_z=117.63m | err_xy=102.3cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.15cm/0.53deg
+Ep 05 [FLOP  ] t=13.00s | pin_z=101.01m | err_xy= 70.1cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.66cm/0.48deg
+Ep 05 [FLOP  ] t=14.00s | pin_z= 84.40m | err_xy= 44.4cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=2.56cm/0.22deg
+  >>> [FAULT INJECTED @ 75.92m: FLAP_ACTUATOR_JAM (idx=3 @ +0.85rad)] Ep 05 @ t=14.51s
+Ep 05 [FLOP  ] t=15.00s | pin_z= 67.73m | err_xy=274.1cm | tilt=101.6deg | T=  0.0N (  0%) | ekf_err=2.37cm/27.39deg
+  >>> [AERO/RCS PITCH-UP] Ep 05 @ t=15.23s | pin_z=63.98m | tilt=93.3deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 05 @ t=15.47s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 05 @ t=15.73s | pin_z=55.82m | tilt=65.0deg | err_xy=585.5cm | vz=-17.04m/s
+Ep 05 [BURN  ] t=16.00s | pin_z= 51.23m | err_xy=668.5cm | tilt=51.1deg | T=286.5N ( 68%) | ekf_err=2.57cm/7.63deg
+Ep 05 [BURN  ] t=17.00s | pin_z= 36.25m | err_xy=570.2cm | tilt=33.6deg | T=304.8N ( 73%) | ekf_err=5.06cm/0.66deg
+Ep 05 [BURN  ] t=18.00s | pin_z= 24.85m | err_xy=169.0cm | tilt=29.2deg | T=273.8N ( 65%) | ekf_err=2.06cm/0.50deg
+Ep 05 [BURN  ] t=19.00s | pin_z= 16.36m | err_xy=815.2cm | tilt=28.6deg | T=269.0N ( 64%) | ekf_err=0.62cm/0.16deg
+Ep 05 [BURN  ] t=20.00s | pin_z= 10.91m | err_xy=1761.5cm | tilt=28.3deg | T=319.5N ( 76%) | ekf_err=2.72cm/0.43deg
+Ep 05 [BURN  ] t=21.00s | pin_z=  9.13m | err_xy=2898.2cm | tilt=16.1deg | T=228.2N ( 54%) | ekf_err=0.75cm/0.70deg
+Ep 05 [BURN  ] t=22.00s | pin_z=  9.19m | err_xy=3916.0cm | tilt=13.0deg | T=236.2N ( 56%) | ekf_err=3.00cm/1.29deg
+Ep 05 [BURN  ] t=23.00s | pin_z=  8.88m | err_xy=4515.1cm | tilt=28.4deg | T=168.0N ( 40%) | ekf_err=3.34cm/0.76deg
+Ep 05 [BURN  ] t=24.00s | pin_z=  5.42m | err_xy=4735.8cm | tilt=15.7deg | T=168.0N ( 40%) | ekf_err=3.15cm/0.70deg
+Ep 05 [BURN  ] t=25.00s | pin_z=  2.44m | err_xy=4781.0cm | tilt= 7.6deg | T=247.2N ( 59%) | ekf_err=1.97cm/1.05deg
+Ep 05 [BURN  ] t=26.00s | pin_z=  1.65m | err_xy=4914.9cm | tilt= 7.2deg | T=220.7N ( 53%) | ekf_err=1.99cm/0.81deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 05 @ t=26.76s | pad=(49.97m, -0.15m) | pad_err=15.6cm | vz=-0.24m/s | tilt=4.63deg
+  [GNC Verification] EKF Pos RMS/Max: 3.48/25.91cm | Att Max: 40.12deg | LCVx Max Slack Gap: 21.0572N | Prop Rem: 1.52kg
+Cumulative: 5/5 (100.0%)
+
+================ EPISODE 06 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1090cm, 323cm, 298.30m) | vel=(-103cm/s, -37cm/s, -2.05m/s)
+Ep 06 [FLOP  ] t= 1.00s | pin_z=291.85m | err_xy=1060.3cm | tilt=87.2deg | T=  0.0N (  0%) | ekf_err=7.25cm/0.26deg
+Ep 06 [FLOP  ] t= 2.00s | pin_z=279.21m | err_xy=935.1cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=3.04cm/0.58deg
+Ep 06 [FLOP  ] t= 3.00s | pin_z=263.95m | err_xy=814.4cm | tilt=90.9deg | T=  0.0N (  0%) | ekf_err=1.60cm/0.51deg
+Ep 06 [FLOP  ] t= 4.00s | pin_z=247.78m | err_xy=709.1cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=1.64cm/0.60deg
+Ep 06 [FLOP  ] t= 5.00s | pin_z=231.30m | err_xy=611.9cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.70cm/0.10deg
+Ep 06 [FLOP  ] t= 6.00s | pin_z=214.73m | err_xy=524.3cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.45cm/0.42deg
+Ep 06 [FLOP  ] t= 7.00s | pin_z=198.14m | err_xy=448.0cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.96cm/0.34deg
+Ep 06 [FLOP  ] t= 8.00s | pin_z=181.54m | err_xy=380.7cm | tilt=89.9deg | T=  0.0N (  0%) | ekf_err=1.45cm/0.68deg
+Ep 06 [FLOP  ] t= 9.00s | pin_z=164.92m | err_xy=314.8cm | tilt=90.7deg | T=  0.0N (  0%) | ekf_err=1.19cm/0.45deg
+Ep 06 [FLOP  ] t=10.00s | pin_z=148.31m | err_xy=256.8cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.77cm/0.44deg
+Ep 06 [FLOP  ] t=11.00s | pin_z=131.70m | err_xy=204.2cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.19cm/0.33deg
+Ep 06 [FLOP  ] t=12.00s | pin_z=115.08m | err_xy=158.2cm | tilt=90.8deg | T=  0.0N (  0%) | ekf_err=1.28cm/0.45deg
+Ep 06 [FLOP  ] t=13.00s | pin_z= 98.47m | err_xy=122.2cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.04cm/0.70deg
+Ep 06 [FLOP  ] t=14.00s | pin_z= 81.86m | err_xy= 87.6cm | tilt=90.2deg | T=  0.0N (  0%) | ekf_err=1.93cm/0.77deg
+  >>> [FAULT INJECTED @ 65.34m: TVC_GIMBAL_LAG (55% slew)] Ep 06 @ t=15.00s
+Ep 06 [FLOP  ] t=15.00s | pin_z= 65.24m | err_xy= 55.0cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=2.82cm/0.49deg
+  >>> [AERO/RCS PITCH-UP] Ep 06 @ t=15.08s | pin_z=63.97m | tilt=90.3deg
+  >>> [ABORT GATE @ 59.98m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 06 @ t=15.32s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 06 @ t=15.45s | pin_z=57.98m | tilt=64.5deg | err_xy=34.1cm | vz=-16.75m/s
+Ep 06 [BURN  ] t=16.00s | pin_z= 49.19m | err_xy= 18.3cm | tilt=36.4deg | T=295.7N ( 70%) | ekf_err=4.77cm/0.86deg
+Ep 06 [BURN  ] t=17.00s | pin_z= 35.32m | err_xy=291.4cm | tilt=29.9deg | T=271.5N ( 65%) | ekf_err=3.05cm/0.33deg
+Ep 06 [BURN  ] t=18.00s | pin_z= 24.19m | err_xy=830.8cm | tilt=28.7deg | T=276.3N ( 66%) | ekf_err=2.58cm/0.56deg
+Ep 06 [BURN  ] t=19.00s | pin_z= 16.06m | err_xy=1574.6cm | tilt=28.4deg | T=267.1N ( 64%) | ekf_err=2.06cm/0.55deg
+Ep 06 [BURN  ] t=20.00s | pin_z= 10.97m | err_xy=2495.5cm | tilt=28.3deg | T=307.5N ( 73%) | ekf_err=1.86cm/0.49deg
+Ep 06 [BURN  ] t=21.00s | pin_z=  9.27m | err_xy=3590.5cm | tilt= 9.6deg | T=359.0N ( 85%) | ekf_err=1.06cm/1.14deg
+Ep 06 [BURN  ] t=22.00s | pin_z=  9.63m | err_xy=4441.6cm | tilt=26.0deg | T=168.0N ( 40%) | ekf_err=4.76cm/0.85deg
+Ep 06 [BURN  ] t=23.00s | pin_z=  7.00m | err_xy=4843.6cm | tilt=21.0deg | T=168.0N ( 40%) | ekf_err=3.09cm/0.31deg
+Ep 06 [BURN  ] t=24.00s | pin_z=  2.22m | err_xy=4934.7cm | tilt= 9.4deg | T=405.8N ( 97%) | ekf_err=5.02cm/0.40deg
+Ep 06 [BURN  ] t=25.00s | pin_z=  1.67m | err_xy=4815.6cm | tilt= 8.6deg | T=224.9N ( 54%) | ekf_err=0.78cm/1.01deg
+Ep 06 [BURN  ] t=26.00s | pin_z=  1.94m | err_xy=4800.8cm | tilt=11.7deg | T=193.9N ( 46%) | ekf_err=1.83cm/0.89deg
+Ep 06 [BURN  ] t=27.00s | pin_z=  1.50m | err_xy=4924.1cm | tilt= 4.4deg | T=222.8N ( 53%) | ekf_err=0.79cm/0.38deg
+[DIVERT LANDING SUCCESS - ENGINE OFF] Ep 06 @ t=27.61s | pad=(49.92m, -0.03m) | pad_err=8.3cm | vz=-0.22m/s | tilt=4.64deg
+  [GNC Verification] EKF Pos RMS/Max: 2.86/9.12cm | Att Max: 2.36deg | LCVx Max Slack Gap: 5.0749N | Prop Rem: 1.42kg
+Cumulative: 6/6 (100.0%)
+
+================ EPISODE 07 (CLOSED-LOOP ES-EKF -> CHOPSTICK CATCH) ================
+Drop: pos=(1082cm, -286cm, 298.06m) | vel=(-84cm/s, 22cm/s, -2.41m/s)
+Ep 07 [FLOP  ] t= 1.00s | pin_z=291.32m | err_xy=1064.4cm | tilt=85.4deg | T=  0.0N (  0%) | ekf_err=7.23cm/0.64deg
+Ep 07 [FLOP  ] t= 2.00s | pin_z=278.50m | err_xy=945.3cm | tilt=88.6deg | T=  0.0N (  0%) | ekf_err=4.34cm/0.78deg
+Ep 07 [FLOP  ] t= 3.00s | pin_z=263.12m | err_xy=812.2cm | tilt=91.5deg | T=  0.0N (  0%) | ekf_err=2.24cm/0.57deg
+Ep 07 [FLOP  ] t= 4.00s | pin_z=246.93m | err_xy=701.5cm | tilt=90.9deg | T=  0.0N (  0%) | ekf_err=0.80cm/0.47deg
+Ep 07 [FLOP  ] t= 5.00s | pin_z=230.45m | err_xy=608.2cm | tilt=90.3deg | T=  0.0N (  0%) | ekf_err=0.87cm/0.38deg
+Ep 07 [FLOP  ] t= 6.00s | pin_z=213.88m | err_xy=520.4cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.13cm/0.44deg
+Ep 07 [FLOP  ] t= 7.00s | pin_z=197.28m | err_xy=441.3cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=1.12cm/0.24deg
+Ep 07 [FLOP  ] t= 8.00s | pin_z=180.68m | err_xy=371.9cm | tilt=90.1deg | T=  0.0N (  0%) | ekf_err=1.89cm/0.66deg
+Ep 07 [FLOP  ] t= 9.00s | pin_z=164.06m | err_xy=307.9cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=1.58cm/0.69deg
+Ep 07 [FLOP  ] t=10.00s | pin_z=147.45m | err_xy=249.2cm | tilt=90.6deg | T=  0.0N (  0%) | ekf_err=0.75cm/0.38deg
+Ep 07 [FLOP  ] t=11.00s | pin_z=130.84m | err_xy=197.1cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=0.41cm/0.09deg
+Ep 07 [FLOP  ] t=12.00s | pin_z=114.23m | err_xy=154.4cm | tilt=90.0deg | T=  0.0N (  0%) | ekf_err=1.47cm/0.54deg
+Ep 07 [FLOP  ] t=13.00s | pin_z= 97.61m | err_xy=114.2cm | tilt=90.5deg | T=  0.0N (  0%) | ekf_err=2.18cm/0.40deg
+Ep 07 [FLOP  ] t=14.00s | pin_z= 81.00m | err_xy= 79.7cm | tilt=90.4deg | T=  0.0N (  0%) | ekf_err=1.22cm/0.50deg
+  >>> [FAULT INJECTED @ 74.55m: FLIGHT_SW_WATCHDOG (0.35s freeze)] Ep 07 @ t=14.39s
+Ep 07 [FLOP  ] t=15.00s | pin_z= 64.51m | err_xy=255.1cm | tilt=73.6deg | T=  0.0N (  0%) | ekf_err=1.26cm/17.49deg
+  >>> [AERO/RCS PITCH-UP] Ep 07 @ t=15.03s | pin_z=63.98m | tilt=85.1deg
+  >>> [ABORT GATE @ 60.00m -> DIVERT TO 50m PAD | ARMS FULL OPEN] Ep 07 @ t=15.27s | reason=FORCED_CLI_ABORT
+  >>> [MPV OPEN - IGNITION] Ep 07 @ t=15.39s | pin_z=58.00m | tilt=52.7deg | err_xy=340.0cm | vz=-17.48m/s
+Ep 07 [BURN  ] t=16.00s | pin_z= 47.93m | err_xy=404.1cm | tilt=27.3deg | T=291.3N ( 69%) | ekf_err=5.47cm/2.45deg
+Ep 07 [BURN  ] t=17.00s | pin_z= 33.96m | err_xy=723.2cm | tilt=27.5deg | T=281.1N ( 67%) | ekf_err=2.96cm/0.55deg
+Ep 07 [BURN  ] t=18.00s | pin_z= 22.98m | err_xy=1317.9cm | tilt=28.3deg | T=275.7N ( 66%) | ekf_err=1.05cm/0.33deg
+Ep 07 [BURN  ] t=19.00s | pin_z= 15.04m | err_xy=2117.2cm | tilt=28.3deg | T=279.1N ( 66%) | ekf_err=1.68cm/0.78deg
+Ep 07 [BURN  ] t=20.00s | pin_z= 10.32m | err_xy=3104.5cm | tilt=28.4deg | T=283.8N ( 68%) | ekf_err=1.70cm/0.44deg
+Ep 07 [BURN  ] t=21.00s | pin_z=  9.80m | err_xy=4151.6cm | tilt=17.2deg | T=228.0N ( 54%) | ekf_err=3.36cm/1.35deg
+Ep 07 [BURN  ] t=22.00s | pin_z=  8.71m | err_xy=4767.6cm | tilt=27.3deg | T=168.0N ( 40%) | ekf_err=4.89cm/1.15deg
+Ep 07 [BURN  ] t=23.00s | pin_z=  4.50m | err_xy=5046.0cm | tilt=10.4deg | T=168.0N ( 40%) | ekf_err=1.28cm/0.41deg
+Ep 07 [BURN  ] t=24.00s | pin_z=  1.61m | err_xy=5096.0cm | tilt=11.1deg | T=237.0N ( 56%) | ekf_err=3.27cm/0.32deg
+Ep 07 [BURN  ] t=25.00s | pin_z=  1.21m | err_xy=4973.9cm | tilt= 0.9deg | T=214.3N ( 51%) | ekf_err=1.64cm/0.86deg
+Ep 07 [BURN  ] t=26.00s | pin_z=  1.36m | err_xy=4853.2cm | tilt= 6.2deg | T=229.1N ( 55%) | ekf_err=0.60cm/0.47deg
+Ep 07 [BURN  ] t=27.00s | pin_z=  1.69m | err_xy=4833.8cm | tilt=11.3deg | T=194.5N ( 46%) | ekf_err=1.27cm/0.28deg
+Ep 07 [BURN  ] t=28.00s | pin_z=  1.32m | err_xy=4959.4cm | tilt= 3.2deg | T=208.4N ( 50%) | ekf_err=1.00cm/0.71deg
+
+
+==================================================================================
+MONTE CARLO TRAJECTORY & CONTROL AUDIT (5 RUNS | PASS: 5/5 = 100.0%)
+==================================================================================
+Unique Initial Drop States : 5/5
+Drop X0  : [+966.7, +1233.5] cm | std =  87.4 cm
+Drop Y0  : [-319.8, +355.0] cm | std = 313.5 cm
+Drop Z0  : [597.56, 600.98] m  | std = 115.0 cm
+----------------------------------------------------------------------------------
+At Z= 450.8m (75% alt) : std_xy=( 26.9,  78.4) cm | std_T=  0.0 N | std_TVC=(0.00, 0.00) deg
+At Z= 301.9m (50% alt) : std_xy=( 10.2,   7.5) cm | std_T=  0.0 N | std_TVC=(0.00, 0.00) deg
+At Z= 152.9m (25% alt) : std_xy=(  9.5,  18.3) cm | std_T=  0.0 N | std_TVC=(0.00, 0.00) deg
+At Z=  63.6m (10% alt) : std_xy=( 72.4,  37.6) cm | std_T=  0.0 N | std_TVC=(0.00, 0.00) deg
+Pairwise 3D Trajectory RMS Diff : min=288.5 cm | mean=911.1 cm | max=1637.8 cm
+----------------------------------------------------------------------------------
+Final Pin X : [+4976.6, +5041.8] cm | std = 24.87 cm
+Final Pin Y : [ -5.0, +41.6] cm | std = 18.39 cm
+Final Pin Z : [ 1.201,  1.209] m  | std = 0.30 cm
+Verdict     : GENUINE STOCHASTIC CLOSED-LOOP RUNS (NO REPLAY)
+==================================================================================
+Saved 50-run trajectory overlay plot -> mc_50_trajectories.png
+
+==================================================================================
+MONTE CARLO TRAJECTORY & CONTROL AUDIT (6 RUNS | PASS: 5/6 = 83.3%)
+==================================================================================
+Unique Initial Drop States : 6/6
+Drop X0  : [+1013.3, +1196.4] cm | std =  60.1 cm
+Drop Y0  : [-319.8, +366.8] cm | std = 303.5 cm
+Drop Z0  : [448.17, 451.89] m  | std = 115.2 cm
+----------------------------------------------------------------------------------
+At Z= 338.6m (75% alt) : std_xy=( 28.9, 123.1) cm | std_T=  0.0 N | std_TVC=(0.00, 0.00) deg
+At Z= 227.1m (50% alt) : std_xy=( 14.6,  35.5) cm | std_T=  0.0 N | std_TVC=(0.00, 0.00) deg
+At Z= 115.5m (25% alt) : std_xy=(  9.3,   6.3) cm | std_T=  0.0 N | std_TVC=(0.00, 0.00) deg
+At Z=  48.6m (10% alt) : std_xy=(222.0, 242.9) cm | std_T=  6.2 N | std_TVC=(0.44, 0.42) deg
+Pairwise 3D Trajectory RMS Diff : min=112.1 cm | mean=924.4 cm | max=1964.7 cm
+----------------------------------------------------------------------------------
+Final Pin X : [+4847.3, +5042.4] cm | std = 63.12 cm
+Final Pin Y : [-30.3, +40.2] cm | std = 23.76 cm
+Final Pin Z : [ 1.208,  1.224] m  | std = 0.55 cm
+Verdict     : GENUINE STOCHASTIC CLOSED-LOOP RUNS (NO REPLAY)
+==================================================================================
+Saved 50-run trajectory overlay plot -> mc_50_trajectories.png
+
+==================================================================================
+MONTE CARLO TRAJECTORY & CONTROL AUDIT (6 RUNS | PASS: 6/6 = 100.0%)
+==================================================================================
+Unique Initial Drop States : 6/6
+Drop X0  : [+944.0, +1192.7] cm | std =  88.1 cm
+Drop Y0  : [-374.9, +370.5] cm | std = 323.7 cm
+Drop Z0  : [298.29, 301.98] m  | std = 136.6 cm
+----------------------------------------------------------------------------------
+At Z= 226.1m (75% alt) : std_xy=( 47.5, 169.2) cm | std_T=  0.0 N | std_TVC=(0.00, 0.00) deg
+At Z= 152.0m (50% alt) : std_xy=( 32.6,  87.3) cm | std_T=  0.0 N | std_TVC=(0.00, 0.00) deg
+At Z=  78.0m (25% alt) : std_xy=( 21.9,  35.9) cm | std_T=  0.0 N | std_TVC=(0.00, 0.00) deg
+At Z=  33.6m (10% alt) : std_xy=(435.8, 214.9) cm | std_T=  4.5 N | std_TVC=(0.43, 0.20) deg
+Pairwise 3D Trajectory RMS Diff : min=441.8 cm | mean=1265.8 cm | max=2512.6 cm
+----------------------------------------------------------------------------------
+Final Pin X : [+4916.3, +5066.3] cm | std = 51.63 cm
+Final Pin Y : [-14.3, +10.0] cm | std = 7.56 cm
+Final Pin Z : [ 1.203,  1.270] m  | std = 2.36 cm
+Verdict     : GENUINE STOCHASTIC CLOSED-LOOP RUNS (NO REPLAY)
+==================================================================================
+Saved 50-run trajectory overlay plot -> mc_50_trajectories.png
+
+==================================================================================
+MONTE CARLO TRAJECTORY & CONTROL AUDIT (7 RUNS | PASS: 6/7 = 85.7%)
+==================================================================================
+Unique Initial Drop States : 7/7
+Drop X0  : [+989.0, +1195.6] cm | std =  67.6 cm
+Drop Y0  : [-344.9, +358.1] cm | std = 323.1 cm
+Drop Z0  : [147.57, 152.39] m  | std = 173.4 cm
+----------------------------------------------------------------------------------
+At Z= 113.9m (75% alt) : std_xy=( 61.3, 224.6) cm | std_T=  0.0 N | std_TVC=(0.00, 0.00) deg
+At Z=  77.3m (50% alt) : std_xy=( 52.1, 171.7) cm | std_T=  0.0 N | std_TVC=(0.00, 0.00) deg
+At Z=  40.6m (25% alt) : std_xy=(384.4, 301.5) cm | std_T= 23.9 N | std_TVC=(0.53, 0.29) deg
+At Z=  18.7m (10% alt) : std_xy=(419.0, 138.3) cm | std_T=  4.5 N | std_TVC=(0.21, 0.46) deg
+Pairwise 3D Trajectory RMS Diff : min=270.6 cm | mean=1463.1 cm | max=3509.2 cm
+----------------------------------------------------------------------------------
+Final Pin X : [+4953.2, +5090.6] cm | std = 41.19 cm
+Final Pin Y : [-15.3, +40.7] cm | std = 17.65 cm
+Final Pin Z : [ 1.202,  1.222] m  | std = 0.70 cm
+Verdict     : GENUINE STOCHASTIC CLOSED-LOOP RUNS (NO REPLAY)
+

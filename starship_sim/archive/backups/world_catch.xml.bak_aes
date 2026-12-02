@@ -1,0 +1,59 @@
+<mujoco model="starship_catch_world">
+  <compiler angle="radian" coordinate="local" inertiafromgeom="false" />
+  <option timestep="0.002" gravity="0 0 -9.80665" integrator="RK4" />
+  <visual>
+    <global offwidth="1920" offheight="1080" />
+    <quality shadowsize="4096" />
+    <map znear="0.01" zfar="15000" />
+    <headlight ambient="0.32 0.35 0.40" diffuse="0.48 0.48 0.46" specular="0.22 0.22 0.22" />
+    <rgba fog="0.75 0.87 0.98 1" haze="0.75 0.87 0.98 1" />
+  </visual>
+  <asset>
+    <texture name="sky_tex" type="skybox" builtin="gradient" rgb1="0.38 0.66 0.96" rgb2="0.85 0.93 1.00" width="512" height="512" />
+    <texture name="grid_tex" type="2d" builtin="checker" rgb1="0.22 0.24 0.26" rgb2="0.17 0.19 0.21" width="512" height="512" mark="edge" markrgb="0.35 0.38 0.40" />
+    <material name="pad_mat" texture="grid_tex" texrepeat="1000 1000" specular="0.15" shininess="0.2" />
+    <material name="steel_mat" rgba="0.76 0.79 0.83 1" metallic="0.88" roughness="0.24" />
+    <material name="tps_mat" rgba="0.11 0.11 0.13 1" metallic="0.10" roughness="0.75" />
+    <material name="tower_mat" rgba="0.30 0.33 0.37 1" metallic="0.65" roughness="0.45" />
+    <material name="arm_mat" rgba="0.24 0.27 0.31 1" metallic="0.72" roughness="0.38" />
+    <material name="rail_mat" rgba="0.88 0.52 0.12 1" metallic="0.50" roughness="0.35" />
+    <material name="nozzle_mat" rgba="0.20 0.20 0.23 1" metallic="0.90" roughness="0.25" />
+    <material name="plume_outer_mat" rgba="0.95 0.48 0.12 0.28" emission="0.85" specular="0" />
+    <material name="plume_core_mat" rgba="0.65 0.82 1.00 0.55" emission="1.0" specular="0" />
+    <material name="diamond_mat" rgba="1.00 0.94 0.82 0.85" emission="1.0" specular="0" />
+    <mesh name="flap_fwd_left_tapered_mesh" vertex="-0.0116667 -0.0622222 -0.101111  0.0116667 -0.0622222 -0.101111  -0.0116667 -0.0622222 0.0444888  0.0116667 -0.0622222 0.0444888  -0.00256667 -0.0622222 0.101111  0.00256667 -0.0622222 0.101111  -0.0116667 0.0622222 -0.101111  0.0116667 0.0622222 -0.101111  -0.0116667 0.0622222 -0.0137511  0.0116667 0.0622222 -0.0137511  -0.00256667 0.0622222 0.0202222  0.00256667 0.0622222 0.0202222" />
+    <mesh name="flap_fwd_right_tapered_mesh" vertex="-0.0116667 0.0622222 -0.101111  0.0116667 0.0622222 -0.101111  -0.0116667 0.0622222 0.0444888  0.0116667 0.0622222 0.0444888  -0.00256667 0.0622222 0.101111  0.00256667 0.0622222 0.101111  -0.0116667 -0.0622222 -0.101111  0.0116667 -0.0622222 -0.101111  -0.0116667 -0.0622222 -0.0137511  0.0116667 -0.0622222 -0.0137511  -0.00256667 -0.0622222 0.0202222  0.00256667 -0.0622222 0.0202222" />
+    <mesh name="flap_aft_left_tapered_mesh" vertex="-0.014 -0.0855556 -0.186667  0.014 -0.0855556 -0.186667  -0.014 -0.0855556 0.0821335  0.014 -0.0855556 0.0821335  -0.00308 -0.0855556 0.186667  0.00308 -0.0855556 0.186667  -0.014 0.0855556 -0.186667  0.014 0.0855556 -0.186667  -0.014 0.0855556 -0.0253867  0.014 0.0855556 -0.0253867  -0.00308 0.0855556 0.0373334  0.00308 0.0855556 0.0373334" />
+    <mesh name="flap_aft_right_tapered_mesh" vertex="-0.014 0.0855556 -0.186667  0.014 0.0855556 -0.186667  -0.014 0.0855556 0.0821335  0.014 0.0855556 0.0821335  -0.00308 0.0855556 0.186667  0.00308 0.0855556 0.186667  -0.014 -0.0855556 -0.186667  0.014 -0.0855556 -0.186667  -0.014 -0.0855556 -0.0253867  0.014 -0.0855556 -0.0253867  -0.00308 -0.0855556 0.0373334  0.00308 -0.0855556 0.0373334" />
+    <mesh name="flap_fwd_left_real_tapered_mesh" vertex="-0.0126389 0 -0.155556  0.0126389 0 -0.155556  -0.0126389 0 0.0684444  0.0126389 0 0.0684444  -0.00278056 0 0.155556  0.00278056 0 0.155556  -0.0126389 0.159444 -0.155556  0.0126389 0.159444 -0.155556  -0.0126389 0.159444 -0.0491556  0.0126389 0.159444 -0.0491556  -0.00278056 0.159444 -0.00777778  0.00278056 0.159444 -0.00777778" />
+    <mesh name="flap_fwd_right_real_tapered_mesh" vertex="-0.0126389 0 -0.155556  0.0126389 0 -0.155556  -0.0126389 0 0.0684444  0.0126389 0 0.0684444  -0.00278056 0 0.155556  0.00278056 0 0.155556  -0.0126389 -0.159444 -0.155556  0.0126389 -0.159444 -0.155556  -0.0126389 -0.159444 -0.0491556  0.0126389 -0.159444 -0.0491556  -0.00278056 -0.159444 -0.00777778  0.00278056 -0.159444 -0.00777778" />
+    <mesh name="flap_aft_left_real_tapered_mesh" vertex="-0.0165278 0 -0.281944  0.0165278 0 -0.281944  -0.0165278 0 0.124056  0.0165278 0 0.124056  -0.00363611 0 0.281944  0.00363611 0 0.281944  -0.0165278 0.171111 -0.281944  0.0165278 0.171111 -0.281944  -0.0165278 0.171111 -0.0803444  0.0165278 0.171111 -0.0803444  -0.00363611 0.171111 -0.00194444  0.00363611 0.171111 -0.00194444" />
+    <mesh name="flap_aft_right_real_tapered_mesh" vertex="-0.0165278 0 -0.281944  0.0165278 0 -0.281944  -0.0165278 0 0.124056  0.0165278 0 0.124056  -0.00363611 0 0.281944  0.00363611 0 0.281944  -0.0165278 -0.171111 -0.281944  0.0165278 -0.171111 -0.281944  -0.0165278 -0.171111 -0.0803444  0.0165278 -0.171111 -0.0803444  -0.00363611 -0.171111 -0.00194444  0.00363611 -0.171111 -0.00194444" />
+    <mesh name="flap_core_flap_fwd_left" vertex="0.00550 -0.00300 0.08248 0.00550 -0.02036 0.35448 0.00550 0.14500 0.22048 0.00550 0.14500 0.08248 -0.00550 -0.00300 0.08248 -0.00550 -0.02036 0.35448 -0.00550 0.14500 0.22048 -0.00550 0.14500 0.08248" />
+    <mesh name="flap_core_flap_fwd_right" vertex="-0.00550 0.00300 0.08248 -0.00550 0.02036 0.35448 -0.00550 -0.14500 0.22048 -0.00550 -0.14500 0.08248 0.00550 0.00300 0.08248 0.00550 0.02036 0.35448 0.00550 -0.14500 0.22048 0.00550 -0.14500 0.08248" />
+    <mesh name="flap_core_flap_aft_left" vertex="0.00650 -0.00300 -0.28494 0.00650 -0.00300 0.25506 0.00650 0.18500 -0.01994 0.00650 0.18500 -0.28494 -0.00650 -0.00300 -0.28494 -0.00650 -0.00300 0.25506 -0.00650 0.18500 -0.01994 -0.00650 0.18500 -0.28494" />
+    <mesh name="flap_core_flap_aft_right" vertex="-0.00650 0.00300 -0.28494 -0.00650 0.00300 0.25506 -0.00650 -0.18500 -0.01994 -0.00650 -0.18500 -0.28494 0.00650 0.00300 -0.28494 0.00650 0.00300 0.25506 0.00650 -0.18500 -0.01994 0.00650 -0.18500 -0.28494" />
+  </asset>
+  <worldbody>
+    <light name="daylight_sun" directional="true" castshadow="true" pos="30 -40 90" dir="-0.35 0.45 -0.82" diffuse="1.18 1.14 1.06" ambient="0.34 0.37 0.42" specular="0.45 0.45 0.42" />
+    <light name="daylight_sky_fill" directional="true" castshadow="false" pos="-25 25 60" dir="0.30 -0.30 -0.90" diffuse="0.32 0.40 0.52" ambient="0.08 0.10 0.14" specular="0.05 0.05 0.05" />
+    <geom name="ground" type="plane" size="5000 5000 0.1" material="pad_mat" condim="3" friction="0.9 0.01 0.005" />
+    <camera name="cam_pad_telephoto" pos="9.50 -10.50 0.85" mode="targetbody" target="ship42" fovy="26" />
+    <camera name="arm_tower_cam" pos="2.3000 -0.4000 3.9920" xyaxes="0.14655 0.98920 -0.00000 0.00000 0.00000 1.00000" fovy="65" />
+    <body name="drone_chase_body" mocap="true" pos="14.3 -7.4 1594.7">
+      <camera name="cam_drone_chase" mode="fixed" pos="0 0 0" quat="1 0 0 0" fovy="54" />
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="chopstick_carriage" body2="chopstick_left" />
+    <exclude body1="chopstick_carriage" body2="chopstick_right" />
+    <exclude body1="chopstick_left" body2="chopstick_right" />
+    <exclude body1="ship42" body2="flap_fwd_left" />
+    <exclude body1="ship42" body2="flap_fwd_right" />
+    <exclude body1="ship42" body2="flap_aft_left" />
+    <exclude body1="ship42" body2="flap_aft_right" />
+  </contact>
+  <statistic extent="5.0" center="0 0 3.0" />
+  <include file="tower_mechazilla.xml" />
+  <include file="ship_starship.xml" />
+</mujoco>
